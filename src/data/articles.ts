@@ -19,6 +19,50 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'byd-sealion-7-vs-hyundai-tucson-hybride-suv-coupe-electrique-chinois-ou-suv-hybride-coreen',
+    title: 'BYD Sealion 7 vs Hyundai Tucson Hybride : SUV coupé électrique chinois ou SUV hybride coréen, lequel choisir en 2026 ?',
+    excerpt:
+      "Le BYD Sealion 7 aligne 98 ch de plus, une recharge à 230 kW, une garantie de 6 ans et environ 495 € d'énergie économisés chaque année. Le Hyundai Tucson Hybride répond par 10 000 € de moins, 1 000 km d'autonomie et un coffre de 620 litres. Lequel choisir ? Verdict chiffré.",
+    image: '/cars/byd-sealion-7.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-11-29T09:00:00+02:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux SUV familiaux, deux philosophies</h2>
+<p>Le Hyundai Tucson Hybride (38 000 €, 4,51 m) est l'une des références des SUV familiaux en Europe : un 1.6 T-GDi essence associé à un moteur électrique pour 215 ch, une vraie boîte automatique à 6 rapports et aucune prise à brancher. Le BYD Sealion 7 (48 000 €, 4,83 m) vise plus haut : un SUV coupé 100 % électrique de 313 ch, doté d'une batterie Blade LFP de 82,5 kWh et d'une recharge rapide parmi les plus puissantes de sa catégorie. D'un côté la simplicité d'un hybride éprouvé, de l'autre un électrique statutaire et très équipé. Pour d'autres duels du Sealion 7, voir <a href="/actualites/byd-sealion-7-vs-toyota-rav4-suv-coupe-electrique-hybride">BYD Sealion 7 vs Toyota RAV4</a> et <a href="/actualites/byd-sealion-7-vs-vw-tiguan-suv-coupe-electrique-chinois-ou-suv-essence-allemand">BYD Sealion 7 vs Volkswagen Tiguan</a> ; pour le Tucson, <a href="/actualites/xpeng-g6-vs-hyundai-tucson-hybride-suv-electrique-chinois-ou-suv-hybride-coreen">XPeng G6 vs Hyundai Tucson</a> et <a href="/actualites/mg-hs-hybrid-vs-hyundai-tucson-suv-familial-hybride">MG HS Hybrid+ vs Hyundai Tucson</a>.</p>
+
+<h2>Prix et garantie : le Tucson moins cher, le Sealion 7 mieux garanti</h2>
+<p>Le Hyundai Tucson Hybride démarre à 38 000 € dans notre comparateur, contre 48 000 € pour le BYD Sealion 7 : 10 000 € d'écart, soit environ 26 % de plus pour le chinois. Les aides à l'achat d'un véhicule électrique, lorsque le Sealion 7 y est éligible, réduisent un peu cet écart sans l'effacer. En contrepartie, BYD offre 6 ans de garantie (et 8 ans sur la batterie Blade) contre 5 ans pour Hyundai, déjà parmi les plus généreux du marché (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Le réseau Hyundai, dense et ancien, reste un atout pour l'entretien et la revente, là où BYD continue d'étoffer ses points de vente en Europe.</p>
+
+<h2>Performances : le Sealion 7 nettement devant</h2>
+<ul>
+  <li><strong>BYD Sealion 7</strong> : 313 ch, 0 à 100 km/h en 6,7 s.</li>
+  <li><strong>Hyundai Tucson Hybride</strong> : 215 ch, 0 à 100 km/h en 8,0 s.</li>
+</ul>
+<p>Avec 98 ch de plus et 1,3 seconde d'avance sur le 0 à 100 km/h, le Sealion 7 se montre plus vif, surtout en relance où le couple instantané de son moteur électrique fait la différence. Le Tucson reste pourtant l'un des SUV hybrides les plus dynamiques du segment, et sa boîte automatique classique lui épargne l'effet « mobylette » des transmissions à variation continue. Mais en silence et en douceur de fonctionnement, l'électrique garde un net avantage, et une version Excellence à transmission intégrale de 530 ch existe pour ceux qui veulent encore plus.</p>
+
+<h2>Autonomie et recharge : 1 000 km contre 230 kW</h2>
+<p>Le Tucson Hybride parcourt environ 1 000 km entre deux pleins, plus du double du Sealion 7, et se ravitaille en cinq minutes dans n'importe quelle station. Le BYD Sealion 7 annonce 482 km en cycle WLTP, de quoi couvrir largement une semaine de trajets quotidiens. Sa réponse tient dans sa recharge : jusqu'à 230 kW sur borne rapide, pour un 10 à 80 % en moins d'une demi-heure, ce qui rend les longs trajets autoroutiers tout à fait praticables. Le Sealion 7 s'impose pour qui dispose d'une borne à domicile ou au travail ; sans solution de recharge régulière, le Tucson reste le choix le plus serein (voir <a href="/actualites/hybride-vs-phev-comparatif-mg-byd">notre comparatif hybride et PHEV</a>).</p>
+
+<h2>Coût d'usage : environ 495 € d'économie par an pour le Sealion 7</h2>
+<p>Notre comparateur donne 3,6 €/100 km pour le BYD Sealion 7 contre 6,9 €/100 km pour le Tucson Hybride, soit 3,3 € d'écart tous les 100 km. Sur 15 000 km par an, cela représente environ 540 € d'énergie pour le Sealion 7 contre 1 035 € pour le Tucson, soit 495 € d'économie annuelle, davantage avec un tarif heures creuses. À ce rythme, les 10 000 € d'écart à l'achat ne s'amortissent pas sur l'énergie seule pour un rouleur moyen ; le calcul se rapproche de l'équilibre pour les gros rouleurs (30 000 km par an et plus), en cas d'aide à l'achat ou pour une flotte d'entreprise bénéficiant d'une fiscalité favorable à l'électrique. L'entretien du BYD est par ailleurs plus léger : pas de vidange et des freins ménagés par la régénération.</p>
+
+<h2>Gabarit, coffre et sécurité : le Tucson plus pratique</h2>
+<p>Le Sealion 7 mesure 4 830 mm, soit 320 mm de plus que le Tucson (4 510 mm), avec un long empattement et un plancher plat qui offrent une habitabilité arrière généreuse. Pourtant, c'est le coréen qui propose le plus grand coffre : 620 litres contre 500 pour le Sealion 7, soit 120 litres de plus, grâce à sa carrosserie haute et à son hayon vertical, quand le BYD paie sa ligne de toit fuyante (il compense en partie avec un petit coffre avant). Plus compact, le Tucson est aussi plus facile à garer en ville. Sécurité : égalité à 5 étoiles Euro NCAP (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>). Sur la technologie, le Sealion 7 prend l'avantage (8/10 contre 7/10) avec son grand écran central de 15,6 pouces, son affichage tête haute, sa pompe à chaleur et ses mises à jour à distance ; le Tucson mise sur une double dalle incurvée et une ergonomie plus classique avec davantage de commandes physiques.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>BYD Sealion 7</strong> : pour ceux qui peuvent recharger à domicile ou au travail, veulent un SUV électrique performant, spacieux à l'arrière et richement équipé, apprécient une recharge rapide sur autoroute et une garantie de 6 ans.</li>
+  <li><strong>Hyundai Tucson Hybride</strong> : pour ceux qui n'ont pas de borne, veulent dépenser 10 000 € de moins, ont besoin d'un grand coffre ou d'un gabarit plus compact et privilégient la simplicité d'usage, un réseau dense et une bonne valeur de revente.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p>Le <strong>BYD Sealion 7</strong> l'emporte sur la puissance, les accélérations, la recharge, la technologie, l'habitabilité arrière, la garantie et le coût d'usage ; le <strong>Hyundai Tucson Hybride</strong> sur le prix, l'autonomie totale, le coffre et la simplicité d'usage, avec une égalité sur la sécurité. Le Sealion 7 est le SUV le plus moderne et le plus valorisant des deux, mais son surcoût de 10 000 € le réserve à ceux qui ont une borne et un vrai goût pour l'électrique. Pour un usage familial mixte sans recharge à domicile, le Tucson reste un choix rationnel et polyvalent. Comparez aussi le Sealion 7 au <a href="/comparateur/byd-sealion-7-vs-peugeot-3008">Peugeot 3008</a> et testez les deux modèles dans <a href="/comparateur/byd-sealion-7-vs-hyundai-tucson">notre comparateur</a>.</p>
+`,
+  },
+  {
     slug: 'xpeng-g6-vs-hyundai-tucson-hybride-suv-electrique-chinois-ou-suv-hybride-coreen',
     title: 'XPeng G6 vs Hyundai Tucson Hybride : SUV électrique chinois ou SUV hybride coréen, lequel choisir en 2026 ?',
     excerpt:
