@@ -19,6 +19,50 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'gwm-wey-05-vs-citroen-c5-aircross-hybride-suv-familial-phev-chinois-ou-hybride-francais',
+    title: 'GWM Wey 05 vs Citroën C5 Aircross Hybride : SUV familial hybride rechargeable chinois ou hybride français, lequel choisir en 2026 ?',
+    excerpt:
+      "Le GWM Wey 05 aligne 296 ch de plus, un 0 à 100 km/h en 5 secondes, une batterie de 34 kWh et 7 ans de garantie contre 2. Le Citroën C5 Aircross Hybride répond par 19 000 € de moins, un coffre de 580 litres et un confort de suspension réputé. Lequel choisir ? Verdict chiffré.",
+    image: '/cars/gwm-wey-05.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-11-30T09:00:00+02:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux SUV familiaux, deux échelles de prix</h2>
+<p>Le Citroën C5 Aircross Hybride (36 000 €, 4,50 m) mise sur ce que la marque sait faire de mieux : le confort, avec des suspensions souples, des sièges moelleux et une motorisation hybride de 180 ch qui ne se recharge pas. Le GWM Wey 05 (55 000 €, 4,88 m) vise beaucoup plus haut : un grand SUV hybride rechargeable (PHEV) de 476 ch, à transmission intégrale, doté d'une batterie de 34 kWh qui permet de rouler plus de 100 km en électrique. D'un côté le SUV familial raisonnable et douillet, de l'autre le PHEV chinois surpuissant et suréquipé. Pour d'autres duels du Wey 05, voir <a href="/actualites/gwm-wey-05-vs-peugeot-3008-suv-familial-phev-chinois-ou-hybride-francais">GWM Wey 05 vs Peugeot 3008</a> et <a href="/actualites/gwm-wey-05-vs-hyundai-tucson-hybride-suv-familial-phev-chinois-ou-hybride-coreen">GWM Wey 05 vs Hyundai Tucson</a> ; pour le C5 Aircross, <a href="/actualites/mg-hs-hybrid-vs-citroen-c5-aircross-suv-familial-hybride-chinois-ou-francais">MG HS Hybrid+ vs Citroën C5 Aircross</a> et <a href="/actualites/jaecoo-7-vs-citroen-c5-aircross-suv-familial-phev-hybride">Jaecoo 7 vs Citroën C5 Aircross</a>.</p>
+
+<h2>Prix et garantie : le C5 Aircross bien moins cher, le Wey 05 bien mieux garanti</h2>
+<p>Le Citroën C5 Aircross Hybride démarre à 36 000 € dans notre comparateur, contre 55 000 € pour le GWM Wey 05 : 19 000 € d'écart, soit environ 53 % de plus pour le chinois. Les deux modèles ne jouent donc pas dans le même budget. Le Wey 05 contre-attaque sur la garantie : 7 ans contre seulement 2 ans chez Citroën, soit 5 ans de couverture supplémentaires sans extension payante (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Le réseau Citroën, très dense en France, reste en revanche un atout pour l'entretien et la revente, là où GWM compte encore peu de points de vente : un point à vérifier près de chez soi avant de signer.</p>
+
+<h2>Performances : le Wey 05 dans une autre dimension</h2>
+<ul>
+  <li><strong>GWM Wey 05</strong> : 476 ch, 0 à 100 km/h en 5,0 s.</li>
+  <li><strong>Citroën C5 Aircross Hybride</strong> : 180 ch, 0 à 100 km/h en 8,7 s.</li>
+</ul>
+<p>Avec 296 ch de plus et 3,7 secondes d'avance sur le 0 à 100 km/h, le Wey 05 affiche des performances de SUV sportif, servies par sa transmission intégrale électrifiée et un couple électrique disponible immédiatement. Le C5 Aircross Hybride, avec son moteur essence épaulé par une petite assistance électrique, offre des performances suffisantes pour un usage familial, mais privilégie clairement la douceur et le confort à la vivacité. Au quotidien, le Wey 05 roule le plus souvent en mode électrique, dans le silence ; le Citroën sollicite son moteur thermique à chaque trajet, sa batterie de 1,5 kWh ne servant qu'à l'assister en ville et lors des relances.</p>
+
+<h2>Autonomie et recharge : égalité sur la distance, la grosse batterie fait la différence</h2>
+<p>Entre deux pleins, égalité théorique : environ 1 000 km pour chacun, et les deux se ravitaillent en quelques minutes dans n'importe quelle station. La différence se joue ailleurs. La batterie de 34 kWh du Wey 05 se recharge sur prise domestique, sur borne et même en recharge rapide jusqu'à 50 kW, une rareté chez les hybrides rechargeables. Elle couvre une semaine de trajets domicile-travail sans une goutte d'essence pour qui recharge chaque soir. Le C5 Aircross Hybride, lui, ne se branche pas : il réduit sa consommation par rapport à un pur essence, sans jamais permettre de rouler longtemps en électrique (voir <a href="/actualites/hybride-vs-phev-comparatif-mg-byd">notre comparatif hybride et PHEV</a>).</p>
+
+<h2>Coût d'usage : environ 225 € d'économie par an pour le Wey 05</h2>
+<p>Notre comparateur donne 5,5 €/100 km pour le GWM Wey 05 contre 7,0 €/100 km pour le C5 Aircross Hybride, soit 1,5 € d'écart tous les 100 km. Sur 15 000 km par an, cela représente environ 825 € d'énergie pour le Wey 05 contre 1 050 € pour le Citroën, soit 225 € d'économie annuelle. Un conducteur qui recharge systématiquement à domicile en heures creuses et roule surtout en électrique fera nettement mieux ; à l'inverse, un Wey 05 jamais rechargé consommera davantage que le C5 Aircross, la faute à ses 476 ch et à son poids. Dans tous les cas, l'économie d'énergie ne suffira pas à amortir les 19 000 € d'écart à l'achat : le Wey 05 se choisit pour ce qu'il apporte en plus, pas pour faire des économies.</p>
+
+<h2>Gabarit, coffre et sécurité : le C5 Aircross plus pratique, le Wey 05 plus spacieux</h2>
+<p>Le Wey 05 mesure 4 875 mm, soit 375 mm de plus que le C5 Aircross (4 500 mm), ce qui lui offre une habitabilité arrière très généreuse et une présence de grand SUV. Pourtant, c'est le Citroën qui propose le plus grand coffre : 580 litres contre 560, soit 20 litres de plus, grâce à une batterie hybride compacte qui n'empiète pas sur le volume de chargement, là où le Wey 05 doit loger sa grosse batterie de 34 kWh. Plus court, le C5 Aircross se gare aussi plus facilement en ville. Sécurité : égalité à 5 étoiles Euro NCAP (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>). Sur la technologie, le Wey 05 prend nettement l'avantage (8/10 contre 6/10) avec ses grands écrans, son affichage tête haute, ses sièges massants et ses aides à la conduite très complètes ; le C5 Aircross mise davantage sur le confort de suspension et la simplicité d'usage que sur la surenchère technologique.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>GWM Wey 05</strong> : pour ceux qui disposent d'une recharge à domicile, veulent un grand SUV puissant et très équipé, rouler en électrique au quotidien sans renoncer aux longs trajets, et apprécient une garantie de 7 ans, avec un budget supérieur à 50 000 €.</li>
+  <li><strong>Citroën C5 Aircross Hybride</strong> : pour ceux qui veulent dépenser 19 000 € de moins, n'ont pas de borne, privilégient le confort de roulement, un grand coffre, un gabarit plus facile à vivre et la proximité d'un réseau très étendu.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p>Le <strong>GWM Wey 05</strong> l'emporte sur la puissance, les accélérations, la recharge, la technologie, l'habitabilité arrière, la garantie et le coût d'usage ; le <strong>Citroën C5 Aircross Hybride</strong> sur le prix, le coffre, la compacité et la densité du réseau, avec une égalité sur l'autonomie entre deux pleins et la sécurité. Sur le papier, le chinois domine largement, mais les 19 000 € qui les séparent en font deux propositions distinctes : le C5 Aircross reste le choix le plus rationnel pour une famille au budget maîtrisé qui recherche avant tout le confort, tandis que le Wey 05 s'adresse à ceux qui veulent un PHEV haut de gamme capable de rouler surtout en électrique, pour moins cher qu'un SUV premium allemand. Pour un rival chinois plus proche du C5 Aircross en prix, lisez <a href="/actualites/mg-hs-hybrid-vs-citroen-c5-aircross-suv-familial-hybride-chinois-ou-francais">MG HS Hybrid+ vs Citroën C5 Aircross</a>, comparez le Wey 05 au <a href="/comparateur/gwm-wey-05-vs-toyota-rav4">Toyota RAV4</a> et testez les deux modèles dans <a href="/comparateur/gwm-wey-05-vs-citroen-c5-aircross">notre comparateur</a>.</p>
+`,
+  },
+  {
     slug: 'byd-sealion-7-vs-hyundai-tucson-hybride-suv-coupe-electrique-chinois-ou-suv-hybride-coreen',
     title: 'BYD Sealion 7 vs Hyundai Tucson Hybride : SUV coupé électrique chinois ou SUV hybride coréen, lequel choisir en 2026 ?',
     excerpt:
