@@ -19,6 +19,50 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'byd-sealion-7-vs-citroen-c5-aircross-hybride-suv-coupe-electrique-chinois-ou-suv-hybride-francais',
+    title: 'BYD Sealion 7 vs Citroën C5 Aircross Hybride : SUV coupé électrique chinois ou SUV hybride français, lequel choisir en 2026 ?',
+    excerpt:
+      "Le BYD Sealion 7 aligne 133 ch de plus, une recharge à 230 kW, 6 ans de garantie contre 2 et environ 510 € d'énergie économisés chaque année. Le Citroën C5 Aircross Hybride répond par 12 000 € de moins, 1 000 km d'autonomie et un coffre de 580 litres. Lequel choisir ? Verdict chiffré.",
+    image: '/cars/byd-sealion-7.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-01T09:00:00+02:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux SUV familiaux, deux philosophies</h2>
+<p>Le Citroën C5 Aircross Hybride (36 000 €, 4,50 m) joue la carte du confort à la française : suspensions souples, sièges généreusement rembourrés et une motorisation hybride de 180 ch qui ne se branche pas. Le BYD Sealion 7 (48 000 €, 4,83 m) vise plus haut : un SUV coupé 100 % électrique de 313 ch, doté d'une batterie Blade LFP de 82,5 kWh et d'une recharge rapide parmi les plus puissantes de sa catégorie. D'un côté un SUV familial simple et douillet, de l'autre un électrique statutaire et très équipé. Pour d'autres duels du Sealion 7, voir <a href="/actualites/byd-sealion-7-vs-hyundai-tucson-hybride-suv-coupe-electrique-chinois-ou-suv-hybride-coreen">BYD Sealion 7 vs Hyundai Tucson</a> et <a href="/actualites/byd-sealion-7-vs-peugeot-3008-suv-coupe-electrique-ou-suv-hybride-francais">BYD Sealion 7 vs Peugeot 3008</a> ; pour le C5 Aircross, <a href="/actualites/gwm-wey-05-vs-citroen-c5-aircross-hybride-suv-familial-phev-chinois-ou-hybride-francais">GWM Wey 05 vs Citroën C5 Aircross</a> et <a href="/actualites/mg-hs-hybrid-vs-citroen-c5-aircross-suv-familial-hybride-chinois-ou-francais">MG HS Hybrid+ vs Citroën C5 Aircross</a>.</p>
+
+<h2>Prix et garantie : le C5 Aircross moins cher, le Sealion 7 bien mieux garanti</h2>
+<p>Le Citroën C5 Aircross Hybride démarre à 36 000 € dans notre comparateur, contre 48 000 € pour le BYD Sealion 7 : 12 000 € d'écart, soit environ 33 % de plus pour le chinois. Les aides à l'achat d'un véhicule électrique, lorsque le Sealion 7 y est éligible, réduisent un peu cet écart sans l'effacer. En contrepartie, BYD offre 6 ans de garantie (et 8 ans sur la batterie Blade) contre seulement 2 ans chez Citroën, soit 4 ans de couverture supplémentaires sans extension payante (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Le réseau Citroën, très dense en France, reste un atout pour l'entretien et la revente, là où BYD continue d'étoffer ses points de vente.</p>
+
+<h2>Performances : le Sealion 7 nettement devant</h2>
+<ul>
+  <li><strong>BYD Sealion 7</strong> : 313 ch, 0 à 100 km/h en 6,7 s.</li>
+  <li><strong>Citroën C5 Aircross Hybride</strong> : 180 ch, 0 à 100 km/h en 8,7 s.</li>
+</ul>
+<p>Avec 133 ch de plus et 2 secondes d'avance sur le 0 à 100 km/h, le Sealion 7 se montre bien plus vif, surtout en relance où le couple instantané de son moteur électrique fait la différence. Le C5 Aircross Hybride, avec son moteur essence épaulé par une petite assistance électrique, offre des performances suffisantes pour un usage familial, mais privilégie clairement la douceur à la vivacité. En silence et en souplesse de fonctionnement, l'électrique garde un net avantage, et une version Excellence à transmission intégrale de 530 ch existe pour ceux qui veulent encore plus.</p>
+
+<h2>Autonomie et recharge : 1 000 km contre 230 kW</h2>
+<p>Le C5 Aircross Hybride parcourt environ 1 000 km entre deux pleins, plus du double du Sealion 7, et se ravitaille en cinq minutes dans n'importe quelle station. Sa batterie de 1,5 kWh ne se recharge pas sur prise : elle sert uniquement à assister le moteur thermique en ville et lors des relances. Le BYD Sealion 7 annonce 482 km en cycle WLTP, de quoi couvrir largement une semaine de trajets quotidiens. Sa réponse tient dans sa recharge : jusqu'à 230 kW sur borne rapide, pour un 10 à 80 % en moins d'une demi-heure, ce qui rend les longs trajets autoroutiers tout à fait praticables. Le Sealion 7 s'impose pour qui dispose d'une borne à domicile ou au travail ; sans solution de recharge régulière, le C5 Aircross reste le choix le plus serein (voir <a href="/actualites/hybride-vs-phev-comparatif-mg-byd">notre comparatif hybride et PHEV</a>).</p>
+
+<h2>Coût d'usage : environ 510 € d'économie par an pour le Sealion 7</h2>
+<p>Notre comparateur donne 3,6 €/100 km pour le BYD Sealion 7 contre 7,0 €/100 km pour le C5 Aircross Hybride, soit 3,4 € d'écart tous les 100 km. Sur 15 000 km par an, cela représente environ 540 € d'énergie pour le Sealion 7 contre 1 050 € pour le Citroën, soit 510 € d'économie annuelle, davantage avec un tarif heures creuses. À ce rythme, les 12 000 € d'écart à l'achat ne s'amortissent pas sur l'énergie seule pour un rouleur moyen ; le calcul se rapproche de l'équilibre pour les gros rouleurs (30 000 km par an et plus), en cas d'aide à l'achat ou pour une flotte d'entreprise bénéficiant d'une fiscalité favorable à l'électrique. L'entretien du BYD est par ailleurs plus léger : pas de vidange et des freins ménagés par la régénération.</p>
+
+<h2>Gabarit, coffre et sécurité : le C5 Aircross plus pratique</h2>
+<p>Le Sealion 7 mesure 4 830 mm, soit 330 mm de plus que le C5 Aircross (4 500 mm), avec un long empattement et un plancher plat qui offrent une habitabilité arrière généreuse. Pourtant, c'est le Citroën qui propose le plus grand coffre : 580 litres contre 500 pour le Sealion 7, soit 80 litres de plus, grâce à sa carrosserie haute et à son hayon vertical, quand le BYD paie sa ligne de toit fuyante (il compense en partie avec un petit coffre avant). Plus court, le C5 Aircross se gare aussi plus facilement en ville. Sécurité : égalité à 5 étoiles Euro NCAP (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>). Sur la technologie, le Sealion 7 prend nettement l'avantage (8/10 contre 6/10) avec son grand écran central de 15,6 pouces, son affichage tête haute, sa pompe à chaleur et ses mises à jour à distance ; le C5 Aircross mise davantage sur le confort de suspension et la simplicité d'usage que sur la surenchère technologique.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>BYD Sealion 7</strong> : pour ceux qui peuvent recharger à domicile ou au travail, veulent un SUV électrique performant, spacieux à l'arrière et richement équipé, apprécient une recharge rapide sur autoroute et une garantie de 6 ans.</li>
+  <li><strong>Citroën C5 Aircross Hybride</strong> : pour ceux qui n'ont pas de borne, veulent dépenser 12 000 € de moins, privilégient le confort de roulement, un grand coffre, un gabarit plus facile à vivre et la proximité d'un réseau très étendu.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p>Le <strong>BYD Sealion 7</strong> l'emporte sur la puissance, les accélérations, la recharge, la technologie, l'habitabilité arrière, la garantie et le coût d'usage ; le <strong>Citroën C5 Aircross Hybride</strong> sur le prix, l'autonomie totale, le coffre, la compacité et la densité du réseau, avec une égalité sur la sécurité. Le Sealion 7 est le SUV le plus moderne et le plus valorisant des deux, mais son surcoût de 12 000 € le réserve à ceux qui ont une borne et un vrai goût pour l'électrique. Pour une famille au budget maîtrisé, sans recharge à domicile et attachée au confort, le C5 Aircross reste un choix rationnel. Comparez aussi le Sealion 7 au <a href="/comparateur/byd-sealion-7-vs-hyundai-tucson">Hyundai Tucson</a>, le C5 Aircross au <a href="/comparateur/gwm-wey-05-vs-citroen-c5-aircross">GWM Wey 05</a>, et testez les deux modèles dans <a href="/comparateur/byd-sealion-7-vs-citroen-c5-aircross">notre comparateur</a>.</p>
+`,
+  },
+  {
     slug: 'gwm-wey-05-vs-citroen-c5-aircross-hybride-suv-familial-phev-chinois-ou-hybride-francais',
     title: 'GWM Wey 05 vs Citroën C5 Aircross Hybride : SUV familial hybride rechargeable chinois ou hybride français, lequel choisir en 2026 ?',
     excerpt:
