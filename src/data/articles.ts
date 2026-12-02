@@ -19,6 +19,50 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'mg5-vs-toyota-corolla-hybride-break-electrique-chinois-ou-compacte-hybride-japonaise',
+    title: 'MG5 vs Toyota Corolla Hybride : break électrique chinois ou compacte hybride japonaise, lequel choisir en 2026 ?',
+    excerpt:
+      "Le MG5 électrique offre 118 litres de coffre en plus, 7 ans de garantie et environ 420 € d'énergie économisés chaque année. La Toyota Corolla Hybride répond par 6 500 € de moins, 1 100 km d'autonomie et une fiabilité réputée. Lequel choisir ? Verdict chiffré.",
+    image: '/cars/mg5.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-02T09:00:00+02:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux familiales raisonnables, deux énergies</h2>
+<p>La Toyota Corolla Hybride (28 000 €, 4,63 m) est la référence de l'hybride simple : un moteur essence épaulé par un bloc électrique, aucune prise à brancher et une réputation de fiabilité bâtie sur plusieurs générations. Le MG5 (34 500 €, 4,60 m) est l'un des rares breaks 100 % électriques du marché : 156 ch, une batterie de 61,1 kWh et un coffre de break pour un prix contenu. Deux voitures de même gabarit, pensées pour les familles et les gros rouleurs, mais qui ne se conduisent pas et ne se ravitaillent pas du tout de la même façon. Pour d'autres duels du MG5, voir <a href="/actualites/byd-seal-5-dmi-vs-mg5-berline-phev-longue-autonomie-ou-break-electrique-lequel-choisir">BYD Seal 5 DM-i vs MG5</a> et <a href="/actualites/mg5-vs-byd-han-break-vs-berline">MG5 vs BYD Han</a> ; pour la Corolla, <a href="/actualites/byd-seal-5-dmi-vs-toyota-corolla-hybride-berline-hybride-rechargeable">BYD Seal 5 DM-i vs Toyota Corolla</a>.</p>
+
+<h2>Prix et garantie : la Corolla moins chère, le MG5 mieux garanti</h2>
+<p>La Toyota Corolla Hybride démarre à 28 000 € dans notre comparateur, contre 34 500 € pour le MG5 : 6 500 € d'écart, soit environ 23 % de plus pour le chinois. Les aides à l'achat d'un véhicule électrique, lorsque le MG5 y est éligible, peuvent réduire sensiblement cet écart. Côté garantie, MG offre 7 ans contre 5 ans chez Toyota, soit 2 ans de couverture supplémentaires d'origine (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Toyota compense en partie avec son programme d'extension conditionné à l'entretien dans le réseau, et sa valeur de revente reste parmi les plus solides du marché.</p>
+
+<h2>Performances : léger avantage au MG5</h2>
+<ul>
+  <li><strong>MG5</strong> : 156 ch, 0 à 100 km/h en 8,3 s.</li>
+  <li><strong>Toyota Corolla Hybride</strong> : 140 ch, 0 à 100 km/h en 9,1 s.</li>
+</ul>
+<p>Avec 16 ch de plus et 0,8 seconde d'avance sur le 0 à 100 km/h, le MG5 prend l'avantage sur le papier, mais c'est surtout en relance qu'il se distingue : le couple instantané de son moteur électrique le rend vif dès les premiers mètres, sans à-coups ni montée en régime. La Corolla, avec sa transmission à variation continue, reste douce et silencieuse en ville, où elle roule souvent en mode électrique, mais devient plus sonore lors des fortes accélérations sur voie rapide. Aucune des deux n'est une sportive : ce sont des voitures de confort et d'efficience.</p>
+
+<h2>Autonomie et recharge : 1 100 km contre 400 km</h2>
+<p>C'est l'argument majeur de la Corolla : environ 1 100 km entre deux pleins, près de trois fois plus que le MG5, et cinq minutes à la pompe pour repartir. Sa petite batterie de 1 kWh ne se branche pas : elle récupère l'énergie au freinage et assiste le moteur thermique. Le MG5 annonce environ 400 km par charge, largement suffisants pour une semaine de trajets quotidiens. Sa recharge rapide plafonne à 87 kW, une valeur correcte mais modeste face aux électriques récents : comptez une quarantaine de minutes pour passer de 10 à 80 % sur borne rapide, ce qui allonge les longs trajets autoroutiers. Le MG5 est idéal avec une prise à domicile ou au travail ; sans solution de recharge régulière, la Corolla reste le choix le plus serein (voir <a href="/actualites/hybride-vs-phev-comparatif-mg-byd">notre comparatif hybride et PHEV</a>).</p>
+
+<h2>Coût d'usage : environ 420 € d'économie par an pour le MG5</h2>
+<p>Notre comparateur donne 3,6 €/100 km pour le MG5 contre 6,4 €/100 km pour la Corolla Hybride, soit 2,8 € d'écart tous les 100 km. Sur 15 000 km par an, cela représente environ 540 € d'énergie pour le MG5 contre 960 € pour la Toyota, soit 420 € d'économie annuelle, davantage avec un tarif heures creuses. À ce rythme, les 6 500 € d'écart à l'achat demandent une quinzaine d'années pour être amortis sur la seule énergie ; pour un gros rouleur (30 000 km par an), l'économie atteint environ 840 € par an et le point d'équilibre tombe autour de 8 ans, beaucoup moins en cas d'aide à l'achat. L'entretien du MG5 est par ailleurs plus léger : pas de vidange et des freins ménagés par la régénération, même si l'hybride Toyota est lui aussi réputé très économique à entretenir.</p>
+
+<h2>Gabarit, coffre et sécurité : le MG5 plus pratique</h2>
+<p>Les deux voitures ont quasiment la même longueur : 4 600 mm pour le MG5, 4 630 mm pour la Corolla, soit 30 mm d'écart seulement. Mais le break chinois offre 479 litres de coffre contre 361 pour la Corolla, soit 118 litres de plus, avec un seuil de chargement bas et une banquette rabattable qui en font un vrai utilitaire familial. La batterie logée sous le plancher ne vient pas grignoter le volume de chargement. Sécurité : égalité à 5 étoiles Euro NCAP (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>). Sur la technologie, égalité aussi (6/10 chacune) : le MG5 propose un écran central, la connectivité smartphone et les aides à la conduite essentielles, tandis que la Corolla mise sur une interface simple et un pack de sécurité active Toyota très complet. Aucune des deux ne joue la surenchère numérique.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>MG5</strong> : pour ceux qui peuvent recharger à domicile ou au travail, ont besoin d'un grand coffre de break, veulent réduire leur budget énergie et apprécient une garantie de 7 ans.</li>
+  <li><strong>Toyota Corolla Hybride</strong> : pour ceux qui n'ont pas de borne, roulent souvent sur longue distance, veulent dépenser 6 500 € de moins et privilégient la fiabilité, le réseau Toyota et une valeur de revente élevée.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p>Le <strong>MG5</strong> l'emporte sur la puissance, les accélérations, le coffre, la garantie et le coût d'usage ; la <strong>Toyota Corolla Hybride</strong> sur le prix, l'autonomie totale, la simplicité de ravitaillement et la valeur de revente, avec une égalité sur la sécurité et la technologie. Le MG5 est le choix le plus rationnel pour une famille équipée d'une prise de recharge et qui a besoin de place, d'autant plus si une aide à l'achat réduit l'écart de prix. Pour un usage mixte avec de fréquents longs trajets et sans borne à domicile, la Corolla reste une valeur sûre. Comparez aussi le MG5 au <a href="/comparateur/mg5-vs-byd-seal-5-dmi">BYD Seal 5 DM-i</a>, la Corolla à la <a href="/comparateur/byd-seal-5-dmi-vs-toyota-corolla">BYD Seal 5 DM-i</a>, et testez les deux modèles dans <a href="/comparateur/mg5-vs-toyota-corolla">notre comparateur</a>.</p>
+`,
+  },
+  {
     slug: 'byd-sealion-7-vs-citroen-c5-aircross-hybride-suv-coupe-electrique-chinois-ou-suv-hybride-francais',
     title: 'BYD Sealion 7 vs Citroën C5 Aircross Hybride : SUV coupé électrique chinois ou SUV hybride français, lequel choisir en 2026 ?',
     excerpt:
