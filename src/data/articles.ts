@@ -19,6 +19,50 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'byd-atto-3-evo-vs-toyota-c-hr-hybride-suv-compact-electrique-chinois-ou-hybride-japonais',
+    title: 'BYD Atto 3 Evo vs Toyota C-HR Hybride : SUV compact électrique chinois ou hybride japonais, lequel choisir en 2026 ?',
+    excerpt:
+      "Le BYD Atto 3 Evo aligne 64 ch de plus, 52 litres de coffre supplémentaires, une recharge à 150 kW et environ 465 € d'énergie économisés chaque année. Le Toyota C-HR Hybride répond par 7 000 € de moins et plus de 1 000 km d'autonomie sans jamais se brancher. Lequel choisir ? Verdict chiffré.",
+    image: '/cars/byd-atto-3-evo.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-03T09:00:00+02:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux SUV compacts, deux philosophies</h2>
+<p>Le Toyota C-HR Hybride (32 000 €, 4,36 m) est le SUV compact au style le plus affirmé de la gamme Toyota : une silhouette de coupé, une motorisation hybride simple de 140 ch et aucune prise à brancher. Le BYD Atto 3 Evo (39 000 €, 4,46 m) est la version modernisée du best-seller électrique de BYD : 204 ch, une batterie LFP Blade de 60 kWh, une recharge rapide portée à 150 kW et une autonomie annoncée de 500 km. Deux SUV de format voisin, visant la même clientèle de familles urbaines et périurbaines, mais avec deux façons radicalement différentes de faire le plein. Pour d'autres duels de ces modèles, voir <a href="/actualites/byd-atto-3-evo-vs-hyundai-kona-hybride-suv-urbain-electrique-hybride">BYD Atto 3 Evo vs Hyundai Kona Hybride</a> et <a href="/actualites/byd-atto-2-vs-toyota-c-hr-suv-phev-chinois-ou-hybride-japonais">BYD Atto 2 vs Toyota C-HR</a>.</p>
+
+<h2>Prix et garantie : le C-HR moins cher, le BYD mieux garanti</h2>
+<p>Le Toyota C-HR Hybride démarre à 32 000 € dans notre comparateur, contre 39 000 € pour le BYD Atto 3 Evo : 7 000 € d'écart, soit environ 22 % de plus pour le chinois. Les aides à l'achat d'un véhicule électrique, lorsque l'Atto 3 Evo y est éligible, peuvent réduire cet écart. Côté garantie, BYD offre 6 ans contre 5 ans chez Toyota, soit une année de couverture d'origine en plus, avec en complément une garantie spécifique de longue durée sur la batterie (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Toyota répond par son extension de garantie liée à l'entretien en réseau et par une valeur de revente historiquement très solide (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Performances : net avantage au BYD</h2>
+<ul>
+  <li><strong>BYD Atto 3 Evo</strong> : 204 ch, 0 à 100 km/h en 7,3 s.</li>
+  <li><strong>Toyota C-HR Hybride</strong> : 140 ch, 0 à 100 km/h en 9,9 s.</li>
+</ul>
+<p>Avec 64 ch de plus et 2,6 secondes d'avance sur le 0 à 100 km/h, l'Atto 3 Evo domine clairement ce chapitre. Son couple immédiat le rend particulièrement à l'aise dans les insertions et les dépassements, dans un silence total. Le C-HR, avec sa transmission à variation continue, reste agréable et sobre en ville, où il roule souvent en électrique à basse vitesse, mais son moteur thermique se fait entendre dès qu'on lui demande une relance franche sur voie rapide. Le Toyota compense par un comportement routier précis et un châssis bien calibré, l'un des points forts de cette génération.</p>
+
+<h2>Autonomie et recharge : 1 050 km contre 500 km</h2>
+<p>L'argument majeur du C-HR : environ 1 050 km entre deux pleins, plus du double de l'Atto 3 Evo, et quelques minutes à la pompe pour repartir. Sa petite batterie d'environ 1 kWh ne se recharge pas sur secteur : elle se remplit au freinage et assiste le moteur thermique. L'Atto 3 Evo annonce 500 km par charge, de quoi couvrir une semaine de trajets quotidiens sans y penser. Surtout, sa recharge rapide grimpe désormais à 150 kW, contre 88 kW pour l'Atto 3 précédent : comptez environ 25 à 30 minutes pour passer de 10 à 80 % sur une borne rapide, ce qui rend les longs trajets bien plus fluides. L'Atto 3 Evo s'adresse en priorité aux conducteurs disposant d'une prise à domicile ou au travail ; sans solution de recharge régulière, le C-HR reste l'option la plus simple (voir <a href="/actualites/hybride-vs-phev-comparatif-mg-byd">notre comparatif hybride et PHEV</a>).</p>
+
+<h2>Coût d'usage : environ 465 € d'économie par an pour le BYD</h2>
+<p>Notre comparateur donne 3,4 €/100 km pour l'Atto 3 Evo contre 6,5 €/100 km pour le C-HR Hybride, soit 3,1 € d'écart tous les 100 km. Sur 15 000 km par an, cela représente environ 510 € d'énergie pour le BYD contre 975 € pour le Toyota, soit 465 € d'économie annuelle, davantage avec un tarif heures creuses. À ce rythme, les 7 000 € d'écart à l'achat demandent une quinzaine d'années pour être amortis sur la seule énergie ; pour un gros rouleur (30 000 km par an), l'économie atteint environ 930 € par an et le point d'équilibre tombe autour de 7 ans et demi, nettement moins en cas d'aide à l'achat. L'entretien de l'électrique est en outre plus léger (pas de vidange, freins ménagés par la régénération), même si l'hybride Toyota reste lui aussi très économique à entretenir.</p>
+
+<h2>Gabarit, coffre et sécurité : le BYD plus logeable</h2>
+<p>L'Atto 3 Evo mesure 4 455 mm contre 4 360 mm pour le C-HR, soit 95 mm de plus, et cela se ressent à bord : son plancher plat et son empattement généreux offrent davantage d'espace aux jambes à l'arrière, là où la ligne plongeante du C-HR pénalise la garde au toit et la luminosité. Le coffre suit la même logique : 440 litres pour le BYD contre 388 pour le Toyota, soit 52 litres de plus. Sécurité : égalité à 5 étoiles Euro NCAP (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>). Égalité aussi sur la technologie (7/10 chacun) : l'Atto 3 Evo mise sur son grand écran central rotatif, ses mises à jour à distance et une dotation très complète dès l'entrée de gamme, tandis que le C-HR propose une interface Toyota plus sobre, un pack d'aides à la conduite riche et une finition soignée.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>BYD Atto 3 Evo</strong> : pour ceux qui peuvent recharger à domicile ou au travail, veulent un SUV vif et silencieux, plus d'espace à l'arrière et dans le coffre, et un budget énergie réduit de moitié.</li>
+  <li><strong>Toyota C-HR Hybride</strong> : pour ceux qui n'ont pas de borne, avalent souvent de longues distances, veulent dépenser 7 000 € de moins et privilégient un style de coupé, la fiabilité éprouvée de l'hybride Toyota et une revente sereine.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p>Le <strong>BYD Atto 3 Evo</strong> l'emporte sur la puissance, les accélérations, l'espace à bord, le coffre, la garantie et le coût d'usage ; le <strong>Toyota C-HR Hybride</strong> sur le prix, l'autonomie totale, la simplicité de ravitaillement et la valeur de revente, avec une égalité sur la sécurité et la technologie. Pour une famille équipée d'une prise de recharge, l'Atto 3 Evo est le choix le plus complet, d'autant plus si une aide à l'achat réduit l'écart de prix. Pour un usage mixte sans borne à domicile, le C-HR reste une valeur sûre. Comparez aussi l'Atto 3 Evo au <a href="/comparateur/byd-atto-3-evo-vs-hyundai-kona">Hyundai Kona Hybride</a>, le C-HR au <a href="/comparateur/byd-atto-3-vs-toyota-c-hr">BYD Atto 3</a> et au <a href="/comparateur/byd-atto-2-vs-toyota-c-hr">BYD Atto 2</a>, et testez les deux modèles dans <a href="/comparateur/byd-atto-3-evo-vs-toyota-c-hr">notre comparateur</a>.</p>
+`,
+  },
+  {
     slug: 'mg5-vs-toyota-corolla-hybride-break-electrique-chinois-ou-compacte-hybride-japonaise',
     title: 'MG5 vs Toyota Corolla Hybride : break électrique chinois ou compacte hybride japonaise, lequel choisir en 2026 ?',
     excerpt:
