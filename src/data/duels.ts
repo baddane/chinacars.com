@@ -272,6 +272,7 @@ export const COMPARISON_DUELS: Array<[string, string]> = [
   ['byd-sealion-7', 'citroen-c5-aircross'],
   ['mg5', 'toyota-corolla'],
   ['byd-atto-3-evo', 'toyota-c-hr'],
+  ['geely-geometry-c', 'vw-golf'],
 ];
 
 export function duelSlug(a: string, b: string): string {

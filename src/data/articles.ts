@@ -19,6 +19,50 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'geely-geometry-c-vs-vw-golf-suv-compact-electrique-chinois-ou-compacte-essence-allemande',
+    title: 'Geely Geometry C vs Volkswagen Golf : SUV compact électrique chinois ou compacte essence allemande, lequel choisir en 2026 ?',
+    excerpt:
+      "Le Geely Geometry C aligne 54 ch de plus, 1,6 seconde d'avance sur le 0 à 100 km/h, 3 ans de garantie supplémentaires et environ 615 € d'énergie économisés chaque année. La Volkswagen Golf répond par 3 000 € de moins, 1 050 km d'autonomie et une technologie plus aboutie. Lequel choisir ? Verdict chiffré.",
+    image: '/cars/geely-geometry-c.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-04T09:00:00+02:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux références, deux époques</h2>
+<p>La Volkswagen Golf (30 000 €, 4,28 m) est la compacte de référence en Europe depuis près d'un demi-siècle : une motorisation essence de 150 ch, une qualité de fabrication réputée et un réseau présent partout. Le Geely Geometry C (33 000 €, 4,43 m) est un SUV compact 100 % électrique signé par le groupe propriétaire de Volvo : 204 ch, une batterie de 53 kWh, une recharge rapide à 100 kW et une autonomie annoncée de 400 km. Des formats différents, mais une même cible : le conducteur qui cherche une voiture polyvalente autour de 30 000 €, et qui hésite entre rester fidèle au thermique ou passer à l'électrique. Pour d'autres duels de ces modèles, voir <a href="/actualites/geely-geometry-c-vs-toyota-c-hr-suv-compact-electrique-hybride">Geely Geometry C vs Toyota C-HR</a> et <a href="/actualites/byd-seal-5-dmi-vs-vw-golf-berline-phev-compacte-essence">BYD Seal 5 DM-i vs Volkswagen Golf</a>.</p>
+
+<h2>Prix et garantie : la Golf moins chère, le Geely bien mieux garanti</h2>
+<p>La Volkswagen Golf démarre à 30 000 € dans notre comparateur, contre 33 000 € pour le Geely Geometry C : 3 000 € d'écart, soit 10 % de plus pour le chinois. Les aides à l'achat d'un véhicule électrique, lorsque le Geometry C y est éligible, peuvent effacer tout ou partie de cette différence. Côté garantie, l'écart est spectaculaire : 5 ans chez Geely contre 2 ans seulement chez Volkswagen, soit 3 années de couverture d'origine en plus (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). La Golf conserve en revanche l'avantage d'une cote d'occasion très stable, là où les marques chinoises doivent encore faire leurs preuves sur la revente (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Performances : avantage net au Geely</h2>
+<ul>
+  <li><strong>Geely Geometry C</strong> : 204 ch, 0 à 100 km/h en 6,9 s.</li>
+  <li><strong>Volkswagen Golf</strong> : 150 ch, 0 à 100 km/h en 8,5 s.</li>
+</ul>
+<p>Avec 54 ch de plus et 1,6 seconde d'avance sur le 0 à 100 km/h, le Geometry C domine ce chapitre. Son couple instantané le rend très vif en ville et lors des insertions, dans un silence que le moteur essence de la Golf ne peut pas égaler. La Golf garde pour elle un châssis remarquablement équilibré, un poids contenu et une précision de conduite qui restent la signature de la compacte allemande, notamment sur route sinueuse. Le Geely, plus haut et plus lourd avec sa batterie, privilégie le confort et la douceur plutôt que l'agilité.</p>
+
+<h2>Autonomie et recharge : 1 050 km contre 400 km</h2>
+<p>L'argument majeur de la Golf : environ 1 050 km entre deux pleins, plus de deux fois et demie l'autonomie du Geometry C, et cinq minutes à la pompe pour repartir. Le Geely annonce 400 km par charge, ce qui couvre largement les trajets quotidiens et la plupart des week-ends, mais impose des arrêts sur les longs trajets autoroutiers, où l'autonomie réelle baisse sensiblement (voir <a href="/actualites/geely-geometry-c-autonomie-autoroute-casa-rabat">notre test du Geometry C sur autoroute</a>). Sa recharge rapide à 100 kW permet de passer de 30 à 80 % en une trentaine de minutes sur une borne rapide. Le Geometry C s'adresse donc en priorité aux conducteurs disposant d'une prise à domicile ou au travail ; sans solution de recharge régulière, la Golf reste l'option la plus simple.</p>
+
+<h2>Coût d'usage : environ 615 € d'économie par an pour le Geely</h2>
+<p>Notre comparateur donne 3,4 €/100 km pour le Geometry C contre 7,5 €/100 km pour la Golf essence, soit 4,1 € d'écart tous les 100 km. Sur 15 000 km par an, cela représente environ 510 € d'énergie pour le Geely contre 1 125 € pour la Volkswagen, soit 615 € d'économie annuelle, davantage avec un tarif heures creuses. À ce rythme, les 3 000 € d'écart à l'achat sont amortis en moins de 5 ans sur la seule énergie ; pour un gros rouleur (30 000 km par an), l'économie atteint environ 1 230 € par an et le point d'équilibre tombe autour de 2 ans et demi, voire immédiatement en cas d'aide à l'achat. L'entretien de l'électrique est en outre plus léger : pas de vidange, pas d'embrayage ni de courroie, et des freins ménagés par la régénération.</p>
+
+<h2>Gabarit, coffre et sécurité : coffre identique, plus d'espace dans le Geely</h2>
+<p>Le Geometry C mesure 4 432 mm contre 4 284 mm pour la Golf, soit 148 mm de plus, et son plancher plat libère de la place pour les jambes des passagers arrière, avec une position de conduite plus haute appréciée en ville. Surprise en revanche du côté du coffre : 380 litres pour le Geely contre 381 pour la Golf, une égalité de fait malgré le gabarit plus imposant du chinois. Sécurité : égalité à 5 étoiles Euro NCAP (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>). Sur la technologie, la Golf prend l'avantage (7/10 contre 6/10) avec son cockpit numérique, son affichage tête haute en option et des aides à la conduite très abouties, tandis que le Geometry C propose une dotation généreuse dès l'entrée de gamme mais une interface moins fluide.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>Geely Geometry C</strong> : pour ceux qui peuvent recharger à domicile ou au travail, roulent surtout en ville et en périphérie, veulent une voiture vive et silencieuse, une garantie longue et un budget énergie divisé par plus de deux.</li>
+  <li><strong>Volkswagen Golf</strong> : pour ceux qui n'ont pas de borne, avalent souvent de longues distances, veulent dépenser 3 000 € de moins et privilégient l'agrément de conduite, la finition allemande, un réseau dense et une revente sereine.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p>Le <strong>Geely Geometry C</strong> l'emporte sur la puissance, les accélérations, l'espace à bord, la garantie et le coût d'usage ; la <strong>Volkswagen Golf</strong> sur le prix, l'autonomie totale, la technologie et la valeur de revente, avec une égalité sur la sécurité et le coffre. Pour un conducteur équipé d'une prise de recharge, le Geometry C est le choix le plus rationnel : il rattrape son surcoût en quelques années et offre trois ans de garantie en plus. Pour un usage autoroutier fréquent sans borne à domicile, la Golf reste une valeur sûre. Comparez aussi le Geometry C au <a href="/comparateur/geely-geometry-c-vs-toyota-c-hr">Toyota C-HR</a> et au <a href="/comparateur/byd-atto-3-vs-geely-geometry-c">BYD Atto 3</a>, la Golf au <a href="/comparateur/byd-seal-5-dmi-vs-vw-golf">BYD Seal 5 DM-i</a>, et testez les deux modèles dans <a href="/comparateur/geely-geometry-c-vs-vw-golf">notre comparateur</a>.</p>
+`,
+  },
+  {
     slug: 'byd-atto-3-evo-vs-toyota-c-hr-hybride-suv-compact-electrique-chinois-ou-hybride-japonais',
     title: 'BYD Atto 3 Evo vs Toyota C-HR Hybride : SUV compact électrique chinois ou hybride japonais, lequel choisir en 2026 ?',
     excerpt:
