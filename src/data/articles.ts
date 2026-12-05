@@ -19,6 +19,50 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'gwm-ora-03-vs-renault-5-e-tech-citadine-electrique-retro-chinoise-ou-francaise',
+    title: 'GWM Ora 03 vs Renault 5 E-Tech : citadine électrique rétro chinoise ou française, laquelle choisir en 2026 ?',
+    excerpt:
+      "La GWM Ora 03 aligne 21 ch de plus, une batterie de 63 kWh, 5 étoiles Euro NCAP et 4 ans de garantie supplémentaires. La Renault 5 E-Tech répond par 5 000 € de moins, 60 km d'autonomie en plus, une recharge à 100 kW et un coffre plus grand de 98 litres. Laquelle choisir ? Verdict chiffré.",
+    image: '/cars/gwm-ora-03.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-05T09:00:00+02:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Le duel des citadines néo-rétro</h2>
+<p>Elles partagent la même philosophie : un style qui puise dans le passé, une motorisation 100 % électrique et une vocation urbaine. La Renault 5 E-Tech (25 000 €, 3,92 m) ressuscite une icône française des années 1970 avec 150 ch, une batterie de 52 kWh et une recharge rapide à 100 kW. La GWM Ora 03 (30 000 €, 4,24 m), ex-Funky Cat, joue la carte des rondeurs inspirées des berlines des années 1950 avec 171 ch et une batterie de 63 kWh. Même public visé, celui qui veut une électrique pleine de caractère pour la ville, mais deux approches bien différentes du rapport prix-prestations. Pour d'autres duels de l'Ora 03, voir <a href="/actualites/gwm-ora-03-vs-peugeot-e-208-citadine-electrique-prix-autonomie">GWM Ora 03 vs Peugeot e-208</a> et <a href="/actualites/gwm-ora-03-vs-mg3-hybrid-design-retro-efficacite">GWM Ora 03 vs MG3 Hybrid+</a>.</p>
+
+<h2>Prix et garantie : la Renault moins chère, la GWM bien mieux garantie</h2>
+<p>La Renault 5 E-Tech démarre à 25 000 € dans notre comparateur, contre 30 000 € pour la GWM Ora 03 : 5 000 € d'écart, soit 20 % de plus pour la chinoise. C'est l'argument massue de la française, d'autant que sa production en France lui permet de rester éligible aux aides à l'achat conditionnées au score environnemental. Côté garantie, la tendance s'inverse nettement : 7 ans chez GWM contre 3 ans chez Renault, soit 4 années de couverture d'origine en plus (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Sur la revente, la R5 bénéficie d'une forte demande et d'un réseau très dense, là où la jeune marque Ora doit encore installer sa cote (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Performances : quasi-égalité</h2>
+<ul>
+  <li><strong>GWM Ora 03</strong> : 171 ch, 0 à 100 km/h en 8,2 s.</li>
+  <li><strong>Renault 5 E-Tech</strong> : 150 ch, 0 à 100 km/h en 8,0 s.</li>
+</ul>
+<p>Malgré ses 21 ch de plus, l'Ora 03 concède 0,2 seconde à la R5 sur le 0 à 100 km/h : la Renault, plus courte et plus légère, compense son déficit de puissance. Dans la pratique, les deux offrent des reprises vives et le couple instantané propre à l'électrique, largement suffisant en ville comme sur voie rapide. La R5 se distingue par un châssis plus incisif et une direction plus directe, très agréable sur route ; l'Ora 03, plus longue et plus souple, privilégie le confort de suspension et le silence de roulement.</p>
+
+<h2>Autonomie et recharge : avantage Renault malgré une batterie plus petite</h2>
+<p>Paradoxe de ce duel : avec 52 kWh, la Renault 5 annonce 400 km d'autonomie, soit 60 km de plus que l'Ora 03 (340 km) qui embarque pourtant 63 kWh. La R5 est nettement plus efficiente, grâce à sa plateforme dédiée AmpR Small, sa compacité et son poids contenu. L'écart se creuse à la recharge : 100 kW en pointe pour la française contre 64 kW pour la chinoise, de quoi passer de 15 à 80 % en une trentaine de minutes sur la R5, contre près de 45 minutes sur l'Ora 03. Pour les trajets occasionnels sur autoroute, la Renault est donc la plus simple à vivre ; pour un usage strictement urbain et périurbain avec recharge à domicile, la différence s'estompe.</p>
+
+<h2>Coût d'usage : un écart minime</h2>
+<p>Notre comparateur donne 3,4 €/100 km pour la R5 contre 3,6 €/100 km pour l'Ora 03, soit 0,2 € d'écart tous les 100 km. Sur 15 000 km par an, cela représente environ 510 € d'énergie pour la Renault contre 540 € pour la GWM : à peine 30 € d'économie annuelle en faveur de la française, 60 € pour un gros rouleur à 30 000 km. Autant dire que le coût d'usage ne départagera pas ces deux citadines : c'est le prix d'achat et la garantie qui feront la différence. L'entretien reste dans les deux cas réduit au minimum : pas de vidange, pas d'embrayage, et des plaquettes ménagées par le freinage régénératif.</p>
+
+<h2>Gabarit, coffre et sécurité : plus d'espace dans la GWM, plus de coffre dans la Renault</h2>
+<p>L'Ora 03 mesure 4 235 mm contre 3 922 mm pour la R5, soit 313 mm de plus : un vrai segment d'écart, qui se ressent sur l'espace aux jambes à l'arrière, plus généreux dans la chinoise. Pourtant, c'est la Renault qui offre le plus grand coffre, 326 litres contre 228 litres seulement pour l'Ora 03, soit 98 litres de plus. La R5, plus courte, reste aussi plus facile à garer en centre-ville. Sécurité : avantage GWM avec 5 étoiles Euro NCAP contre 4 pour la Renault (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>). Sur la technologie, la R5 prend l'ascendant (7/10 contre 6/10) avec son système multimédia OpenR Link sous Google intégré, très fluide, là où l'Ora 03 propose une dotation riche mais une interface moins aboutie.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>GWM Ora 03</strong> : pour ceux qui veulent davantage d'espace aux places arrière, la sécurité maximale à 5 étoiles, une garantie de 7 ans pour garder leur voiture longtemps et un style rétro très affirmé.</li>
+  <li><strong>Renault 5 E-Tech</strong> : pour ceux qui veulent dépenser 5 000 € de moins, rouler plus loin, recharger plus vite, profiter d'un coffre plus logeable, d'un multimédia de référence et d'un réseau d'après-vente présent partout.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p>La <strong>Renault 5 E-Tech</strong> l'emporte sur le prix, l'autonomie, la recharge rapide, le coffre, la technologie et, de justesse, sur les accélérations et le coût d'usage ; la <strong>GWM Ora 03</strong> sur la puissance, la capacité de batterie, l'habitabilité, la sécurité et surtout la garantie. Pour la majorité des acheteurs de citadine électrique, la R5 est le choix le plus rationnel : moins chère, plus efficiente et plus polyvalente. L'Ora 03 garde des arguments pour les familles qui transportent régulièrement des passagers à l'arrière et pour ceux qui privilégient la tranquillité d'une garantie de 7 ans. Comparez aussi l'Ora 03 à la <a href="/comparateur/gwm-ora-03-vs-peugeot-e-208">Peugeot e-208</a> et à la <a href="/comparateur/byd-seagull-vs-gwm-ora-03">BYD Dolphin Surf</a>, la R5 à la <a href="/comparateur/byd-seagull-vs-renault-5-e-tech">BYD Dolphin Surf</a>, découvrez <a href="/actualites/5-meilleures-citadines-chinoises-ville">notre sélection des meilleures citadines chinoises</a> et testez les deux modèles dans <a href="/comparateur/gwm-ora-03-vs-renault-5-e-tech">notre comparateur</a>.</p>
+`,
+  },
+  {
     slug: 'geely-geometry-c-vs-vw-golf-suv-compact-electrique-chinois-ou-compacte-essence-allemande',
     title: 'Geely Geometry C vs Volkswagen Golf : SUV compact électrique chinois ou compacte essence allemande, lequel choisir en 2026 ?',
     excerpt:
