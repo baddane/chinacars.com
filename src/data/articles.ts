@@ -19,6 +19,50 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'byd-seal-u-vs-citroen-c5-aircross-hybride-suv-familial-electrique-chinois-ou-hybride-francais',
+    title: 'BYD Seal U vs Citroën C5 Aircross Hybride : SUV familial électrique chinois ou hybride français, lequel choisir en 2026 ?',
+    excerpt:
+      "Le BYD Seal U aligne 38 ch de plus, une batterie de 87 kWh, une recharge à 140 kW, un coût d'usage divisé par deux et 4 ans de garantie supplémentaires. Le Citroën C5 Aircross Hybride répond par 7 600 € de moins, 1 000 km d'autonomie sans recharge et un coffre plus grand de 155 litres. Lequel choisir ? Verdict chiffré.",
+    image: '/cars/byd-seal-u.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-06T09:00:00+02:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux visions du SUV familial</h2>
+<p>Ils visent la même clientèle, celle des familles qui cherchent un SUV spacieux pour le quotidien et les vacances, mais avec deux philosophies opposées. Le BYD Seal U (43 600 €, 4,79 m) mise sur le 100 % électrique avec 218 ch, une imposante batterie Blade de 87 kWh et 500 km d'autonomie. Le Citroën C5 Aircross Hybride (36 000 €, 4,50 m) reste fidèle à l'hybride simple, non rechargeable : 180 ch, une petite batterie de 1,5 kWh et aucune contrainte de branchement. Électrique sans compromis contre hybride sans prise de tête : voici le match chiffré. Pour d'autres duels du Seal U, voir <a href="/actualites/byd-seal-u-vs-peugeot-3008-suv-familial-electrique-hybride">BYD Seal U vs Peugeot 3008</a> et <a href="/actualites/byd-seal-u-vs-mg-hs-hybrid-suv-familial-electrique-ou-hybride">BYD Seal U vs MG HS Hybrid+</a>.</p>
+
+<h2>Prix et garantie : la Citroën moins chère, la BYD bien mieux garantie</h2>
+<p>Le C5 Aircross Hybride démarre à 36 000 € dans notre comparateur, contre 43 600 € pour le Seal U : 7 600 € d'écart, soit environ 21 % de plus pour le chinois. C'est l'argument principal de la Citroën. Côté garantie, en revanche, BYD écrase la concurrence : 6 ans contre 2 ans seulement chez Citroën, soit 4 années de couverture d'origine en plus, un atout décisif pour qui garde sa voiture longtemps (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Sur la revente, le C5 Aircross profite d'un réseau dense et d'une cote installée, quand BYD doit encore consolider la sienne en Europe (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Performances : plus de puissance pour le BYD, pas plus de vivacité</h2>
+<ul>
+  <li><strong>BYD Seal U</strong> : 218 ch, 0 à 100 km/h en 8,9 s.</li>
+  <li><strong>Citroën C5 Aircross Hybride</strong> : 180 ch, 0 à 100 km/h en 8,7 s.</li>
+</ul>
+<p>Malgré ses 38 ch de plus, le Seal U concède 0,2 seconde au Citroën sur le 0 à 100 km/h : sa grosse batterie pèse lourd sur la balance. Au quotidien, le BYD reprend toutefois l'avantage grâce au couple instantané de son moteur électrique, qui rend les insertions et les dépassements plus naturels, dans un silence total. Le C5 Aircross mise sur le confort, sa signature : suspensions à butées hydrauliques progressives et sièges moelleux en font l'un des SUV les plus doux du marché, même si le moteur thermique se fait entendre lors des fortes accélérations.</p>
+
+<h2>Autonomie et recharge : deux usages différents</h2>
+<p>Le C5 Aircross Hybride annonce 1 000 km entre deux pleins, deux fois plus que les 500 km du Seal U, et se ravitaille en cinq minutes à n'importe quelle station. C'est l'argument de la tranquillité pour les gros rouleurs sans borne à domicile. Le BYD répond avec la plus grosse batterie de ce segment (87 kWh) et une recharge rapide à 140 kW, de quoi récupérer l'essentiel de son autonomie en une trentaine de minutes sur autoroute. Avec une prise à la maison, il démarre chaque matin « plein », et les 500 km couvrent sans difficulté la quasi-totalité des trajets familiaux. Le Citroën, lui, ne se recharge pas : sa batterie de 1,5 kWh ne sert qu'à assister le moteur essence en ville.</p>
+
+<h2>Coût d'usage : le BYD divise la facture par deux</h2>
+<p>Notre comparateur donne 3,5 €/100 km pour le Seal U contre 7,0 €/100 km pour le C5 Aircross Hybride : le double. Sur 15 000 km par an, cela représente environ 525 € d'énergie pour le BYD contre 1 050 € pour la Citroën, soit 525 € d'économie annuelle ; pour un gros rouleur à 30 000 km, l'écart grimpe à 1 050 € par an. À ce rythme, le surcoût de 7 600 € à l'achat se rentabilise en un peu plus de 7 ans pour un gros rouleur, beaucoup plus pour un usage modéré, hors aides à l'achat et avantages fiscaux pour les professionnels. L'entretien penche aussi vers l'électrique : pas de vidange, pas de courroie, et des freins ménagés par la régénération.</p>
+
+<h2>Gabarit, coffre et sécurité : plus long chez BYD, plus logeable chez Citroën</h2>
+<p>Le Seal U mesure 4 785 mm contre 4 500 mm pour le C5 Aircross, soit 285 mm de plus, qui se traduisent par un espace aux jambes très généreux à l'arrière et un plancher plat. Pourtant, c'est la Citroën qui offre le plus grand coffre : 580 litres contre 425 litres, soit 155 litres de plus, avec en prime trois sièges arrière individuels coulissants, une rareté dans la catégorie. Sécurité : égalité parfaite avec 5 étoiles Euro NCAP de part et d'autre (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>). Sur la technologie, le BYD prend l'ascendant (7/10 contre 6/10) avec son grand écran central rotatif, sa dotation très complète en série et ses mises à jour à distance.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>BYD Seal U</strong> : pour les familles qui peuvent recharger à domicile, veulent diviser par deux leur budget énergie, profiter du silence de l'électrique, d'une habitabilité arrière record et d'une garantie de 6 ans.</li>
+  <li><strong>Citroën C5 Aircross Hybride</strong> : pour ceux qui veulent dépenser 7 600 € de moins, n'ont pas de borne, avalent régulièrement de longues distances sans vouloir planifier leurs arrêts, et privilégient le confort de suspension et le volume de coffre.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p>Le <strong>BYD Seal U</strong> l'emporte sur la puissance, la recharge, le coût d'usage, l'habitabilité, la technologie et surtout la garantie ; le <strong>Citroën C5 Aircross Hybride</strong> sur le prix, l'autonomie, le coffre et, de justesse, sur les accélérations. Égalité sur la sécurité. Pour une famille équipée d'une prise à domicile, le Seal U est le choix le plus rationnel sur la durée : son surcoût se compense en partie par l'énergie économisée, et sa garantie de 6 ans sécurise l'investissement. Le C5 Aircross reste la solution la plus simple et la plus abordable pour ceux qui ne peuvent pas recharger. Comparez aussi le Seal U au <a href="/comparateur/byd-seal-u-vs-peugeot-3008">Peugeot 3008</a> et au <a href="/comparateur/byd-seal-u-vs-hyundai-tucson">Hyundai Tucson</a>, le C5 Aircross au <a href="/comparateur/mg-hs-hybrid-vs-citroen-c5-aircross">MG HS Hybrid+</a> et au <a href="/comparateur/byd-sealion-7-vs-citroen-c5-aircross">BYD Sealion 7</a>, et testez les deux modèles dans <a href="/comparateur/byd-seal-u-vs-citroen-c5-aircross">notre comparateur</a>.</p>
+`,
+  },
+  {
     slug: 'gwm-ora-03-vs-renault-5-e-tech-citadine-electrique-retro-chinoise-ou-francaise',
     title: 'GWM Ora 03 vs Renault 5 E-Tech : citadine électrique rétro chinoise ou française, laquelle choisir en 2026 ?',
     excerpt:
