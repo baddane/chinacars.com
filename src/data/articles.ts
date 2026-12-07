@@ -19,6 +19,50 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'zeekr-x-vs-vw-t-roc-suv-compact-electrique-premium-chinois-ou-essence-allemand',
+    title: 'Zeekr X vs Volkswagen T-Roc : SUV compact électrique premium chinois ou essence allemand, lequel choisir en 2026 ?',
+    excerpt:
+      "Le Zeekr X aligne 278 ch de plus, un 0 à 100 km/h en 3,8 s, une recharge à 150 kW, un coût d'usage divisé par plus de deux et 3 ans de garantie supplémentaires. Le Volkswagen T-Roc répond par 13 000 € de moins, 1 000 km d'autonomie et un coffre plus grand de 83 litres. Lequel choisir ? Verdict chiffré.",
+    image: '/cars/zeekr-x.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-07T09:00:00+02:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux façons de voir le SUV compact</h2>
+<p>Sur le papier, ils jouent dans la même cour : celle des SUV compacts d'environ 4,30 à 4,45 m, taillés pour la ville et les week-ends. Dans les faits, tout les oppose. Le Zeekr X (45 000 €, 4,43 m), issu du groupe Geely et cousin technique de la Volvo EX30, est un SUV électrique premium survitaminé : 428 ch, deux moteurs, batterie de 66 kWh et 440 km d'autonomie. Le Volkswagen T-Roc (32 000 €, 4,23 m), best-seller européen tout juste renouvelé, reste fidèle à l'essence : 150 ch, boîte automatique et la rassurante signature Volkswagen. Électrique haut de gamme contre thermique de référence : voici le match chiffré. Pour d'autres duels du Zeekr X, voir <a href="/actualites/zeekr-x-vs-volvo-ex30-cousins-chinois">Zeekr X vs Volvo EX30</a> et <a href="/actualites/zeekr-x-vs-byd-atto-3-evo-suv-compact-premium-ou-suv-electrique-polyvalent">Zeekr X vs BYD Atto 3 Evo</a>.</p>
+
+<h2>Prix et garantie : le T-Roc moins cher, le Zeekr mieux garanti</h2>
+<p>Le T-Roc démarre à 32 000 € dans notre comparateur, contre 45 000 € pour le Zeekr X : 13 000 € d'écart, soit environ 41 % de plus pour le chinois. C'est l'argument massue de la Volkswagen. Côté garantie, en revanche, Zeekr prend nettement l'avantage : 5 ans contre 2 ans seulement chez Volkswagen, soit 3 années de couverture d'origine en plus (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Sur la revente, le T-Roc bénéficie d'une cote solide et d'un réseau omniprésent, quand Zeekr, arrivé récemment en Europe, doit encore installer sa marque et sa valeur résiduelle (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Performances : le Zeekr joue dans une autre catégorie</h2>
+<ul>
+  <li><strong>Zeekr X</strong> : 428 ch, 0 à 100 km/h en 3,8 s.</li>
+  <li><strong>Volkswagen T-Roc</strong> : 150 ch, 0 à 100 km/h en 8,4 s.</li>
+</ul>
+<p>Avec 278 ch de plus, le Zeekr X boucle le 0 à 100 km/h 4,6 secondes plus vite que le T-Roc : des chronos de sportive, inédits dans ce segment. Sa transmission intégrale assure en prime une motricité sans faille sous la pluie. Le T-Roc n'a pas à rougir pour autant : ses 150 ch suffisent largement au quotidien, son châssis est équilibré et sa boîte DSG bien calibrée. Mais en agrément pur, le silence et le couple instantané de l'électrique donnent au Zeekr une longueur d'avance, en ville comme lors des dépassements.</p>
+
+<h2>Autonomie et recharge : avantage au thermique pour les grands trajets</h2>
+<p>Le T-Roc annonce environ 1 000 km entre deux pleins, plus du double des 440 km du Zeekr X, et se ravitaille en cinq minutes partout. C'est l'argument de la liberté totale pour ceux qui n'ont pas de borne. Le Zeekr réplique avec une recharge rapide à 150 kW, de quoi passer de 10 à 80 % en une trentaine de minutes sur autoroute (voir <a href="/actualites/charge-800v-zeekr-xpeng-humilient-constructeurs-historiques">notre dossier sur la recharge chez Zeekr et XPeng</a>). Avec une prise à domicile, il repart chaque matin « plein », et ses 440 km couvrent sans difficulté une semaine de trajets domicile-travail.</p>
+
+<h2>Coût d'usage : le Zeekr divise la facture par plus de deux</h2>
+<p>Notre comparateur donne 3,4 €/100 km pour le Zeekr X contre 7,6 €/100 km pour le T-Roc. Sur 15 000 km par an, cela représente environ 510 € d'énergie pour le Zeekr contre 1 140 € pour la Volkswagen, soit 630 € d'économie annuelle ; pour un gros rouleur à 30 000 km, l'écart grimpe à 1 260 € par an. Le surcoût de 13 000 € à l'achat ne se rentabilise donc qu'en une dizaine d'années, même pour un gros rouleur, hors aides à l'achat et avantages fiscaux pour les professionnels. L'entretien penche aussi vers l'électrique : pas de vidange, pas d'embrayage, et des freins ménagés par la régénération.</p>
+
+<h2>Gabarit, coffre et sécurité : plus long chez Zeekr, plus logeable chez Volkswagen</h2>
+<p>Le Zeekr X mesure 4 432 mm contre 4 234 mm pour le T-Roc, soit 198 mm de plus, mais c'est la Volkswagen qui offre le plus grand coffre : 445 litres contre 362 litres, soit 83 litres de plus, un vrai plus pour les familles. Le Zeekr compense en partie avec un plancher plat et un petit rangement sous le capot avant. Sécurité : égalité avec 5 étoiles Euro NCAP de part et d'autre (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>). Sur la technologie, le Zeekr domine (8/10 contre 6/10) : grand écran central, combiné numérique, sono haut de gamme, toit panoramique, aides à la conduite très complètes et mises à jour à distance, là où le T-Roc reste plus classique.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>Zeekr X</strong> : pour ceux qui peuvent recharger à domicile, veulent des performances de sportive, une finition premium, une dotation technologique de pointe, un coût d'usage minimal et une garantie de 5 ans.</li>
+  <li><strong>Volkswagen T-Roc</strong> : pour ceux qui veulent dépenser 13 000 € de moins, n'ont pas de borne, avalent de longues distances sans planifier leurs arrêts, privilégient le volume de coffre et la valeur de revente d'une marque installée.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p>Le <strong>Zeekr X</strong> l'emporte sur la puissance, les accélérations, le coût d'usage, la technologie et la garantie ; le <strong>Volkswagen T-Roc</strong> sur le prix, l'autonomie, le coffre et la valeur de revente. Égalité sur la sécurité. Pour un acheteur équipé d'une prise à domicile et prêt à investir, le Zeekr X offre une expérience premium et des performances que le T-Roc ne peut approcher, avec une facture énergétique divisée par plus de deux. Le T-Roc reste le choix le plus rationnel pour un budget serré ou un usage routier intensif sans recharge. Comparez aussi le Zeekr X au <a href="/comparateur/zeekr-x-vs-byd-atto-3">BYD Atto 3</a> et au <a href="/comparateur/zeekr-x-vs-xpeng-g6">XPeng G6</a>, le T-Roc au <a href="/comparateur/mg-zs-hybrid-vs-vw-t-roc">MG ZS Hybrid+</a> et à l'<a href="/comparateur/omoda-5-shs-h-vs-vw-t-roc">Omoda 5 SHS-H</a>, et testez les deux modèles dans <a href="/comparateur/zeekr-x-vs-vw-t-roc">notre comparateur</a>.</p>
+`,
+  },
+  {
     slug: 'byd-seal-u-vs-citroen-c5-aircross-hybride-suv-familial-electrique-chinois-ou-hybride-francais',
     title: 'BYD Seal U vs Citroën C5 Aircross Hybride : SUV familial électrique chinois ou hybride français, lequel choisir en 2026 ?',
     excerpt:
