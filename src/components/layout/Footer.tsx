@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Car, Facebook, Twitter, Instagram, Youtube } from 'lucide-react';
+import { Car } from 'lucide-react';
 import CookieSettingsButton from '@/src/components/legal/CookieSettingsButton';
 import NewsletterForm from '@/src/components/layout/NewsletterForm';
 
@@ -26,12 +26,6 @@ const footerNavigation = {
     { name: 'Confidentialité', href: '/confidentialite' },
     { name: 'Crédits photos', href: '/credits-images' },
   ],
-  social: [
-    { name: 'Facebook', href: '#', icon: Facebook },
-    { name: 'Instagram', href: '#', icon: Instagram },
-    { name: 'Twitter', href: '#', icon: Twitter },
-    { name: 'YouTube', href: '#', icon: Youtube },
-  ],
 };
 
 export default function Footer() {
@@ -50,21 +44,9 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm leading-6 text-gray-300 max-w-xs">
-              Votre source n°1 d&apos;actualités, de tests et de prix sur les voitures
-              chinoises, pour toute l&apos;audience francophone.
+              Comparatifs chiffrés et actualités des voitures chinoises face à leurs
+              rivales européennes et japonaises, pour l&apos;audience francophone.
             </p>
-            <div className="flex space-x-6">
-              {footerNavigation.social.map((item) => (
-                <a
-                  key={item.name}
-                  href={item.href}
-                  className="text-gray-400 hover:text-gray-300"
-                >
-                  <span className="sr-only">{item.name}</span>
-                  <item.icon className="h-6 w-6" aria-hidden="true" />
-                </a>
-              ))}
-            </div>
           </div>
           <div className="mt-16 grid grid-cols-2 gap-8 xl:col-span-2 xl:mt-0">
             <div className="md:grid md:grid-cols-3 md:gap-8">
