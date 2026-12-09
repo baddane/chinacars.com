@@ -1,4 +1,3 @@
-const WANDALOO_BASE = 'https://www.wandaloo.com/files/Voiture-Neuve/';
 
 // Ordered most-specific first so the first match wins
 const MODEL_IMAGE_MAP: [string, string][] = [
@@ -257,67 +256,104 @@ const ARTICLE_IMAGE_OVERRIDES: Record<string, string> = {
 };
 
 /**
- * Pool de repli 100 % sur-thème : de vraies photos de voitures chinoises
- * (wandaloo.com), utilisé pour les articles génériques (guides, sélections,
- * analyses) qui ne citent pas un modèle précis dans leur slug. Choisi de
- * façon déterministe par slug pour garantir de la variété.
+ * Les photos sont désormais TOUTES servies depuis public/cars/ (Wikimedia
+ * Commons, licences libres, créditées sur /credits-images). Les anciens noms
+ * de fichiers wandaloo.com ci-dessus servent seulement de clé de modèle :
+ * WANDALOO_TO_LOCAL les convertit en photo locale. Raison : les images
+ * chargées depuis wandaloo.com n'avaient aucune licence (risque droit
+ * d'auteur, motif fréquent de refus AdSense).
  */
+const LOCAL = (slug: string) => `/cars/${slug}.jpg`;
+
+const WANDALOO_TO_LOCAL: Record<string, string> = {
+  'byd-seal.jpg': 'byd-seal',
+  'byd-seal-u-phev.jpg': 'byd-seal-u',
+  'byd-seal-5-phev.jpg': 'byd-seal-5-dmi',
+  'byd-sealion-7.jpg': 'byd-sealion-7',
+  'byd-atto-2-phev.jpg': 'byd-atto-2',
+  'byd-atto-3.jpg': 'byd-atto-3',
+  'byd-atto-3-evo.jpg': 'byd-atto-3-evo',
+  'byd-seagull.jpg': 'byd-seagull',
+  'byd-tang.jpg': 'byd-tang',
+  'byd-han.jpg': 'byd-han',
+  'mg-marvel-r.jpg': 'mg-marvel-r',
+  'mg-zs-ev.jpg': 'mg-zs-ev',
+  'mg-zs-hev.jpg': 'mg-zs-hybrid',
+  'mg-hs-hev.jpg': 'mg-hs-hybrid',
+  'mg-hs.jpg': 'mg-hs',
+  'mg-mg-5.jpg': 'mg5',
+  'mg-mg3.jpg': 'mg3-hybrid',
+  'chery-tiggo-8-pro-phev.jpg': 'chery-tiggo-8-pro',
+  'chery-tiggo-7-pro-phev.jpg': 'chery-tiggo-8-pro',
+  'omoda-e5.jpg': 'omoda-e5',
+  'omoda-5-shs-h.jpg': 'omoda-5-shs-h',
+  'omoda-c5-.jpg': 'omoda-5-shs-h',
+  'omoda--3-.jpg': 'omoda-5-shs-h',
+  'jaecoo-j7.jpg': 'jaecoo-7',
+  'jaecoo-j7-phev.jpg': 'jaecoo-7',
+  'jaecoo-7.jpg': 'jaecoo-7',
+  'geely-geometry-c.jpg': 'geely-geometry-c',
+  'gwm-wey-05.jpg': 'gwm-wey-05',
+  'gwm-ora-03.jpg': 'gwm-ora-03',
+  'xpeng-g9.jpg': 'xpeng-g9',
+  'xpeng-g6.jpg': 'xpeng-g6',
+  'zeekr-001.jpg': 'zeekr-001',
+  'zeekr-x.jpg': 'zeekr-x',
+  'zeekr-7x.jpg': 'zeekr-001',
+};
+
+/** Pool de repli : photos locales de voitures chinoises, choisies par slug. */
 const THEME_FALLBACK_IMAGES = [
-  'byd-seal.jpg',
-  'byd-atto-3.jpg',
-  'byd-tang.jpg',
-  'mg-zs-ev.jpg',
-  'mg-mg3.jpg',
-  'zeekr-001.jpg',
-  'zeekr-x.jpg',
-  'zeekr-7x.jpg',
-  'xpeng-g6.jpg',
-  'xpeng-g9.jpg',
-  'omoda-5-shs-h.jpg',
-  'omoda-e5.jpg',
-  'chery-tiggo-8-pro-phev.jpg',
-  'geely-coolray.jpg',
-  'gwm-ora-03.jpg',
-  'gwm-wey-05.jpg',
-  'jaecoo-j7.jpg',
+  'byd-seal', 'byd-atto-3', 'byd-tang', 'byd-sealion-7', 'mg-zs-ev', 'mg3-hybrid',
+  'zeekr-001', 'zeekr-x', 'xpeng-g6', 'xpeng-g9', 'omoda-5-shs-h', 'omoda-e5',
+  'chery-tiggo-8-pro', 'gwm-ora-03', 'gwm-wey-05', 'jaecoo-7',
 ];
 
 function slugToLock(slug: string): number {
   return Math.abs(slug.split('').reduce((acc, c) => (acc * 31 + c.charCodeAt(0)) | 0, 0)) % 10000;
 }
 
-function findWandaloo(slug: string): string | null {
+function toLocal(wandalooFile: string): string | null {
+  const local = WANDALOO_TO_LOCAL[wandalooFile];
+  return local ? LOCAL(local) : null;
+}
+
+function findLocal(slug: string): string | null {
   for (const [keyword, filename] of MODEL_IMAGE_MAP) {
-    if (slug.includes(keyword)) return WANDALOO_BASE + filename;
+    if (slug.includes(keyword)) {
+      const local = toLocal(filename);
+      if (local) return local;
+    }
   }
   return null;
 }
 
+function fallback(slug: string): string {
+  return LOCAL(THEME_FALLBACK_IMAGES[slugToLock(slug) % THEME_FALLBACK_IMAGES.length]);
+}
+
 /**
- * Résout la meilleure image pour un article :
- * 1. Vraie URL (CMS ou photo wandaloo déjà renseignée) → conservée
- * 2. Image placeholder (loremflickr / picsum, hors-thème) → remplacée :
- *    a. par la photo wandaloo du modèle si le slug matche une marque/modèle
- *    b. sinon par une photo de voiture chinoise du pool sur-thème
+ * Résout l'image d'un article, toujours vers une photo locale de public/cars/ :
+ * 1. photo locale déjà renseignée → conservée ;
+ * 2. choix explicite pour cet article (clé de modèle) → photo locale ;
+ * 3. ancienne URL wandaloo → photo locale du même modèle ;
+ * 4. modèle déduit du slug ; 5. pool de repli.
  */
 export function resolveArticleImage(
   image: string,
   slug: string,
   _categorySlug?: string,
 ): string {
-  // 1. Image la plus pertinente choisie explicitement pour cet article
+  if (image.startsWith('/cars/')) return image;
+
   const override = ARTICLE_IMAGE_OVERRIDES[slug];
-  if (override) return WANDALOO_BASE + override;
+  const fromOverride = override ? toLocal(override) : null;
+  if (fromOverride) return fromOverride;
 
-  // 2. Vraie URL déjà renseignée (CMS ou photo wandaloo) → conservée
-  const isPlaceholder =
-    image.includes('loremflickr.com') || image.includes('picsum.photos');
-  if (!isPlaceholder) return image;
+  if (image.includes('wandaloo.com')) {
+    const fromUrl = toLocal(image.split('/').pop() ?? '');
+    if (fromUrl) return fromUrl;
+  }
 
-  // 3. Repli : modèle déduit du slug, sinon photo chinoise du pool sur-thème
-  const wandaloo = findWandaloo(slug);
-  if (wandaloo) return wandaloo;
-
-  const idx = slugToLock(slug) % THEME_FALLBACK_IMAGES.length;
-  return WANDALOO_BASE + THEME_FALLBACK_IMAGES[idx];
+  return findLocal(slug) ?? fallback(slug);
 }

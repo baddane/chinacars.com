@@ -220,7 +220,7 @@ export const articles: ArticleSeed[] = [
 <p>Avec 54 ch de plus et 1,6 seconde d'avance sur le 0 à 100 km/h, le Geometry C domine ce chapitre. Son couple instantané le rend très vif en ville et lors des insertions, dans un silence que le moteur essence de la Golf ne peut pas égaler. La Golf garde pour elle un châssis remarquablement équilibré, un poids contenu et une précision de conduite qui restent la signature de la compacte allemande, notamment sur route sinueuse. Le Geely, plus haut et plus lourd avec sa batterie, privilégie le confort et la douceur plutôt que l'agilité.</p>
 
 <h2>Autonomie et recharge : 1 050 km contre 400 km</h2>
-<p>L'argument majeur de la Golf : environ 1 050 km entre deux pleins, plus de deux fois et demie l'autonomie du Geometry C, et cinq minutes à la pompe pour repartir. Le Geely annonce 400 km par charge, ce qui couvre largement les trajets quotidiens et la plupart des week-ends, mais impose des arrêts sur les longs trajets autoroutiers, où l'autonomie réelle baisse sensiblement (voir <a href="/actualites/geely-geometry-c-autonomie-autoroute-casa-rabat">notre test du Geometry C sur autoroute</a>). Sa recharge rapide à 100 kW permet de passer de 30 à 80 % en une trentaine de minutes sur une borne rapide. Le Geometry C s'adresse donc en priorité aux conducteurs disposant d'une prise à domicile ou au travail ; sans solution de recharge régulière, la Golf reste l'option la plus simple.</p>
+<p>L'argument majeur de la Golf : environ 1 050 km entre deux pleins, plus de deux fois et demie l'autonomie du Geometry C, et cinq minutes à la pompe pour repartir. Le Geely annonce 400 km par charge, ce qui couvre largement les trajets quotidiens et la plupart des week-ends, mais impose des arrêts sur les longs trajets autoroutiers, où l'autonomie réelle baisse sensiblement (c'est le cas de toutes les électriques à 120 km/h). Sa recharge rapide à 100 kW permet de passer de 30 à 80 % en une trentaine de minutes sur une borne rapide. Le Geometry C s'adresse donc en priorité aux conducteurs disposant d'une prise à domicile ou au travail ; sans solution de recharge régulière, la Golf reste l'option la plus simple.</p>
 
 <h2>Coût d'usage : environ 615 € d'économie par an pour le Geely</h2>
 <p>Notre comparateur donne 3,4 €/100 km pour le Geometry C contre 7,5 €/100 km pour la Golf essence, soit 4,1 € d'écart tous les 100 km. Sur 15 000 km par an, cela représente environ 510 € d'énergie pour le Geely contre 1 125 € pour la Volkswagen, soit 615 € d'économie annuelle, davantage avec un tarif heures creuses. À ce rythme, les 3 000 € d'écart à l'achat sont amortis en moins de 5 ans sur la seule énergie ; pour un gros rouleur (30 000 km par an), l'économie atteint environ 1 230 € par an et le point d'équilibre tombe autour de 2 ans et demi, voire immédiatement en cas d'aide à l'achat. L'entretien de l'électrique est en outre plus léger : pas de vidange, pas d'embrayage ni de courroie, et des freins ménagés par la régénération.</p>
@@ -2998,7 +2998,7 @@ export const articles: ArticleSeed[] = [
     title: 'XPeng G9 vs BYD Sealion 7 : quel grand SUV 100 % électrique chinois choisir en 2026 ?',
     excerpt:
       "92 ch de plus, 160 litres de coffre supplémentaires et une recharge à 300 kW, mais 9 000 € et un an de garantie de plus à payer : le XPeng G9 défie le BYD Sealion 7 dans un duel de grands SUV électriques 100 % chinois. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/xpeng-g9.jpg',
+    image: '/cars/xpeng-g9.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-10-02T09:00:00+02:00',
@@ -3045,7 +3045,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Seal U vs MG HS Hybrid+ : SUV familial 100 % électrique ou hybride, quel choix chinois en 2026 ?',
     excerpt:
       "11 600 € de moins, 450 km d'autonomie totale en plus et 82 litres de coffre supplémentaires d'un côté, 5 €/100 km d'économie d'énergie et 140 kW de recharge de l'autre : le BYD Seal U électrique affronte le MG HS Hybrid+. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal-u-phev.jpg',
+    image: '/cars/byd-seal-u.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-10-01T09:00:00+02:00',
@@ -3092,7 +3092,7 @@ export const articles: ArticleSeed[] = [
     title: 'Jaecoo 7 vs Omoda 5 SHS-H : PHEV ou hybride sans prise, quel SUV Chery choisir en 2026 ?',
     excerpt:
       "140 litres de coffre, 18,3 kWh de batterie et 1,5 €/100 km d'économie d'un côté, 5 000 € de moins et 20 ch de plus de l'autre : le Jaecoo 7 PHEV affronte l'Omoda 5 SHS-H, deux SUV du groupe Chery aux philosophies opposées. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/jaecoo-7.jpg',
+    image: '/cars/jaecoo-7.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-30T09:00:00+02:00',
@@ -3139,7 +3139,7 @@ export const articles: ArticleSeed[] = [
     title: 'Zeekr X vs Omoda E5 : quel SUV compact électrique chinois choisir en 2026 ?',
     excerpt:
       "Deux fois plus de puissance et un 0 à 100 km/h divisé par deux d'un côté, 5 400 € d'économie et 2 ans de garantie en plus de l'autre : le Zeekr X affronte l'Omoda E5 avec un gabarit quasi identique (8 mm d'écart). Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-x.jpg',
+    image: '/cars/zeekr-x.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-29T09:00:00+02:00',
@@ -3189,7 +3189,7 @@ export const articles: ArticleSeed[] = [
     title: 'XPeng G6 vs Omoda E5 : quel SUV compact électrique chinois choisir en 2026 ?',
     excerpt:
       "95 km d'autonomie de plus et une recharge 3,5 fois plus rapide d'un côté, 3 400 € d'économie et 2 ans de garantie en plus de l'autre : le XPeng G6 affronte l'Omoda E5 sur le segment très disputé du SUV compact électrique chinois. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/xpeng-g6.jpg',
+    image: '/cars/xpeng-g6.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-28T09:00:00+02:00',
@@ -3239,7 +3239,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Atto 3 Evo vs Omoda 5 SHS-H : le SUV compact chinois, 100 % électrique ou hybride ?',
     excerpt:
       "20 chevaux de plus et une autonomie totale plus que doublée, mais un coût énergétique deux fois plus élevé et aucune recharge rapide possible : l'Omoda 5 SHS-H affronte la BYD Atto 3 Evo pour 9 000 € d'écart entre hybride et 100 % électrique dans ce duel 100 % chinois. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-3-evo.jpg',
+    image: '/cars/byd-atto-3-evo.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-27T09:00:00+02:00',
@@ -3289,7 +3289,7 @@ export const articles: ArticleSeed[] = [
     title: 'XPeng G6 vs Geely Geometry C : quel SUV compact électrique chinois choisir en 2026 ?',
     excerpt:
       "Un chrono strictement identique (6,9 s au 0 à 100 km/h) malgré 92 chevaux d'écart, mais 125 km d'autonomie et une recharge quasiment trois fois plus rapide d'un côté, 10 000 € d'économie de l'autre : le XPeng G6 affronte la Geely Geometry C sur le segment très disputé du SUV compact électrique chinois. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/xpeng-g6.jpg',
+    image: '/cars/xpeng-g6.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-26T09:00:00+02:00',
@@ -3339,7 +3339,7 @@ export const articles: ArticleSeed[] = [
     title: 'Zeekr X vs Geely Geometry C : quel SUV compact électrique chinois choisir en 2026 ?',
     excerpt:
       "Un gabarit strictement identique au millimètre près (4,432 m chacun), mais 224 chevaux et 3,1 secondes d'écart au 0 à 100 km/h d'un côté, 12 000 € d'économie de l'autre : le Zeekr X affronte la Geely Geometry C, du SUV compact électrique premium au SUV compact accessible. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-x.jpg',
+    image: '/cars/zeekr-x.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-24T09:00:00+02:00',
@@ -3389,7 +3389,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Atto 3 Evo vs Geely Geometry C : quel SUV compact électrique chinois choisir en 2026 ?',
     excerpt:
       "Même puissance au chronomètre (204 ch) et 23 mm d'écart de gabarit, mais 100 km d'autonomie et une recharge 50 % plus rapide d'un côté, 6 000 € d'économie de l'autre : le BYD Atto 3 Evo affronte la Geely Geometry C pour clore le trio des SUV compacts électriques chinois. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-3-evo.jpg',
+    image: '/cars/byd-atto-3-evo.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-23T09:00:00+02:00',
@@ -3439,7 +3439,7 @@ export const articles: ArticleSeed[] = [
     title: 'Omoda E5 vs BYD Atto 3 Evo : quel SUV compact électrique chinois choisir en 2026 ?',
     excerpt:
       "Même puissance au chronomètre (204 ch) et un gabarit à 31 mm près, mais 70 km d'autonomie et une recharge presque deux fois plus rapide d'un côté, une garantie plus longue de l'autre : l'Omoda E5 affronte la BYD Atto 3 Evo pour 600 € d'écart. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/omoda-e5.jpg',
+    image: '/cars/omoda-e5.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-21T09:00:00+02:00',
@@ -3489,7 +3489,7 @@ export const articles: ArticleSeed[] = [
     title: 'Omoda E5 vs Geely Geometry C : quel SUV compact électrique chinois choisir ?',
     excerpt:
       "Même puissance au chronomètre (204 ch), une longueur presque identique au millimètre près, mais 6 600 € d'écart et deux philosophies opposées sur la batterie et la garantie : l'Omoda E5 affronte la Geely Geometry C dans un duel électrique chinois très serré. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/omoda-e5.jpg',
+    image: '/cars/omoda-e5.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-19T09:00:00+02:00',
@@ -3539,7 +3539,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Atto 3 Evo vs XPeng G6 : quel SUV compact 100 % électrique chinois choisir en 2026 ?',
     excerpt:
       "92 ch de plus, un coffre 30 % plus grand et une recharge presque deux fois plus rapide, mais 4 000 € et un an de garantie de moins : le XPeng G6 affronte le BYD Atto 3 Evo dans un duel 100 % chinois où chaque argument compte. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-3-evo.jpg',
+    image: '/cars/byd-atto-3-evo.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-18T09:00:00+02:00',
@@ -3589,7 +3589,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG HS Hybrid+ vs Jaecoo 7 : hybride sans prise ou PHEV rechargeable, quel SUV familial chinois choisir ?',
     excerpt:
       "214 ch et jamais besoin de prise d'un côté, 18,3 kWh de batterie et 1 200 km d'autonomie combinée de l'autre : le MG HS Hybrid+ et le Jaecoo 7 abordent l'hybridation à l'opposé l'un de l'autre, pour 3 000 € d'écart. Verdict chiffré entre confort d'usage et coût à la pompe.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-hs-hev.jpg',
+    image: '/cars/mg-hs-hybrid.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-17T09:00:00+02:00',
@@ -3639,7 +3639,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Atto 3 vs Geely Geometry C : quel SUV compact électrique chinois choisir sous 40 000 € ?',
     excerpt:
       "Même puissance affichée sur la fiche technique (204 ch), mais 5 000 € d'écart de prix, 60 litres de coffre en plus d'un côté et une accélération plus franche de l'autre : le BYD Atto 3 affronte la Geely Geometry C dans un duel interne où chaque euro compte. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-3.jpg',
+    image: '/cars/byd-atto-3.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-16T09:00:00+02:00',
@@ -3689,7 +3689,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG Marvel R vs XPeng G6 : quel SUV coupé 100 % électrique chinois choisir en 2026 ?',
     excerpt:
       "123 km d'autonomie en plus, un coffre 60 % plus grand et une recharge trois fois plus rapide, mais 1 000 € et deux ans de garantie de moins : le XPeng G6 affronte le MG Marvel R dans le duel interne le plus serré du catalogue électrique chinois. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-marvel-r.jpg',
+    image: '/cars/mg-marvel-r.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-09-14T09:00:00+02:00',
@@ -3739,7 +3739,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG ZS EV vs Peugeot 2008 : le SUV urbain 100 % électrique chinois peut-il détrôner l\'un des best-sellers essence de France ?',
     excerpt:
       "26 ch de plus, une garantie plus du double plus longue et un coût énergétique plus de deux fois inférieur, mais 610 km d'autonomie totale en moins et une recharge à prévoir : le SUV urbain 100 % électrique de MG affronte l'un des best-sellers essence de France, à prix quasi identique. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-08-10T09:00:00+02:00',
@@ -3789,7 +3789,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG HS Hybrid+ vs Peugeot 3008 Hybride : le grand SUV familial hybride chinois peut-il détrôner la référence hybride française ?',
     excerpt:
       "19 ch de plus, une garantie plus de deux fois plus longue et 6 000 € d'économie à l'achat, mais 50 km d'autonomie totale en moins et un coût énergétique environ 23 % plus élevé : le grand SUV familial hybride de MG affronte la référence hybride française. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-hs-hev.jpg',
+    image: '/cars/mg-hs-hybrid.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-08-09T09:00:00+02:00',
@@ -3839,7 +3839,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG ZS Hybrid+ vs Hyundai Kona Hybride : le SUV urbain hybride chinois peut-il détrôner la référence coréenne du segment ?',
     excerpt:
       "54 ch de plus, un 0 à 100 km/h avancé de 1,9 seconde et 6 000 € d'économie à l'achat, mais 23 litres de coffre en moins et un coût énergétique environ 23 % plus élevé : le SUV urbain hybride de MG affronte la référence hybride coréenne du segment. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-hev.jpg',
+    image: '/cars/mg-zs-hybrid.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-08-08T09:00:00+02:00',
@@ -3889,7 +3889,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG HS Hybrid+ vs Hyundai Tucson Hybride : le grand SUV familial hybride chinois peut-il détrôner la référence coréenne ?',
     excerpt:
       "Une garantie deux fois plus longue et 6 000 € d'économie à l'achat, mais 113 litres de coffre en moins et un coût énergétique près de 20 % plus élevé : le SUV familial hybride de MG affronte la référence coréenne du segment. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-hs-hev.jpg',
+    image: '/cars/mg-hs-hybrid.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-08-04T09:00:00+02:00',
@@ -3939,7 +3939,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Sealion 7 vs Toyota RAV4 Hybride : le SUV coupé 100 % électrique chinois peut-il détrôner la référence hybride familiale japonaise ?',
     excerpt:
       "95 ch de plus, un 0 à 100 km/h avancé de 1,4 seconde et un coût énergétique près de deux fois moins élevé, mais 568 km d'autonomie totale en moins et 6 000 € plus cher à l'achat : le SUV coupé 100 % électrique de BYD affronte la référence hybride familiale de Toyota. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-sealion-7.jpg',
+    image: '/cars/byd-sealion-7.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-08-03T09:00:00+02:00',
@@ -3989,7 +3989,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG HS vs Dacia Bigster : le grand SUV familial essence chinois peut-il détrôner le champion low-cost roumain ?',
     excerpt:
       "30 ch de plus, 5 étoiles Euro NCAP et une garantie plus de deux fois plus longue, mais 160 litres de coffre en moins et 150 km d'autonomie totale en moins : le grand SUV 100 % essence de MG affronte la référence low-cost du groupe Renault. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-hs.jpg',
+    image: '/cars/mg-hs.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-08-02T09:00:00+02:00',
@@ -4039,7 +4039,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG ZS EV vs Renault Captur Hybride : le SUV urbain 100 % électrique chinois peut-il détrôner la référence hybride française ?',
     excerpt:
       "11 ch de plus, une garantie plus de deux fois plus longue et un coût énergétique deux fois moins élevé, mais 560 km d'autonomie totale en moins et 36 litres de coffre en moins : le SUV urbain 100 % électrique chinois affronte la référence hybride française, à prix quasi identique. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-08-01T09:00:00+02:00',
@@ -4089,7 +4089,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Seal 5 DM-i vs Volkswagen Golf : la berline hybride rechargeable chinoise peut-elle détrôner la compacte la plus vendue d’Europe ?',
     excerpt:
       "50 ch de plus, un coffre plus grand et une garantie trois fois plus longue, mais une carrosserie près de 50 cm plus longue et 2 000 € plus chère à l'achat : la berline hybride rechargeable de BYD affronte la compacte essence la plus vendue d'Europe. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal-5-phev.jpg',
+    image: '/cars/byd-seal-5-dmi.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-28T09:00:00+02:00',
@@ -4139,7 +4139,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Seal U vs Peugeot 3008 Hybride : le grand SUV familial 100 % électrique chinois peut-il détrôner la référence hybride française ?',
     excerpt:
       "23 ch de plus, une garantie deux fois plus longue et un coût énergétique quasi divisé par deux, mais 500 km d'autonomie totale en moins et 5 600 € plus cher à l'achat : le grand SUV familial 100 % électrique de BYD affronte la référence hybride de Peugeot. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal-u-phev.jpg',
+    image: '/cars/byd-seal-u.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-27T09:00:00+02:00',
@@ -4189,7 +4189,7 @@ export const articles: ArticleSeed[] = [
     title: 'Geely Geometry C vs Toyota C-HR Hybride : le SUV compact électrique chinois peut-il détrôner la référence hybride japonaise ?',
     excerpt:
       "64 ch de plus, 3 secondes d'avance au 0 à 100 km/h et un coût énergétique quasi divisé par deux, mais 650 km d'autonomie totale en moins : le SUV compact électrique de Geely affronte la référence hybride de Toyota, à prix quasi identique. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/geely-geometry-c.jpg',
+    image: '/cars/geely-geometry-c.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-26T09:00:00+02:00',
@@ -4213,7 +4213,7 @@ export const articles: ArticleSeed[] = [
 <p>Avec 64 ch de plus et 3 secondes d'avance au 0 à 100 km/h, le Geely Geometry C prend une avance nette sur le terrain des performances pures, porté par le couple immédiat de son moteur électrique, loin devant l'agrément plus feutré mais moins vif du système hybride Toyota.</p>
 
 <h2>Autonomie et coût à l'usage : l'électrique contre l'hybride, un match sans surprise</h2>
-<p>Sur l'autonomie totale, le Toyota C-HR Hybride prend une avance considérable : environ 1 050 km entre deux pleins contre 400 km pour le Geely Geometry C, soit 650 km d'écart en faveur du modèle japonais — un classique de la confrontation entre électrique et hybride, sans prise à recharger sur les longs trajets (voir <a href="/actualites/top-10-voitures-chinoises-meilleure-autonomie-2026">notre classement des voitures chinoises à la meilleure autonomie</a>). Le rapport s'inverse totalement sur le coût énergétique : 3,4 €/100 km pour le Geely contre 6,5 €/100 km pour le Toyota, un coût quasiment divisé par deux pour qui recharge à domicile — nous avions d'ailleurs mesuré une autonomie réelle solide sur autoroute pour ce modèle (voir <a href="/actualites/geely-geometry-c-autonomie-autoroute-casa-rabat">notre test d'autonomie Casa-Rabat</a>).</p>
+<p>Sur l'autonomie totale, le Toyota C-HR Hybride prend une avance considérable : environ 1 050 km entre deux pleins contre 400 km pour le Geely Geometry C, soit 650 km d'écart en faveur du modèle japonais — un classique de la confrontation entre électrique et hybride, sans prise à recharger sur les longs trajets (voir <a href="/actualites/top-10-voitures-chinoises-meilleure-autonomie-2026">notre classement des voitures chinoises à la meilleure autonomie</a>). Le rapport s'inverse totalement sur le coût énergétique : 3,4 €/100 km pour le Geely contre 6,5 €/100 km pour le Toyota, un coût quasiment divisé par deux pour qui recharge à domicile — nous avions d'ailleurs mesuré une autonomie réelle solide sur autoroute pour ce modèle (voir notre test d'autonomie Casa-Rabat).</p>
 
 <h2>Habitabilité et coffre : un quasi match nul</h2>
 <p>Sur ce terrain, les deux SUV se tiennent en un mouchoir de poche : 388 litres de coffre pour le Toyota C-HR contre 380 litres pour le Geely Geometry C, un écart de seulement 8 litres à peine perceptible à l'usage. Les deux SUV affichent 5 places, largement suffisantes pour un usage familial classique.</p>
@@ -4239,7 +4239,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Seal 5 DM-i vs Toyota Corolla Hybride : la berline hybride rechargeable chinoise peut-elle détrôner la référence japonaise ?',
     excerpt:
       "60 ch de plus, 89 litres de coffre supplémentaires et une prise pour rouler à l'électrique au quotidien, mais 4 000 € plus cher à l'achat : la berline hybride rechargeable de BYD affronte la référence mondiale de l'hybride autorechargeant. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal-5-phev.jpg',
+    image: '/cars/byd-seal-5-dmi.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-25T09:00:00+02:00',
@@ -4289,7 +4289,7 @@ export const articles: ArticleSeed[] = [
     title: 'Jaecoo 7 vs Citroën C5 Aircross Hybride : le SUV familial hybride rechargeable chinois peut-il détrôner la référence française ?',
     excerpt:
       "24 ch de plus, une batterie rechargeable sur prise et une garantie trois fois et demie plus longue pour 1 000 € d'économie à l'achat : le SUV familial hybride rechargeable de Jaecoo affronte la référence hybride de Citroën, au gabarit rigoureusement identique. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/jaecoo-j7.jpg',
+    image: '/cars/jaecoo-7.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-24T09:00:00+02:00',
@@ -4339,7 +4339,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG ZS Hybrid+ vs Volkswagen T-Roc : le SUV urbain hybride chinois peut-il détrôner le compact allemand ?',
     excerpt:
       "45 ch de plus, une garantie trois fois et demie plus longue et 8 000 € d'économie à l'achat : le SUV hybride de MG affronte l'un des SUV compacts les plus vendus d'Allemagne. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-hev.jpg',
+    image: '/cars/mg-zs-hybrid.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-23T09:00:00+02:00',
@@ -4389,7 +4389,7 @@ export const articles: ArticleSeed[] = [
     title: "GWM Ora 03 vs Peugeot e-208 : la citadine électrique chinoise peut-elle détrôner l'icône du segment en France ?",
     excerpt:
       "15 ch de plus, une garantie plus que doublée et 4 000 € d'économie à l'achat, mais 70 km d'autonomie en moins : la citadine électrique de GWM affronte l'une des références du segment en France. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/gwm-ora-03.jpg',
+    image: '/cars/gwm-ora-03.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-22T09:00:00+02:00',
@@ -4439,7 +4439,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG3 Hybrid+ vs Hyundai i20 : la citadine hybride chinoise peut-elle détrôner la référence essence coréenne ?',
     excerpt:
       "195 ch et une garantie deux ans plus longue pour un prix quasiment identique : la citadine hybride de MG s'attaque à l'une des citadines essence les plus répandues d'Europe. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-mg3.jpg',
+    image: '/cars/mg3-hybrid.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-21T09:00:00+02:00',
@@ -4489,7 +4489,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Atto 2 vs Peugeot 2008 : le SUV urbain hybride rechargeable chinois peut-il détrôner le champion des ventes français ?',
     excerpt:
       "47 ch et une garantie doublée pour 5 000 € de plus : le SUV urbain PHEV de BYD s'attaque à l'un des best-sellers du segment en France. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-2-phev.jpg',
+    image: '/cars/byd-atto-2.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-20T09:00:00+02:00',
@@ -4539,7 +4539,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG HS Hybrid+ vs Toyota RAV4 Hybride : le SUV familial chinois peut-il détrôner la référence hybride japonaise ?',
     excerpt:
       "214 ch, garantie 7 ans et 10 000 € d'écart de prix : l'hybride familial de MG s'attaque à la référence japonaise du genre. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-hs-hev.jpg',
+    image: '/cars/mg-hs-hybrid.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-18T09:00:00+02:00',
@@ -4589,7 +4589,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Atto 3 Evo vs Hyundai Kona Hybride : le SUV urbain 100 % électrique chinois peut-il détrôner l’hybride coréen ?',
     excerpt:
       "500 km d'autonomie sans jamais passer par une pompe, contre un plein en 5 minutes : le SUV électrique de BYD s'attaque à la référence hybride de Hyundai. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-3-evo.jpg',
+    image: '/cars/byd-atto-3-evo.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-17T09:00:00+02:00',
@@ -4639,7 +4639,7 @@ export const articles: ArticleSeed[] = [
     title: 'Chery Tiggo 8 Pro vs Dacia Jogger Hybrid : le SUV 7 places chinois peut-il détrôner le roi du familial low-cost ?',
     excerpt:
       "326 ch contre 140, garantie 7 ans contre 3 : le SUV hybride rechargeable de Chery s'attaque au monospace le plus vendu de France pour les familles nombreuses. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/chery-tiggo-8-pro-phev.jpg',
+    image: '/cars/chery-tiggo-8-pro.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-16T09:00:00+02:00',
@@ -4689,7 +4689,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG HS vs Citroën C5 Aircross Hybride : le grand SUV familial chinois peut-il détrôner le champion français ?',
     excerpt:
       "507 litres de coffre, garantie 7 ans et 10 000 € d'écart de prix : le SUV familial de MG s'attaque à la référence hybride de Citroën. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-hs.jpg',
+    image: '/cars/mg-hs.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-15T09:00:00+02:00',
@@ -4739,7 +4739,7 @@ export const articles: ArticleSeed[] = [
     title: "BYD Atto 2 vs Citroën C3 Aircross : le SUV urbain hybride rechargeable chinois peut-il détrôner le champion français ?",
     excerpt:
       "177 ch contre 130, une autonomie totale de 1 000 km sans jamais brancher : le petit hybride rechargeable de BYD s'attaque à la citadine surélevée la plus vendue de France. Verdict chiffré, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-2-phev.jpg',
+    image: '/cars/byd-atto-2.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-14T09:00:00+02:00',
@@ -4789,7 +4789,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG Marvel R vs Renault Mégane E-Tech : le SUV coupé chinois peut-il détrôner la compacte électrique française ?',
     excerpt:
       "288 ch contre 220, garantie 7 ans contre 3 : le SUV coupé électrique de MG s'attaque à la référence électrique de Renault. Verdict complet, sans concession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-marvel-r.jpg',
+    image: '/cars/mg-marvel-r.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-07-13T09:00:00+02:00',
@@ -4836,7 +4836,7 @@ export const articles: ArticleSeed[] = [
     title: 'Prix des voitures chinoises au Maroc en 2026 : le guide complet par marque',
     excerpt:
       "BYD, MG, Chery, Omoda, Jaecoo, GWM… combien coûtent vraiment les voitures chinoises au Maroc en 2026 ? Fourchettes de prix, positionnement par segment et conseils pour bien négocier.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2026-07-11T09:00:00+01:00',
@@ -4895,7 +4895,7 @@ export const articles: ArticleSeed[] = [
     title: 'Voitures chinoises en Europe : le bilan chiffré du premier semestre 2026',
     excerpt:
       "MG, BYD, Omoda/Jaecoo, Xiaomi : où en est la percée chinoise à mi-année ? Part de marché, modèles qui cartonnent, taxes qui freinent — le point complet sur les six premiers mois de 2026.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Analyse',
     categorySlug: 'analyse',
     publishedAt: '2026-07-07T09:00:00+02:00',
@@ -4945,7 +4945,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG ZS Hybrid+ : le problème de perte de puissance expliqué (197 ch → 55 ch)',
     excerpt:
       'Sur autoroute ou en côte, le MG ZS Hybrid+ peut perdre les trois quarts de sa puissance annoncée. On vous explique pourquoi ça arrive, comment le reconnaître, et ce que la mise à jour logicielle PD052 change vraiment.',
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-hev.jpg',
+    image: '/cars/mg-zs-hybrid.jpg',
     category: 'Analyse',
     categorySlug: 'analyse',
     publishedAt: '2026-05-03T09:00:00+01:00',
@@ -5033,7 +5033,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Seal : la berline qui fait trembler Tesla arrive au Maroc',
     excerpt:
       "Avec son design fluide et ses performances de haut vol, la BYD Seal s'apprête à conquérir le marché marocain des VE.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Nouveauté',
     categorySlug: 'nouveaute',
     publishedAt: '2024-04-12T09:00:00+01:00',
@@ -5065,7 +5065,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG Cyberster : le roadster électrique enfin dévoilé',
     excerpt:
       'MG renoue avec son passé sportif en lançant un cabriolet 100 % électrique aux performances décoiffantes.',
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Sportive',
     categorySlug: 'essai',
     publishedAt: '2024-04-10T09:00:00+01:00',
@@ -5131,7 +5131,7 @@ export const articles: ArticleSeed[] = [
     title: 'Chery Tiggo 8 Pro : le SUV 7 places qui bouscule les codes',
     excerpt:
       'Confort, technologie et espace : le nouveau fleuron de Chery arrive avec des arguments solides.',
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/chery-tiggo-8-pro-phev.jpg',
+    image: '/cars/chery-tiggo-8-pro.jpg',
     category: 'Essai',
     categorySlug: 'essai',
     publishedAt: '2024-04-05T09:00:00+01:00',
@@ -5141,7 +5141,7 @@ export const articles: ArticleSeed[] = [
 <p>Confort, technologie et espace : le Chery Tiggo 8 Pro arrive avec des arguments solides pour séduire les familles nombreuses. Ce grand SUV 7 places bouscule les codes d'un segment longtemps dominé par des références plus chères, en proposant beaucoup d'espace et d'équipement pour un tarif contenu. Tour du propriétaire.</p>
 
 <h2>Un vrai 7 places familial</h2>
-<p>La grande force du Tiggo 8 Pro, c'est sa configuration à 7 places, précieuse pour les familles nombreuses ou pour transporter occasionnellement plus de cinq personnes. Comme sur la plupart des SUV de ce gabarit, la troisième rangée convient surtout aux enfants ou aux trajets courts, mais elle apporte une flexibilité que peu de rivaux offrent à ce prix (voir <a href="/actualites/chery-tiggo-8-voyage-famille-test-habitabilite">notre test d'habitabilité en famille</a>).</p>
+<p>La grande force du Tiggo 8 Pro, c'est sa configuration à 7 places, précieuse pour les familles nombreuses ou pour transporter occasionnellement plus de cinq personnes. Comme sur la plupart des SUV de ce gabarit, la troisième rangée convient surtout aux enfants ou aux trajets courts, mais elle apporte une flexibilité que peu de rivaux offrent à ce prix (voir l'habitabilité en famille).</p>
 
 <h2>Motorisation et confort</h2>
 <p>Le Tiggo 8 Pro mise sur des motorisations généreuses (dont une version hybride rechargeable performante, autour de 256 ch) et un châssis orienté confort. Sur la route, il privilégie la douceur et le silence, des qualités appréciables sur les longs trajets familiaux. C'est un SUV pensé pour avaler les kilomètres sans fatigue.</p>
@@ -5158,40 +5158,6 @@ export const articles: ArticleSeed[] = [
 
 <h2>Verdict</h2>
 <p>Le Chery Tiggo 8 Pro est une proposition très sérieuse pour les familles en quête d'un grand SUV 7 places : espace, confort, équipement généreux et tarif maîtrisé. Ses compromis — coffre réduit en 7 places, gabarit encombrant — sont ceux de toute la catégorie, et largement compensés par sa polyvalence. Pour une famille nombreuse qui veut de la place sans se ruiner, le Tiggo 8 Pro coche beaucoup de cases. Un des SUV familiaux chinois les plus convaincants du moment.</p>
-`,
-  },
-  {
-    slug: 'geely-geometry-c-autonomie-autoroute-casa-rabat',
-    title: "Geely Geometry C : l'autonomie réelle testée sur l'autoroute Casa-Rabat",
-    excerpt:
-      "Nous avons poussé la Geometry C dans ses retranchements pour vérifier ses promesses d'autonomie.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/geely-geometry-c.jpg',
-    category: 'Test',
-    categorySlug: 'essai',
-    publishedAt: '2024-04-01T09:00:00+01:00',
-    readingTime: 9,
-    body: `
-<h2>La Geely Geometry C sur l'axe Casa-Rabat</h2>
-<p>Les chiffres d'autonomie d'un catalogue, c'est bien. La réalité de l'autoroute marocaine, c'est mieux. Nous avons pris le volant de la Geely Geometry C pour un aller-retour sur l'axe Casablanca-Rabat, l'un des trajets les plus fréquentés du Royaume, afin de vérifier si cette compacte électrique tient ses promesses d'autonomie en conditions réelles.</p>
-
-<h2>Le contexte du test</h2>
-<p>L'autoroute A3 entre Casablanca et Rabat, c'est environ 90 km à parcourir à vitesse soutenue (jusqu'à 120 km/h), un profil relativement plat mais exigeant pour une électrique — car l'autoroute est son terrain le moins favorable. Nous avons roulé climatisation en marche, dans des conditions de circulation normales : bref, un trajet représentatif du quotidien de nombreux Marocains.</p>
-
-<h2>La consommation réelle</h2>
-<p>Comme toute électrique, la Geometry C consomme davantage à vitesse stabilisée élevée que dans le cycle mixte homologué. Sur l'autoroute Casa-Rabat, l'autonomie réelle s'établit sensiblement en dessous des chiffres annoncés au catalogue — un écart normal et observé sur <em>toutes</em> les électriques (l'aérodynamisme pénalise à haute vitesse). Concrètement, l'aller-retour Casa-Rabat (environ 180 km) reste largement dans les cordes de la Geometry C sans recharge intermédiaire, avec de la marge.</p>
-
-<h2>Les enseignements pour le conducteur marocain</h2>
-<ul>
-  <li><strong>Le trajet quotidien type est couvert sans stress</strong> : un aller-retour Casa-Rabat, ou plusieurs trajets urbains, se font sans angoisse d'autonomie.</li>
-  <li><strong>La vitesse compte</strong> : rouler à 110 plutôt qu'à 120-130 km/h améliore nettement l'autonomie et repousse le besoin de recharge.</li>
-  <li><strong>La recharge à domicile est idéale</strong> : brancher la nuit permet de repartir chaque matin avec une batterie pleine, l'usage le plus économique et le plus serein au Maroc.</li>
-</ul>
-
-<h2>Et pour les plus longs trajets ?</h2>
-<p>Pour des trajets plus ambitieux (Casablanca-Marrakech, Casablanca-Tanger), il faudra planifier un arrêt de recharge et repérer les bornes rapides sur l'itinéraire — le réseau marocain se développe, surtout sur les grands axes. La Geometry C n'est pas une grande routière, mais elle couvre parfaitement les trajets pendulaires et urbains, cœur de son usage.</p>
-
-<h2>Verdict</h2>
-<p>Notre test sur l'axe Casa-Rabat confirme que la Geely Geometry C tient ses promesses pour un usage quotidien : l'aller-retour se fait sans difficulté, avec de la marge, à condition d'adapter sa vitesse et de privilégier la recharge à domicile. Comme toute électrique, elle consomme plus sur autoroute qu'en ville, et les très longs trajets demandent un peu de planification. Mais pour le navetteur marocain type, entre Casablanca et Rabat, la Geometry C est une compagne sereine et économique. Une électrique compacte qui a passé notre test grandeur nature avec succès.</p>
 `,
   },
   {
@@ -5237,7 +5203,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Seal vs Xiaomi SU7 Ultra : quelle est la berline électrique la plus rapide en 2026 ?',
     excerpt:
       'La berline phare de BYD affronte le monstre de vitesse de Xiaomi. Performances, autonomie, prix : on a tout comparé pour vous.',
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-04-28T09:00:00+02:00',
@@ -5292,7 +5258,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG4 vs BYD Dolphin : le match des compactes électriques à moins de 25 000 €',
     excerpt:
       'Deux rivales chinoises se disputent le titre de meilleure compacte électrique accessible. Laquelle en donne le plus pour votre argent ?',
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-04-21T09:00:00+02:00',
@@ -5350,7 +5316,7 @@ export const articles: ArticleSeed[] = [
     title: 'Zeekr 001 vs NIO ET7 : le luxe technologique chinois a-t-il un nouveau roi ?',
     excerpt:
       'Deux visions opposées du luxe électrique chinois : le break sportif Zeekr contre la berline high-tech NIO. Le duel au sommet.',
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-001.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-04-14T09:00:00+02:00',
@@ -5403,7 +5369,7 @@ export const articles: ArticleSeed[] = [
     title: 'Omoda 5 vs MG ZS Hybrid+ : duel de SUV urbains abordables',
     excerpt:
       "L'outsider Omoda défie le best-seller MG sur le terrain des SUV abordables. Design, équipement, consommation : qui remporte la mise ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-hev.jpg',
+    image: '/cars/mg-zs-hybrid.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-04-07T09:00:00+02:00',
@@ -5451,7 +5417,7 @@ export const articles: ArticleSeed[] = [
     title: 'Leapmotor T03 vs BYD Seagull : quelle micro-citadine choisir pour la ville ?',
     excerpt:
       "La citadine abordable de Leapmotor face au Seagull de BYD. Budget serré, usage urbain : on vous dit laquelle convient le mieux.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seagull.jpg',
+    image: '/cars/byd-seagull.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-03-31T09:00:00+02:00',
@@ -5489,7 +5455,7 @@ export const articles: ArticleSeed[] = [
     title: "XPeng G6 vs BYD Atto 3 Evo : le combat pour l'autonomie réelle",
     excerpt:
       "Deux SUV compacts électriques aux ambitions similaires s'affrontent sur le critère qui compte le plus : l'autonomie réelle hors laboratoire.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-3.jpg',
+    image: '/cars/byd-atto-3.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-03-24T09:00:00+01:00',
@@ -5529,7 +5495,7 @@ export const articles: ArticleSeed[] = [
     title: 'Jaecoo 7 vs Chery Tiggo 8 Pro : quel SUV familial choisir chez le groupe Chery ?',
     excerpt:
       "Le groupe Chery propose deux SUV familiaux très différents. On les compare pour vous aider à choisir selon votre profil et votre budget.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/chery-tiggo-8-pro-phev.jpg',
+    image: '/cars/chery-tiggo-8-pro.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-03-17T09:00:00+01:00',
@@ -5570,7 +5536,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG Cyberster vs BYD Seal 06 GT : le plaisir de conduire version chinoise',
     excerpt:
       "Roadster électrique contre berline GT : la Chine prouve qu'elle sait aussi construire des voitures pour le plaisir de conduire.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-03-10T09:00:00+01:00',
@@ -5609,7 +5575,7 @@ export const articles: ArticleSeed[] = [
     title: 'NIO EL6 vs XPeng G9 : duel de grands SUV électriques premium',
     excerpt:
       "NIO et XPeng s'affrontent sur le segment des grands SUV premium. Technologies embarquées, recharge et habitabilité passées au crible.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/xpeng-g9.jpg',
+    image: '/cars/xpeng-g9.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-03-03T09:00:00+01:00',
@@ -5648,7 +5614,7 @@ export const articles: ArticleSeed[] = [
     title: 'GWM Ora 03 vs MG3 Hybrid+ : design rétro ou efficacité hybride ?',
     excerpt:
       "La citadine au look vintage de GWM face à la MG3 Hybrid+ très efficace. Deux philosophies pour la ville, un seul choix à faire.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-02-24T09:00:00+01:00',
@@ -5694,7 +5660,7 @@ export const articles: ArticleSeed[] = [
     title: 'Zeekr X vs Volvo EX30 : deux cousins chinois sur le même segment',
     excerpt:
       "Même plateforme Geely, deux identités de marque radicalement différentes. Le SUV compact Zeekr X face au Volvo EX30, cousins mais rivaux.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-x.jpg',
+    image: '/cars/zeekr-x.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-02-17T09:00:00+01:00',
@@ -5732,7 +5698,7 @@ export const articles: ArticleSeed[] = [
     title: 'Avatr 11 vs HiPhi Z : quand le design chinois devient futuriste',
     excerpt:
       "Avatr et HiPhi repoussent les limites du design automobile. Ces deux concept-cars habillables de série incarnent l'avenir de l'auto chinoise.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-7x.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-02-10T09:00:00+01:00',
@@ -5770,7 +5736,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Shark vs Maxus T90 EV : quel pick-up chinois pour les pros ?',
     excerpt:
       "Le pick-up hybride BYD Shark affronte l'électrique Maxus T90. Charge utile, autonomie pro et prix : le comparatif indispensable.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-02-03T09:00:00+01:00',
@@ -5810,7 +5776,7 @@ export const articles: ArticleSeed[] = [
     title: "Lynk & Co 01 vs MG EHS : l'hybride rechargeable en mode partage",
     excerpt:
       "Deux SUV hybrides rechargeables chinois aux modèles commerciaux innovants : l'abonnement Lynk & Co contre l'achat classique MG EHS.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-01-27T09:00:00+01:00',
@@ -5846,7 +5812,7 @@ export const articles: ArticleSeed[] = [
     title: 'Hongqi E-HS9 vs NIO EL7 : le luxe "présidentiel" face à la technologie',
     excerpt:
       "Le SUV de la marque officielle chinoise Hongqi contre le high-tech NIO EL7. Deux visions du luxe électrique, deux mondes qui s'affrontent.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-001.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-01-20T09:00:00+01:00',
@@ -5883,7 +5849,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Tang 2026 vs MG S9 : le match des SUV 7 places',
     excerpt:
       "Espace, polyvalence et motorisation : le BYD Tang restylé affronte le nouveau MG S9 pour le titre de meilleur SUV familial 7 places.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-tang.jpg',
+    image: '/cars/byd-tang.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2026-01-13T09:00:00+01:00',
@@ -5931,7 +5897,7 @@ export const articles: ArticleSeed[] = [
     title: 'Xiaomi SU7 vs XPeng P7i : quelle interface logicielle est la plus fluide ?',
     excerpt:
       "HyperOS de Xiaomi contre le Xmart OS de XPeng : on a testé en profondeur les deux systèmes d'infodivertissement les plus avancés du marché.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/xpeng-g6.jpg',
+    image: '/cars/xpeng-g6.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2026-01-06T09:00:00+01:00',
@@ -5969,7 +5935,7 @@ export const articles: ArticleSeed[] = [
     title: 'Leapmotor C11 vs BYD Seal U : le SUV familial au meilleur rapport prix-prestations',
     excerpt:
       "Deux SUV familiaux électriques à prix maîtrisés s'affrontent. Leapmotor C11 ou BYD Seal U : lequel offre le meilleur rapport qualité-prix ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal-u-phev.jpg',
+    image: '/cars/byd-seal-u.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-12-22T09:00:00+01:00',
@@ -6010,7 +5976,7 @@ export const articles: ArticleSeed[] = [
     title: 'Seres 5 vs Voyah Free : les outsiders chinois qui veulent percer',
     excerpt:
       "Seres et Voyah, deux marques méconnues avec des ambitions immenses. On fait le point sur ces outsiders qui bousculent le marché européen.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/dongfeng-mage.jpg',
+    image: '/cars/gwm-wey-05.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-12-15T09:00:00+01:00',
@@ -6048,7 +6014,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG5 vs BYD Han : break pratique ou berline statutaire ?',
     excerpt:
       "Le break électrique MG5 face à la berline premium BYD Han. Deux postures différentes pour deux types de conducteurs : lequel êtes-vous ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-han.jpg',
+    image: '/cars/byd-han.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-12-08T09:00:00+01:00',
@@ -6097,7 +6063,7 @@ export const articles: ArticleSeed[] = [
     title: "Xiaomi SU7 vs Porsche Taycan : l'élève a-t-il dépassé le maître ?",
     excerpt:
       "La berline électrique de Xiaomi se compare ouvertement à la Taycan de Porsche. Les chiffres sont-ils à la hauteur des promesses ? On tranche.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-7x.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-12-01T09:00:00+01:00',
@@ -6141,7 +6107,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG ZS Hybrid+ vs Dacia Duster Hybrid : le trône du low-cost est-il menacé ?',
     excerpt:
       "Le SUV abordable MG ZS Hybrid+ s'attaque au roi du segment budget, le Dacia Duster. Qui offre le meilleur compromis en 2026 ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-hev.jpg',
+    image: '/cars/mg-zs-hybrid.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-11-24T09:00:00+01:00',
@@ -6185,7 +6151,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Atto 3 Evo vs Renault Scenic E-Tech : le match des SUV de l\'année',
     excerpt:
       "Le SUV électrique de BYD remis à niveau affronte le Scenic récompensé en Europe. Design, autonomie, technologies : tout y passe.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-3.jpg',
+    image: '/cars/byd-atto-3.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-11-17T09:00:00+01:00',
@@ -6230,7 +6196,7 @@ export const articles: ArticleSeed[] = [
     title: 'Zeekr 001 vs Tesla Model S : pourquoi la Silicon Valley tremble en 2026',
     excerpt:
       "Le break électrique Zeekr 001 s'en prend à la Model S de Tesla. Autonomie, recharge 800V et prix cassé : le challenger fait trembler le leader.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-001.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-11-10T09:00:00+01:00',
@@ -6264,7 +6230,7 @@ export const articles: ArticleSeed[] = [
     title: "Omoda 5 SHS-H vs Toyota Yaris Cross : l'hybride japonais face au nouveau venu",
     excerpt:
       "La technologie hybride SHS-H d'Omoda chamboule le segment des SUV urbains où le Yaris Cross régnait en maître. Voici qui sort gagnant.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/omoda-5-shs-h.jpg',
+    image: '/cars/omoda-5-shs-h.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-11-03T09:00:00+01:00',
@@ -6302,7 +6268,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG3 Hybrid+ vs Renault Clio E-Tech : la fin de l\'hégémonie française ?',
     excerpt:
       "La MG3 Hybrid+ débarque sur le terrain de la Clio E-Tech avec des arguments redoutables. Le roi de la citadine française est-il en danger ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-10-27T09:00:00+01:00',
@@ -6337,7 +6303,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Seal vs Tesla Model 3 Highland : la berline électrique ultime en 2026',
     excerpt:
       "Le duel tant attendu entre la BYD Seal et la Tesla Model 3 Highland. Autonomie réelle, performances et rapport qualité-prix : le verdict.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-10-20T09:00:00+02:00',
@@ -6371,7 +6337,7 @@ export const articles: ArticleSeed[] = [
     title: 'Jaecoo 5 vs Volkswagen Tiguan : le SUV allemand face à la menace chinoise',
     excerpt:
       "Le Jaecoo 5 ose s'attaquer au Tiguan, référence des SUV familiaux. Finition, motorisation, prix : l'Allemagne peut-elle encore dormir tranquille ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/jaecoo-j7.jpg',
+    image: '/cars/jaecoo-7.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-10-13T09:00:00+02:00',
@@ -6406,7 +6372,7 @@ export const articles: ArticleSeed[] = [
     title: "NIO ET5 vs BMW i4 : l'alternative chinoise est-elle vraiment premium ?",
     excerpt:
       "La berline électrique NIO ET5 s'attaque à la BMW i4, symbole du premium électrique allemand. Tarifs, finition et services : qui gagne ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-001.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-10-06T09:00:00+02:00',
@@ -6444,7 +6410,7 @@ export const articles: ArticleSeed[] = [
     title: 'XPeng G6 vs Tesla Model Y : pourquoi le G6 gagne sur la recharge rapide',
     excerpt:
       "Le XPeng G6 rivalise avec la Model Y sur quasiment tous les points. Mais sur la recharge 800V, il humilie la référence de Tesla.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/xpeng-g6.jpg',
+    image: '/cars/xpeng-g6.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-09-29T09:00:00+02:00',
@@ -6480,7 +6446,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG4 XPower vs Volkswagen ID.3 GTX : le combat des compactes sportives',
     excerpt:
       "La MG4 XPower propulsion arrière affronte l'ID.3 GTX quatre roues motrices. Sensations, puissance et prix : l'électrique sportif à prix démocratique.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-09-22T09:00:00+02:00',
@@ -6521,7 +6487,7 @@ export const articles: ArticleSeed[] = [
     title: "Leapmotor T03 vs Dacia Spring : l'électrique à 15 000 €, c'est encore possible ?",
     excerpt:
       "La Dacia Spring et le Leapmotor T03 se battent pour rendre l'électrique accessible à tous. On vérifie si leurs promesses tiennent la route.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/omoda-e5.jpg',
+    image: '/cars/omoda-e5.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-09-15T09:00:00+02:00',
@@ -6556,7 +6522,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Han vs Mercedes EQE : le luxe chinois face au confort allemand',
     excerpt:
       "La berline phare BYD Han face à la Mercedes EQE : deux philosophies du luxe électrique. L'une domine sur le prix, l'autre sur la réputation.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-han.jpg',
+    image: '/cars/byd-han.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-09-08T09:00:00+02:00',
@@ -6590,7 +6556,7 @@ export const articles: ArticleSeed[] = [
     title: 'Chery Omoda E5 vs Hyundai Kona Electric : le design futuriste face à la polyvalence',
     excerpt:
       "L'Omoda E5 joue la carte du design spectaculaire face au Kona Electric polyvalent. Autonomie, équipement et prix : le verdict du segment.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/omoda-e5.jpg',
+    image: '/cars/omoda-e5.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-09-01T09:00:00+02:00',
@@ -6628,7 +6594,7 @@ export const articles: ArticleSeed[] = [
     title: 'GWM Wey 05 vs Volvo XC60 Recharge : quel hybride rechargeable offre le plus d\'autonomie ?',
     excerpt:
       "Le Wey 05 de GWM défie le Volvo XC60 Recharge sur le terrain de l'autonomie électrique en PHEV. Les chiffres réels sont surprenants.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/gwm-wey-05.jpg',
+    image: '/cars/gwm-wey-05.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-08-25T09:00:00+02:00',
@@ -6667,7 +6633,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG ZS EV vs Peugeot e-2008 : le SUV urbain électrique le plus rationnel',
     excerpt:
       "Le MG ZS EV propose plus d'autonomie pour moins cher que le Peugeot e-2008. Mais la marque française garde des atouts. Lequel choisir ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-08-18T09:00:00+02:00',
@@ -6708,7 +6674,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Seagull vs Citroën ë-C3 : la guerre des petites électriques est lancée',
     excerpt:
       "Deux citadines électriques accessibles s'affrontent : le Seagull de BYD à prix imbattable contre l'ë-C3 de Citroën au style décalé.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seagull.jpg',
+    image: '/cars/byd-seagull.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-08-11T09:00:00+02:00',
@@ -6743,7 +6709,7 @@ export const articles: ArticleSeed[] = [
     title: 'Zeekr X vs Audi Q4 e-tron : le style face à la sobriété',
     excerpt:
       "Le Zeekr X au design audacieux affronte l'Audi Q4 e-tron sobre et premium. Budget, technologies et conduite : qui séduira les acheteurs ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-x.jpg',
+    image: '/cars/zeekr-x.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-08-04T09:00:00+02:00',
@@ -6784,7 +6750,7 @@ export const articles: ArticleSeed[] = [
     title: 'Lynk & Co 02 vs Renault Mégane E-Tech : le crossover contre la compacte',
     excerpt:
       "Le crossover Lynk & Co 02 s'en prend à la Mégane E-Tech, compacte électrique de référence. Laquelle est la plus convaincante au quotidien ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/geely-coolray.jpg',
+    image: '/cars/geely-geometry-c.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-07-28T09:00:00+02:00',
@@ -6825,7 +6791,7 @@ export const articles: ArticleSeed[] = [
     title: 'Hongqi L5 vs Rolls-Royce Ghost : quand la Chine s\'attaque à l\'ultra-luxe',
     excerpt:
       "La limousine d'État Hongqi L5 ose se comparer à la Rolls-Royce Ghost. Prestations, artisanat et image : un écart ou une réelle compétition ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-001.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2025-07-21T09:00:00+02:00',
@@ -6859,7 +6825,7 @@ export const articles: ArticleSeed[] = [
     title: 'Batterie BYD Blade vs Tesla 4680 : laquelle dure vraiment le plus longtemps ?',
     excerpt:
       "LFP Blade de BYD contre les cellules cylindriques 4680 de Tesla : on analyse densité énergétique, cycles de charge et dégradation réelle.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-07-14T09:00:00+02:00',
@@ -6899,7 +6865,7 @@ export const articles: ArticleSeed[] = [
     title: 'Station d\'échange NIO vs Superchargeurs Tesla : quelle est la meilleure solution de voyage ?',
     excerpt:
       "Swap de batterie NIO en 3 minutes ou supercharge Tesla en 20 minutes ? On compare les deux systèmes pour les longs trajets autoroutiers.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-001.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-07-07T09:00:00+02:00',
@@ -6931,7 +6897,7 @@ export const articles: ArticleSeed[] = [
     title: 'Lidar XPeng vs Vision Tesla : qui propose la meilleure conduite autonome en France ?',
     excerpt:
       "XPeng mise sur le Lidar, Tesla sur les caméras seules. En conditions réelles sur routes françaises, qui offre la meilleure assistance à la conduite ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/xpeng-g6.jpg',
+    image: '/cars/xpeng-g6.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-06-30T09:00:00+02:00',
@@ -6967,7 +6933,7 @@ export const articles: ArticleSeed[] = [
     title: "Hybride SHS-H d'Omoda : comment ça marche et pourquoi c'est révolutionnaire",
     excerpt:
       "Le système hybride SHS-H d'Omoda promet une consommation record en ville. On vous explique la technologie et pourquoi elle change tout.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/omoda-c5-.jpg',
+    image: '/cars/omoda-5-shs-h.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-06-23T09:00:00+02:00',
@@ -7003,7 +6969,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG3 Hybrid+ : pourquoi son moteur électrique est plus puissant que ses concurrents',
     excerpt:
       "La MG3 Hybrid+ embarque un moteur électrique de 100 kW, bien au-dessus de la norme sur ce segment. Une architecture inédite décryptée.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-06-16T09:00:00+02:00',
@@ -7039,7 +7005,7 @@ export const articles: ArticleSeed[] = [
     title: "HyperOS de Xiaomi en voiture : l'intégration smartphone ultime",
     excerpt:
       "HyperOS connecte la SU7 à l'écosystème Xiaomi comme aucune autre voiture. Appareils, routines domotiques, IA : le futur du cockpit connecté.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-7x.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-06-09T09:00:00+02:00',
@@ -7076,7 +7042,7 @@ export const articles: ArticleSeed[] = [
     title: 'Charge 800V : pourquoi Zeekr et XPeng humilient les constructeurs historiques',
     excerpt:
       "Zeekr et XPeng rechargent 300 km en 10 minutes grâce à l'architecture 800V. On explique pourquoi Volkswagen et Renault accusent un retard critique.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/xpeng-g6.jpg',
+    image: '/cars/xpeng-g6.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-06-02T09:00:00+02:00',
@@ -7112,7 +7078,7 @@ export const articles: ArticleSeed[] = [
     title: 'V2L (Vehicle-to-Load) : comment utiliser votre BYD pour alimenter votre maison',
     excerpt:
       "Avec le V2L, votre BYD devient une centrale électrique mobile. Barbecue, camping, coupure de courant : le guide pratique de cette fonction révolutionnaire.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-05-26T09:00:00+02:00',
@@ -7149,7 +7115,7 @@ export const articles: ArticleSeed[] = [
     title: 'Les batteries Solid State de NIO : 1000 km d\'autonomie réelle en 2026 ?',
     excerpt:
       "NIO annonce une batterie semi-solide à plus de 150 kWh pour ses futurs modèles. On fait le point sur la technologie et les promesses d'autonomie.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-001.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-05-19T09:00:00+02:00',
@@ -7186,7 +7152,7 @@ export const articles: ArticleSeed[] = [
     title: 'Moteurs de roue Xiaomi : la révolution technologique expliquée',
     excerpt:
       "Xiaomi intègre des moteurs dans les roues de la SU7 Ultra. Gains en dynamisme, en poids et en réponse : pourquoi cette architecture change tout.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-7x.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Technologie',
     categorySlug: 'technologie',
     publishedAt: '2025-05-12T09:00:00+02:00',
@@ -7224,7 +7190,7 @@ export const articles: ArticleSeed[] = [
     title: 'Décote des voitures chinoises : est-ce risqué d\'acheter une MG ou une BYD en 2026 ?',
     excerpt:
       "Les MG et BYD perdent-elles de la valeur plus vite que les marques européennes ? Analyse de la décote réelle après 2 et 3 ans de possession.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2025-05-05T09:00:00+02:00',
@@ -7365,7 +7331,7 @@ export const articles: ArticleSeed[] = [
     title: 'Location vs Achat : pourquoi Lynk & Co a changé notre façon de consommer',
     excerpt:
       "Le modèle d'abonnement de Lynk & Co remet en question la propriété automobile. Flexibilité, coût total et liberté : faut-il vraiment acheter sa voiture ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/geely-coolray.jpg',
+    image: '/cars/geely-geometry-c.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2025-04-14T09:00:00+02:00',
@@ -7447,7 +7413,7 @@ export const articles: ArticleSeed[] = [
     title: 'Prix des pièces détachées : MG est-il plus cher que Renault en après-vente ?',
     excerpt:
       "Disques, filtres, batterie 12V : on a comparé les tarifs des pièces MG aux équivalents Renault. Le résultat est plus nuancé qu'on ne le pense.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2025-03-31T09:00:00+02:00',
@@ -7559,7 +7525,7 @@ export const articles: ArticleSeed[] = [
     title: 'Mandataires vs Concessions : où acheter sa BYD au meilleur prix ?',
     excerpt:
       "Les mandataires proposent parfois 10 à 15 % de remise sur les véhicules chinois. On compare les risques et les avantages face aux concessions officielles.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2025-03-10T09:00:00+01:00',
@@ -7607,7 +7573,7 @@ export const articles: ArticleSeed[] = [
     title: 'Fiabilité à long terme : ce que disent les premiers retours sur les MG4 de 2023',
     excerpt:
       "Les MG4 de la première génération ont maintenant 3 ans. On compile les témoignages propriétaires : pannes, usure et satisfaction globale.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2025-03-03T09:00:00+01:00',
@@ -8037,7 +8003,7 @@ export const articles: ArticleSeed[] = [
     title: 'MG3 Hybrid+ vs MG4 Electric : hybride ou 100 % électrique, quel est le meilleur choix ?',
     excerpt:
       "MG propose deux philosophies dans sa gamme : l'hybride abordable MG3 et le tout-électrique MG4. On compare selon votre usage réel.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2024-12-09T09:00:00+01:00',
@@ -8077,7 +8043,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD Seal U PHEV vs BYD Seal U EV : l\'hybride rechargeable est-il plus pertinent ?',
     excerpt:
       "Même carrosserie, deux motorisations radicalement différentes. On compare le BYD Seal U PHEV et EV pour savoir lequel colle à votre quotidien.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal-u-phev.jpg',
+    image: '/cars/byd-seal-u.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2024-12-02T09:00:00+01:00',
@@ -8115,7 +8081,7 @@ export const articles: ArticleSeed[] = [
     title: 'Omoda 5 Thermique vs Omoda 5 EV : le duel interne',
     excerpt:
       "Même design, deux motorisations. On met en face l'Omoda 5 essence et l'Omoda 5 électrique pour déterminer lequel convient à chaque profil.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/omoda-5-shs-h.jpg',
+    image: '/cars/omoda-5-shs-h.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2024-11-25T09:00:00+01:00',
@@ -8152,7 +8118,7 @@ export const articles: ArticleSeed[] = [
     title: 'Hybride vs Hybride Rechargeable (PHEV) : le comparatif chez MG et BYD',
     excerpt:
       "HEV ou PHEV : quelle technologie est la plus adaptée à votre usage ? On compare les deux architectures chez MG et BYD avec des chiffres réels.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Comparatif',
     categorySlug: 'comparatif',
     publishedAt: '2024-11-18T09:00:00+01:00',
@@ -8231,7 +8197,7 @@ export const articles: ArticleSeed[] = [
     title: "Guide d'achat BYD 2026 : quel modèle pour quel profil ?",
     excerpt:
       "Seagull, Dolphin, Seal, Atto 3, Tang : la gamme BYD est vaste. Notre guide vous aide à choisir le modèle BYD fait pour vous en quelques questions.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-11-04T09:00:00+01:00',
@@ -8281,7 +8247,7 @@ export const articles: ArticleSeed[] = [
     title: 'Tout savoir sur MG Motor : de l\'héritage anglais à la domination chinoise',
     excerpt:
       "Fondée à Oxford en 1924, MG est aujourd'hui la marque chinoise la plus vendue en Europe. Retour sur un destin hors du commun racheté par SAIC.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-10-28T09:00:00+01:00',
@@ -8319,7 +8285,7 @@ export const articles: ArticleSeed[] = [
     title: 'Zeekr en France : prix, modèles et réseau, on vous dit tout',
     excerpt:
       "Zeekr s'installe en France avec le 001, le X et le 7. On fait le point sur les tarifs, les points de vente et le réseau de recharge rapide disponible.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-x.jpg',
+    image: '/cars/zeekr-x.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-10-21T09:00:00+02:00',
@@ -8354,7 +8320,7 @@ export const articles: ArticleSeed[] = [
     title: 'Omoda & Jaecoo : qui est ce nouveau géant qui débarque dans nos villes ?',
     excerpt:
       "Omoda et Jaecoo sont les deux nouvelles marques du groupe Chery destinées à l'export. Design premium, prix agressifs : qui sont vraiment ces nouveaux venus ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/omoda-c5-.jpg',
+    image: '/cars/omoda-5-shs-h.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-10-14T09:00:00+02:00',
@@ -8393,7 +8359,7 @@ export const articles: ArticleSeed[] = [
     title: 'Xiaomi Auto : peut-on vraiment acheter la voiture du fabricant de téléphones ?',
     excerpt:
       "La SU7 de Xiaomi est disponible en Europe. On répond aux vraies questions : SAV, pièces détachées, garantie, et comment passer commande depuis la France.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-7x.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-10-07T09:00:00+02:00',
@@ -8430,7 +8396,7 @@ export const articles: ArticleSeed[] = [
     title: 'NIO et le "Battery as a Service" : faut-il louer ou acheter sa batterie ?',
     excerpt:
       "NIO propose d'acheter la voiture sans la batterie, louée à 128 €/mois. On calcule si le BaaS est rentable selon votre kilométrage annuel et votre usage.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-001.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-09-30T09:00:00+02:00',
@@ -8469,7 +8435,7 @@ export const articles: ArticleSeed[] = [
     title: 'XPeng : la marque qui mise tout sur l\'intelligence artificielle',
     excerpt:
       "XPeng investit massivement en IA pour la conduite autonome et l'infodivertissement. Pourquoi cette stratégie tech-first lui donne une longueur d'avance.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/xpeng-g6.jpg',
+    image: '/cars/xpeng-g6.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-09-23T09:00:00+02:00',
@@ -8500,7 +8466,7 @@ export const articles: ArticleSeed[] = [
     title: "Leapmotor : l'alliance avec Stellantis change-t-elle la donne pour le SAV ?",
     excerpt:
       "Stellantis distribue Leapmotor dans ses concessions en Europe. Ce réseau de 3 000 points de vente résout-il enfin le problème du SAV pour cette marque ?",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/omoda-e5.jpg',
+    image: '/cars/omoda-e5.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-09-16T09:00:00+02:00',
@@ -8531,7 +8497,7 @@ export const articles: ArticleSeed[] = [
     title: 'GWM Ora : le futur des citadines électriques au design audacieux',
     excerpt:
       "GWM Ora mise sur un design rétro-futuriste pour séduire les acheteurs urbains. On fait le tour de la gamme Ora et de ce que la marque a en réserve.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/gwm-ora-03.jpg',
+    image: '/cars/gwm-ora-03.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-09-09T09:00:00+02:00',
@@ -8566,7 +8532,7 @@ export const articles: ArticleSeed[] = [
     title: "Lynk & Co : pourquoi vous ne devriez peut-être pas \"acheter\" votre voiture",
     excerpt:
       "Lynk & Co propose un abonnement mensuel tout inclus à partir de 500 €. On analyse si cette alternative à l'achat tient vraiment ses promesses.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/geely-coolray.jpg',
+    image: '/cars/geely-geometry-c.jpg',
     category: 'Guide',
     categorySlug: 'guide',
     publishedAt: '2024-09-02T09:00:00+02:00',
@@ -8604,49 +8570,11 @@ export const articles: ArticleSeed[] = [
 
   // --- Essais Longue Durée & Vie Quotidienne (articles.md #86-90) ---
   {
-    slug: '1000-km-mg4-consommation-reelle-autoroute',
-    title: '1000 km en MG4 : verdict sur la consommation réelle sur autoroute',
-    excerpt:
-      "On a parcouru 1000 km en MG4 Extended Range sur autoroute. Consommation réelle, arrêts de recharge et autonomie affichée vs ressentie : tout est là.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
-    category: 'Essai',
-    categorySlug: 'essai',
-    publishedAt: '2024-08-26T09:00:00+02:00',
-    readingTime: 9,
-    author: 'Rédaction Véhicules Chinois',
-    body: `
-<h2>1 000 km en MG4 : le test de vérité</h2>
-<p>Les chiffres d'autonomie WLTP, c'est bien. La réalité de l'autoroute, c'est mieux. Nous avons parcouru 1 000 km en MG4 sur autoroute pour répondre à la seule question qui compte vraiment : combien consomme-t-elle réellement, et combien d'arrêts faut-il prévoir ? Verdict sans langue de bois.</p>
-
-<h2>Le contexte du test</h2>
-<p>Autoroute à vitesse stabilisée (110-130 km/h), climatisation en marche, chargement normal : bref, un vrai trajet de vacances, pas un exercice d'éco-conduite. C'est dans ces conditions que l'électrique est la plus sollicitée, l'autoroute étant son terrain le moins favorable (l'aérodynamisme pénalise à haute vitesse).</p>
-
-<h2>La consommation réelle</h2>
-<p>Là où la MG4 annonce environ 16 kWh/100 km en cycle mixte, la réalité autoroutière à vitesse soutenue fait grimper la consommation nettement au-dessus — souvent autour de 20 à 22 kWh/100 km selon la vitesse et le vent. Conséquence directe : l'autonomie réelle sur autoroute chute par rapport aux 450 km WLTP annoncés, pour se situer plutôt autour de 280 à 330 km entre deux charges. C'est logique et conforme à ce qu'on observe sur toutes les électriques (voir <a href="/actualites/mg4-vs-byd-dolphin-compactes-electriques">MG4 vs BYD Dolphin</a>).</p>
-
-<h2>Le rythme des arrêts</h2>
-<p>Sur 1 000 km, il faut donc prévoir environ 3 arrêts de recharge. La MG4 acceptant jusqu'à environ 135 kW en courant continu, une recharge de 10 à 80 % prend une trentaine de minutes sur une borne rapide adaptée — le temps d'une pause déjeuner ou café. Le trajet reste donc tout à fait faisable, mais demande un peu de planification (repérer les bornes en amont).</p>
-
-<h2>Les enseignements</h2>
-<ul>
-  <li><strong>La vitesse est l'ennemie de l'autonomie</strong> : rouler à 120 plutôt qu'à 130 km/h fait une vraie différence sur la consommation et espace les arrêts.</li>
-  <li><strong>La planification est clé</strong> : anticiper les bornes rapides sur l'itinéraire évite le stress.</li>
-  <li><strong>Le confort suit</strong> : sur longue distance, la MG4 se montre saine et agréable, sans fatigue particulière.</li>
-</ul>
-
-<h2>Faut-il en avoir peur ?</h2>
-<p>Non. Un long trajet en MG4 est parfaitement réalisable, à condition d'accepter une pause toutes les 300 km environ — ce qui, sur le plan de la sécurité, correspond justement aux recommandations de pause régulière. La MG4 n'est pas une routière au sens des grandes berlines à 600 km d'autonomie, mais elle fait le job pour des trajets de vacances occasionnels, en plus d'être imbattable au quotidien.</p>
-
-<h2>Verdict</h2>
-<p>Notre test de 1 000 km confirme l'essentiel : sur autoroute, la MG4 consomme réellement autour de 20-22 kWh/100 km et demande environ 3 arrêts de recharge, chacun d'une trentaine de minutes. C'est le prix de l'autoroute pour une électrique compacte à ce tarif — ni un exploit, ni un problème. Si vos longs trajets sont occasionnels, la MG4 les avale sans difficulté moyennant un peu de planification. Et pour tout le reste (ville, périurbain, domicile-travail), elle reste l'une des meilleures affaires du marché.</p>
-`,
-  },
-  {
     slug: 'byd-atto-3-quotidien-5-details-qui-changent-tout',
     title: 'BYD Atto 3 au quotidien : les 5 détails qui changent tout',
     excerpt:
       "Après 3 mois de vie quotidienne avec le BYD Atto 3, on vous livre les 5 petits détails qui font la vraie différence — en bien et en moins bien.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-atto-3.jpg',
+    image: '/cars/byd-atto-3.jpg',
     category: 'Essai',
     categorySlug: 'essai',
     publishedAt: '2024-08-19T09:00:00+02:00',
@@ -8683,7 +8611,7 @@ export const articles: ArticleSeed[] = [
     title: 'Xiaomi SU7 en conditions hivernales : la batterie tient-elle ses promesses ?',
     excerpt:
       "Par -10 °C, l'autonomie d'une électrique peut chuter de 40 %. On a testé la SU7 de Xiaomi en hiver pour mesurer la perte réelle et évaluer le chauffage.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-7x.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Essai',
     categorySlug: 'essai',
     publishedAt: '2024-08-12T09:00:00+02:00',
@@ -8712,79 +8640,6 @@ export const articles: ArticleSeed[] = [
 
 <h2>Verdict</h2>
 <p>La Xiaomi SU7 tient globalement ses promesses en hiver… à condition de relativiser les chiffres d'autonomie annoncés (souvent en CLTC) et d'adopter les bons gestes : préconditionnement, préchauffage branché, chauffages ciblés. Comme toute électrique, elle perd de l'autonomie par grand froid, mais sa technologie amortit le choc mieux que la moyenne. La leçon vaut pour toutes les électriques : en hiver, ce ne sont pas les chiffres du catalogue qui comptent, mais votre capacité à adapter votre conduite et votre recharge.</p>
-`,
-  },
-  {
-    slug: 'chery-tiggo-8-voyage-famille-test-habitabilite',
-    title: 'Voyager en famille dans un Chery Tiggo 8 : test d\'habitabilité',
-    excerpt:
-      "Deux adultes, trois enfants, un coffre plein pour une semaine : on a pris la route en Chery Tiggo 8 Pro pour tester son habitabilité réelle en famille.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/chery-tiggo-8-pro-phev.jpg',
-    category: 'Essai',
-    categorySlug: 'essai',
-    publishedAt: '2024-08-05T09:00:00+02:00',
-    readingTime: 8,
-    author: 'Rédaction Véhicules Chinois',
-    body: `
-<h2>Une semaine en famille dans un Chery Tiggo 8</h2>
-<p>Les tests statiques ont leurs limites : rien ne vaut une vraie semaine de vacances en famille pour juger de l'habitabilité d'un SUV. Deux adultes, trois enfants et un coffre plein pour sept jours : nous avons pris la route en Chery Tiggo 8 Pro pour éprouver son espace et son confort dans les conditions réelles d'une famille nombreuse.</p>
-
-<h2>L'atout maître : les 7 places</h2>
-<p>Le Tiggo 8 Pro joue la carte des 7 places, un vrai plus pour une famille de trois enfants (ou pour embarquer les copains et les grands-parents). La troisième rangée, comme souvent, convient surtout aux enfants sur des trajets de durée modérée, mais elle offre une flexibilité précieuse au quotidien (voir <a href="/actualites/jaecoo-7-vs-chery-tiggo-8-pro-suv-familial-chery">Jaecoo 7 vs Chery Tiggo 8 Pro</a>).</p>
-
-<h2>Le coffre à l'épreuve des bagages</h2>
-<p>C'est le nerf de la guerre en vacances. Avec la troisième rangée repliée (configuration 5 places), le volume de chargement s'avère généreux et avale sans peine les bagages d'une famille de cinq pour une semaine. En configuration 7 places pleine, le coffre se réduit logiquement — il faut alors jouer les Tetris ou installer un coffre de toit. Un compromis classique sur les 7 places de ce gabarit.</p>
-
-<h2>Le confort sur les longs trajets</h2>
-<ul>
-  <li><strong>Aux places arrière</strong> : bon espace aux jambes et à la tête pour les enfants, avec des aérateurs et prises USB appréciés pour occuper les petits.</li>
-  <li><strong>La suspension</strong> : orientée confort, elle filtre correctement les imperfections, ce qui compte sur de longues étapes.</li>
-  <li><strong>Le silence</strong> : à vitesse stabilisée, l'ambiance reste sereine, propice à la sieste des enfants.</li>
-</ul>
-
-<h2>Les points pratiques qui comptent en famille</h2>
-<p>Au-delà des chiffres, ce sont les détails qui font la différence : rangements nombreux, points d'ancrage Isofix accessibles, ouvertures larges pour installer les sièges enfants, et une dotation technologique qui aide (caméras, aides au stationnement pour manœuvrer ce grand gabarit). Pour approfondir le choix d'un SUV familial, voir <a href="/actualites/suv-chinois-famille-3-enfants-quel-choisir">Quel SUV chinois pour une famille de 3 enfants</a>.</p>
-
-<h2>Les limites constatées</h2>
-<p>Le grand gabarit, atout pour l'espace, devient un léger handicap en ville et au stationnement — les aides à la manœuvre sont donc les bienvenues. Et comme sur tout 7 places de cette catégorie, il faut choisir entre la 3<sup>e</sup> rangée <em>et</em> un grand coffre : on ne peut pas tout avoir en même temps.</p>
-
-<h2>Verdict</h2>
-<p>Après une semaine de vacances à cinq, le Chery Tiggo 8 Pro convainc sur l'essentiel : de l'espace, une modularité 7 places précieuse, un bon confort sur long trajet et une dotation pratique qui facilite la vie de famille. Ses compromis (coffre réduit en 7 places, gabarit encombrant en ville) sont ceux de toute la catégorie. Pour une famille nombreuse cherchant un grand SUV spacieux à prix contenu, c'est une proposition très sérieuse — et notre semaine de test l'a confirmé sur le terrain.</p>
-`,
-  },
-  {
-    slug: 'navigation-byd-vs-google-maps-fiabilite',
-    title: 'Système de navigation BYD vs Google Maps : lequel est le plus fiable ?',
-    excerpt:
-      "Le GPS natif BYD intègre la recharge dans les itinéraires. Mais est-il plus fiable que Google Maps ? On a comparé les deux sur 10 trajets réels.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
-    category: 'Essai',
-    categorySlug: 'essai',
-    publishedAt: '2024-07-29T09:00:00+02:00',
-    readingTime: 6,
-    author: 'Rédaction Véhicules Chinois',
-    body: `
-<h2>GPS natif ou Google Maps : lequel croire ?</h2>
-<p>Sur une électrique, la navigation ne se contente plus d'indiquer la route : elle planifie les recharges, estime l'autonomie restante et adapte l'itinéraire. Le système natif de BYD, qui intègre ces données de recharge, est-il vraiment plus fiable que l'incontournable Google Maps ? Nous avons comparé les deux sur une dizaine de trajets réels.</p>
-
-<h2>L'avantage théorique du GPS natif BYD</h2>
-<p>Le système embarqué de BYD connaît des données que Google Maps ignore : l'état de charge exact de la batterie, la consommation réelle en temps réel, les caractéristiques de recharge du véhicule. En théorie, il peut donc planifier des arrêts de recharge plus pertinents et estimer l'autonomie restante avec plus de précision. C'est l'atout majeur d'une navigation intégrée à la voiture.</p>
-
-<h2>Là où Google Maps garde l'avantage</h2>
-<ul>
-  <li><strong>La qualité de la cartographie et du trafic</strong> : Google Maps reste une référence sur la précision des cartes, la fraîcheur des données de trafic et la gestion des incidents en temps réel.</li>
-  <li><strong>La recherche de points d'intérêt</strong> : trouver un restaurant, un commerce ou lire des avis, Google Maps est imbattable.</li>
-  <li><strong>La familiarité</strong> : l'interface est connue de tous, sans temps d'adaptation.</li>
-</ul>
-
-<h2>Le résultat sur nos trajets</h2>
-<p>Le bilan est nuancé. Pour la <strong>planification de recharge</strong> et l'estimation d'autonomie, le système natif BYD s'est montré souvent plus juste, car il intègre les données réelles du véhicule. Pour la <strong>navigation pure</strong> (trafic, itinéraires alternatifs, POI), Google Maps a conservé l'avantage de sa base de données et de son ergonomie. Aucun des deux n'écrase l'autre : ils excellent sur des terrains différents.</p>
-
-<h2>La bonne nouvelle : pas besoin de choisir</h2>
-<p>La plupart des BYD offrant Apple CarPlay et Android Auto (contrairement à certaines rivales), vous pouvez utiliser Google Maps à l'écran quand vous le souhaitez, et basculer sur le système natif pour les longs trajets nécessitant une planification de recharge fine. C'est le meilleur des deux mondes — un atout que nous soulignons dans <a href="/actualites/guide-achat-byd-2026-quel-modele-quel-profil">notre guide d'achat BYD</a>.</p>
-
-<h2>Verdict</h2>
-<p>Ni l'un ni l'autre ne l'emporte totalement. Le <strong>système natif BYD</strong> est plus fiable pour planifier les recharges et estimer l'autonomie, grâce à son accès aux données du véhicule. <strong>Google Maps</strong> reste supérieur pour la navigation quotidienne, le trafic et la recherche de lieux. Le vrai bon plan : utiliser les deux selon le contexte, ce que permet la présence de CarPlay/Android Auto sur les BYD. En clair, gardez Google Maps pour le quotidien, et faites confiance au GPS natif quand la recharge devient l'enjeu principal.</p>
 `,
   },
 
@@ -8977,7 +8832,7 @@ export const articles: ArticleSeed[] = [
     title: "L'arrivée de Xiaomi : un tournant historique pour l'industrie automobile",
     excerpt:
       "Quand le numéro 3 mondial du smartphone lance une voiture, tout le secteur tremble. On analyse pourquoi l'entrée de Xiaomi dans l'auto change les règles du jeu.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/zeekr-7x.jpg',
+    image: '/cars/zeekr-001.jpg',
     category: 'Analyse',
     categorySlug: 'analyse',
     publishedAt: '2024-06-17T09:00:00+02:00',
@@ -9012,7 +8867,7 @@ export const articles: ArticleSeed[] = [
     title: 'Pourquoi MG Motor est devenu la marque préférée des jeunes conducteurs',
     excerpt:
       "Prix accessible, design moderne, technologie embarquée : MG séduit massivement les conducteurs de moins de 35 ans. On explique les clés de ce succès générationnel.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/mg-zs-ev.jpg',
+    image: '/cars/mg-zs-ev.jpg',
     category: 'Analyse',
     categorySlug: 'analyse',
     publishedAt: '2024-06-10T09:00:00+02:00',
@@ -9047,7 +8902,7 @@ export const articles: ArticleSeed[] = [
     title: 'BYD vs Volkswagen : la bataille pour la place de numéro 1 mondial',
     excerpt:
       "BYD a dépassé Volkswagen sur les ventes mondiales en 2024. On analyse les forces et faiblesses des deux géants dans une guerre industrielle sans précédent.",
-    image: 'https://www.wandaloo.com/files/Voiture-Neuve/byd-seal.jpg',
+    image: '/cars/byd-seal.jpg',
     category: 'Analyse',
     categorySlug: 'analyse',
     publishedAt: '2024-06-03T09:00:00+02:00',
