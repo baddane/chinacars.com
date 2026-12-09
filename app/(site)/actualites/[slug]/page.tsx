@@ -8,6 +8,10 @@ import RelatedArticles from '@/src/components/articles/RelatedArticles';
 import { newsArticleSchema, breadcrumbSchema } from '@/src/lib/seo/schemas';
 import { truncateDescription } from '@/src/lib/seo/metadata';
 import { resolveArticleImage } from '@/src/lib/images';
+import Link from 'next/link';
+import { articleSeoTitle, duelForArticle } from '@/src/lib/duelSeo';
+import { VALID_DUELS } from '@/src/data/duels';
+import { carLabel } from '@/src/data/cars';
 
 interface PageProps {
   params: { slug: string };
@@ -26,7 +30,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!article) return { title: 'Article introuvable' };
   const canonical = `/actualites/${article.slug}`;
   return {
-    title: article.title,
+    title: articleSeoTitle(article.title),
     description: truncateDescription(article.excerpt),
     alternates: { canonical },
     openGraph: {
@@ -52,6 +56,7 @@ export default function ArticlePage({ params }: PageProps) {
   if (!article) notFound();
   const imageSrc = resolveArticleImage(article.image, article.slug, article.categorySlug);
   const relatedArticles = getRelatedArticles(article);
+  const duel = duelForArticle(article.slug, VALID_DUELS);
 
   return (
     <article className="bg-white pt-32 pb-24">
@@ -104,6 +109,15 @@ export default function ArticlePage({ params }: PageProps) {
           )}
         </div>
         <p className="mt-6 text-xl leading-8 text-gray-700">{article.excerpt}</p>
+
+        {duel && (
+          <p className="mt-6 rounded-xl border border-red-100 bg-red-50 px-4 py-3 text-base text-gray-700">
+            Le comparatif chiffré complet, critère par critère :{' '}
+            <Link href={`/comparateur/${duel.slug}`} className="font-semibold text-red-600 hover:underline">
+              {carLabel(duel.a)} vs {carLabel(duel.b)}, fiche comparée
+            </Link>
+          </p>
+        )}
 
         <div className="relative mt-12 aspect-[16/9] overflow-hidden rounded-2xl">
           <Image

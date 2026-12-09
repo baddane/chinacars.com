@@ -37,7 +37,7 @@ export const BRAND_DETAILS: Record<string, BrandDetail> = {
     positioning:
       "Généraliste électrifié couvrant tous les segments, du premier prix au premium, avec la sécurité de la batterie Blade comme fil rouge.",
     models: [
-      { name: 'Dolphin Surf (Seagull)', segment: 'Micro-citadine électrique', note: 'Le premier prix, idéal pour la ville.' },
+      { name: 'Dolphin Surf', segment: 'Micro-citadine électrique', note: 'Le premier prix, idéal pour la ville.' },
       { name: 'Dolphin', segment: 'Compacte électrique', note: 'Confortable et pratique au quotidien.' },
       { name: 'Atto 3', segment: 'SUV compact électrique', note: 'Familial, recharge nettement améliorée en version Evo.' },
       { name: 'Seal', segment: 'Berline électrique', note: 'Rivale de la Tesla Model 3, performante et bien finie.' },
