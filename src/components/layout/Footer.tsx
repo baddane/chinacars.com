@@ -20,6 +20,7 @@ const footerNavigation = {
   ],
   support: [
     { name: 'À propos', href: '/a-propos' },
+    { name: 'Notre méthode', href: '/methode' },
     { name: 'Contact', href: '/contact' },
     { name: 'Mentions légales', href: '/mentions-legales' },
     { name: 'Confidentialité', href: '/confidentialite' },

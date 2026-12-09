@@ -34,7 +34,7 @@ export default function Home() {
     <>
       <section className="relative isolate overflow-hidden bg-gray-900 pt-14">
         <Image
-          src="https://www.wandaloo.com/files/Voiture-Neuve/zeekr-001.jpg"
+          src="/cars/zeekr-001.jpg"
           alt=""
           aria-hidden="true"
           fill
@@ -96,13 +96,9 @@ export default function Home() {
                 className="flex flex-col items-center gap-4 grayscale hover:grayscale-0 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-600"
               >
                 <div className="flex h-20 w-20 items-center justify-center rounded-full bg-white shadow-md ring-1 ring-gray-100 p-3">
-                  <Image
-                    src={brand.logo}
-                    alt={`Logo ${brand.name}`}
-                    width={64}
-                    height={64}
-                    className="object-contain"
-                  />
+                  <span aria-hidden="true" className="text-center text-sm font-extrabold uppercase leading-tight tracking-tight text-gray-900">
+                    {brand.name.replace(' Motor', '')}
+                  </span>
                 </div>
                 <span className="text-sm font-bold text-gray-600">{brand.name}</span>
               </Link>
@@ -239,7 +235,7 @@ export default function Home() {
             </div>
             <div className="relative">
               <Image
-                src="https://www.wandaloo.com/files/Voiture-Neuve/byd-han.jpg"
+                src="/cars/byd-han.jpg"
                 alt="BYD Han — berline électrique chinoise haut de gamme"
                 width={800}
                 height={600}

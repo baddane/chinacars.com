@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
 import { ExternalLink, Info } from 'lucide-react';
 import Breadcrumb from '@/src/components/layout/Breadcrumb';
 import { BRANDS } from '@/src/lib/constants';
@@ -57,13 +56,9 @@ export default function BrandsPage() {
               className="flex flex-col sm:flex-row gap-6 p-8 rounded-3xl bg-gray-50 border border-gray-100 hover:shadow-xl transition-all group"
             >
               <div className="shrink-0 flex h-28 w-28 items-center justify-center rounded-2xl bg-white shadow-md ring-1 ring-gray-100 p-4 group-hover:rotate-3 transition-transform">
-                <Image
-                  src={brand.logo}
-                  alt={`Logo ${brand.name}`}
-                  width={96}
-                  height={96}
-                  className="object-contain"
-                />
+                <span aria-hidden="true" className="text-center text-lg font-extrabold uppercase leading-tight tracking-tight text-gray-900">
+                  {brand.name.replace(' Motor', '')}
+                </span>
               </div>
               <div className="grow">
                 <div className="flex items-center justify-between mb-2">
