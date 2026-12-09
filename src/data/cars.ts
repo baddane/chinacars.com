@@ -55,7 +55,7 @@ export const CARS: Car[] = [
     safetyStars: 5, warrantyYears: 6, techScore: 7,
   },
   {
-    slug: 'byd-seagull', name: 'Dolphin Surf (Seagull)', brand: 'BYD', brandSlug: 'byd',
+    slug: 'byd-seagull', name: 'Dolphin Surf', brand: 'BYD', brandSlug: 'byd',
     segment: 'Citadine', image: '/cars/byd-seagull.jpg', powertrain: 'ev',
     price: 20000, powerHp: 156, accel0to100: 9.1, autonomyKm: 310, chargingKw: 85,
     batteryKwh: 43, energyCostPer100: 3.2, bootLiters: 308, seats: 5, lengthMm: 3990,

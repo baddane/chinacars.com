@@ -3,7 +3,8 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Breadcrumb from '@/src/components/layout/Breadcrumb';
 import JsonLd from '@/src/components/seo/JsonLd';
-import { breadcrumbSchema } from '@/src/lib/seo/schemas';
+import { breadcrumbSchema, faqSchema } from '@/src/lib/seo/schemas';
+import { duelTitle, duelDescription, duelFaq, articleForPair } from '@/src/lib/duelSeo';
 import StaticComparison from '@/src/components/compare/StaticComparison';
 import { carLabel } from '@/src/data/cars';
 import { getDuel, VALID_DUELS } from '@/src/data/duels';
@@ -21,8 +22,8 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: PageProps): Metadata {
   const duel = getDuel(params.duel);
   if (!duel) return { title: 'Comparaison introuvable' };
-  const title = `${carLabel(duel.a)} vs ${carLabel(duel.b)} : le comparatif`;
-  const description = `${carLabel(duel.a)} ou ${carLabel(duel.b)} ? Comparatif complet : prix, autonomie, performances, sécurité, coût d'usage — et notre verdict sur le modèle qui l'emporte.`;
+  const title = duelTitle(duel.a, duel.b);
+  const description = duelDescription(duel.a, duel.b);
   const canonical = `/comparateur/${duel.slug}`;
   return {
     title,
@@ -37,6 +38,8 @@ export default function DuelPage({ params }: PageProps) {
   if (!duel) notFound();
   const { a, b } = duel;
 
+  const faq = duelFaq(a, b);
+  const article = articleForPair(a.slug, b.slug);
   const others = VALID_DUELS.filter((d) => d.slug !== duel.slug).slice(0, 6);
 
   return (
@@ -49,6 +52,7 @@ export default function DuelPage({ params }: PageProps) {
             { name: 'Comparateur', url: '/comparateur' },
             { name: `${carLabel(a)} vs ${carLabel(b)}`, url: `/comparateur/${duel.slug}` },
           ]),
+          faqSchema(faq),
         ]}
       />
 
@@ -71,9 +75,30 @@ export default function DuelPage({ params }: PageProps) {
           avec un verdict clair et le comparatif technique complet.
         </p>
 
+        {article && (
+          <p className="mt-6 max-w-2xl rounded-xl border border-red-100 bg-red-50 px-4 py-3 text-base text-gray-700">
+            Notre analyse détaillée, avec le contexte et les points de vigilance :{' '}
+            <Link href={`/actualites/${article.slug}`} className="font-semibold text-red-600 hover:underline">
+              lire l'article {carLabel(a)} vs {carLabel(b)}
+            </Link>
+          </p>
+        )}
+
         <div className="mt-14">
           <StaticComparison a={a} b={b} />
         </div>
+
+        <section className="mt-16 border-t border-gray-200 pt-10">
+          <h2 className="text-xl font-bold text-gray-900">Questions fréquentes</h2>
+          <dl className="mt-6 space-y-6">
+            {faq.map((item) => (
+              <div key={item.question}>
+                <dt className="text-base font-semibold text-gray-900">{item.question}</dt>
+                <dd className="mt-2 text-base leading-7 text-gray-600">{item.answer}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
 
         {/* Autres comparaisons (maillage interne) */}
         {others.length > 0 && (
