@@ -19,6 +19,60 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'dacia-ou-mg-quelle-marque-choisir-2026',
+    title: 'Dacia ou MG : quelle marque choisir en 2026 ? Prix, garantie et gamme comparés',
+    excerpt:
+      "Dacia reste imbattable sur le prix d'entrée (12 500 € contre 18 500 €), le coffre et la consommation de ses SUV hybrides. MG répond par une garantie de 7 ans contre 3, plus de puissance à chaque étage de la gamme, de meilleures notes Euro NCAP et une offre électrique bien plus large. Segment par segment, voici laquelle choisir.",
+    image: '/cars/mg-zs-hybrid.jpg',
+    category: 'Guide',
+    categorySlug: 'guide',
+    publishedAt: '2026-12-10T09:00:00+02:00',
+    readingTime: 7,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux marques, une même promesse : en donner plus pour moins</h2>
+<p>Dacia et MG chassent le même client : celui qui veut une voiture neuve, bien équipée, sans payer le prix d'une marque généraliste installée. Dacia, filiale roumaine du groupe Renault, a bâti son succès sur des modèles simples, robustes et vendus au plus juste. MG, marque d'origine britannique aujourd'hui propriété du géant chinois SAIC, joue la carte de l'équipement, de l'hybride et de l'électrique, avec une garantie longue en argument choc. Ce guide ne départage pas deux voitures mais deux marques : nous mettons face à face leurs modèles, segment par segment, à partir des fiches techniques et des prix publics de <a href="/comparateur">notre comparateur</a>.</p>
+
+<h2>Deux gammes qui ne couvrent pas les mêmes budgets</h2>
+<ul>
+  <li><strong>Dacia</strong> : de 12 500 € (Sandero) à 27 000 € (Bigster Hybrid). Citadines, berline Logan, familiale 7 places Jogger, SUV Duster et Bigster, citadine électrique Spring.</li>
+  <li><strong>MG</strong> : de 18 500 € (MG3 Hybrid+) à 65 000 € (roadster Cyberster). Citadine hybride, SUV ZS et HS en hybride, essence ou électrique, break électrique MG5, SUV électrique Marvel R.</li>
+</ul>
+<p>Le constat est immédiat : sous 18 000 €, Dacia est seule en piste, avec la Sandero, la Logan et le Jogger. Au-dessus de 27 000 €, c'est MG qui l'est : Dacia n'a ni break électrique, ni SUV électrique familial, ni sportive. La vraie bataille se joue entre 18 000 et 32 000 €, sur les citadines et les SUV.</p>
+
+<h2>Garantie : 7 ans chez MG, 3 ans chez Dacia</h2>
+<p>C'est l'écart le plus net entre les deux marques. Toute la gamme MG est couverte 7 ans (dans la limite de 150 000 km), quand Dacia s'en tient à 3 ans de garantie contractuelle d'origine, avec des extensions payantes. Quatre années de couverture en plus, sans supplément, pèsent lourd pour qui garde sa voiture longtemps ou l'achète avec l'idée de la revendre à un particulier rassuré (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). En face, Dacia oppose un réseau dense hérité de Renault et des pièces partagées avec les modèles du groupe, donc faciles à trouver et bon marché (voir <a href="/actualites/entretien-voiture-chinoise-france-reseaux-sav">notre dossier sur l'entretien et les réseaux</a>).</p>
+
+<h2>Citadines : Sandero contre MG3 Hybrid+</h2>
+<p>La Dacia Sandero démarre à 12 500 €, la MG3 Hybrid+ à 18 500 € : 6 000 € d'écart, soit 48 % de plus pour la MG. Ce surcoût achète beaucoup : 195 ch hybrides contre 90 ch, une note Euro NCAP de 4 étoiles contre 3 et 4 ans de garantie supplémentaires. À la pompe, l'hybride MG coûte 7,5 €/100 km contre 8,3 €/100 km pour la Sandero, soit environ 120 € d'économie par an sur 15 000 km : l'énergie ne rembourse donc jamais l'écart de prix à elle seule. La Sandero garde un coffre plus grand (328 litres contre 293). Pour un budget serré et un usage simple, Dacia l'emporte ; pour un conducteur qui roule beaucoup en ville et veut de l'agrément, la MG3 se justifie. Détail dans nos duels <a href="/comparateur/dacia-sandero-vs-mg3-hybrid">Sandero vs MG3 Hybrid+</a> et <a href="/comparateur/mg3-hybrid-vs-dacia-sandero-stepway">MG3 Hybrid+ vs Sandero Stepway</a>.</p>
+
+<h2>SUV urbains et compacts : Duster contre ZS Hybrid+</h2>
+<p>Le Duster (20 000 €) et le MG ZS Hybrid+ (24 000 €) sont les deux modèles qui se disputent le plus directement les mêmes clients. La MG coûte 4 000 € de plus (20 %) mais aligne 195 ch contre 140 ch, passe de 0 à 100 km/h en 8,7 s contre 9,9 s et obtient 5 étoiles Euro NCAP contre 3 pour le Duster. Le Dacia répond par un coffre légèrement plus grand (472 litres contre 443) et, dans notre comparateur, un coût énergétique identique de 8,0 €/100 km. Le Duster reste le choix rationnel pour un usage mixte, y compris sur chemins ; le ZS Hybrid+ séduira celui qui place la sécurité, la puissance et la garantie avant le prix (voir <a href="/actualites/mg-zs-hybrid-vs-dacia-duster-hybrid-low-cost">MG ZS Hybrid+ vs Dacia Duster</a>).</p>
+
+<h2>Grands SUV familiaux : Bigster contre HS</h2>
+<p>Sur ce segment, Dacia frappe fort. En essence, le Bigster (24 000 €) coûte 2 000 € de moins que le MG HS (26 000 €) et offre un coffre gigantesque de 667 litres, soit 160 litres de plus. Le HS répond par 170 ch contre 140 et 5 étoiles Euro NCAP contre 4, mais consomme davantage : 9,5 €/100 km contre 7,8 €/100 km, soit environ 255 € de plus par an sur 15 000 km (voir <a href="/actualites/mg-hs-vs-dacia-bigster-grand-suv-familial-essence-low-cost">MG HS vs Dacia Bigster</a>).</p>
+<p>En hybride, l'écart de prix se creuse : 27 000 € pour le Bigster Hybrid, 32 000 € pour le HS Hybrid+. La MG est nettement plus puissante (214 ch contre 155, 0 à 100 km/h en 8,0 s contre 9,0 s), mais le Dacia est plus sobre dans notre comparateur (6,5 €/100 km contre 8,5 €/100 km, environ 300 € d'économie annuelle sur 15 000 km) et plus logeable (612 litres contre 507). Pour une famille au budget maîtrisé, le Bigster est le meilleur rapport espace-prix des deux gammes. Comparez-les dans <a href="/comparateur/dacia-bigster-hybrid-vs-mg-hs-hybrid">notre duel Bigster Hybrid vs HS Hybrid+</a> et <a href="/comparateur/mg-zs-hybrid-vs-dacia-bigster-hybrid">ZS Hybrid+ vs Bigster Hybrid</a>.</p>
+
+<h2>Électrique : Spring contre ZS EV, deux mondes</h2>
+<p>Paradoxe : la Dacia Spring est produite en Chine, quand MG en a fait le cœur de son offre européenne. La Spring (19 000 €) est une petite citadine de 3,70 m, 65 ch, 225 km d'autonomie et 30 kW en recharge rapide, notée 1 étoile à l'Euro NCAP. Le MG ZS EV (25 500 €) est un SUV urbain de 4,32 m, 156 ch, 440 km d'autonomie, 92 kW de recharge rapide et 5 étoiles. Les 6 500 € d'écart (34 %) achètent le double d'autonomie, trois fois plus de puissance de charge et un vrai coffre familial (448 litres contre 308). La Spring reste le ticket d'entrée le moins cher dans l'électrique pour un usage strictement urbain ; le ZS EV est une voiture électrique à part entière, capable de longs trajets. Les deux sont confrontés dans <a href="/comparateur/mg-zs-ev-vs-dacia-spring">notre nouveau duel MG ZS EV vs Dacia Spring</a> ; pour une autre rivale chinoise de la Spring, lisez <a href="/actualites/leapmotor-t03-vs-dacia-spring-electrique-15000">Leapmotor T03 vs Dacia Spring</a>. Au-delà, MG prolonge sa gamme électrique avec le break MG5 et le Marvel R, sans équivalent chez Dacia.</p>
+
+<h2>Familles nombreuses : avantage Dacia</h2>
+<p>Pour sept places à petit prix, Dacia n'a pas de rival chez MG : le Jogger démarre à 18 000 € en essence et 22 000 € en hybride, avec 565 litres de coffre en configuration 5 places. MG propose bien un grand SUV 7 places, le S9, mais à un tout autre niveau de prix (voir <a href="/actualites/byd-tang-2026-vs-mg-s9-suv-7-places">BYD Tang vs MG S9</a>).</p>
+
+<h2>Sécurité, technologie et revente</h2>
+<p>Dans notre comparateur, MG obtient de meilleures notes Euro NCAP à chaque segment où les deux marques se croisent (5 étoiles pour les ZS et HS, contre 3 pour le Duster et 4 pour le Bigster), et une dotation technologique plus riche (6/10 en moyenne contre 4 à 5/10 chez Dacia), voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité des voitures chinoises</a>. Dacia garde l'avantage de la simplicité et d'une cote d'occasion solide, portée par une demande constante. MG, malgré des volumes en forte hausse, subit encore une décote plus marquée sur certains modèles (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a> et <a href="/actualites/classement-marques-chinoises-fiabilite-2026">le classement fiabilité des marques chinoises</a>).</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>Dacia</strong> : pour les budgets serrés, les familles qui veulent un maximum d'espace (Bigster, Jogger 7 places), les conducteurs qui privilégient la sobriété des SUV hybrides, un réseau dense et une revente facile.</li>
+  <li><strong>MG</strong> : pour ceux qui veulent plus de puissance, de sécurité et d'équipement à gabarit égal, une garantie de 7 ans, ou un véritable électrique (ZS EV, MG5, Marvel R) capable de quitter la ville.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p><strong>Dacia</strong> l'emporte sur le prix d'entrée, le volume de coffre, la consommation de ses SUV hybrides, l'offre 7 places et la valeur de revente. <strong>MG</strong> l'emporte sur la garantie, la puissance, les notes Euro NCAP, la technologie et l'électrique. En résumé : sous 20 000 € ou pour transporter un maximum de monde, Dacia reste la référence ; entre 24 000 et 35 000 €, ou dès que l'on veut rouler en électrique, MG en donne davantage pour un surcoût de 2 000 à 6 500 € selon les segments. Le bon réflexe : comparer le modèle précis qui vous intéresse dans <a href="/comparateur">notre comparateur</a>, en commençant par le duel <a href="/comparateur/mg-zs-hybrid-vs-dacia-duster">ZS Hybrid+ vs Duster</a>.</p>
+`,
+  },
+  {
     slug: 'omoda-e5-vs-renault-megane-e-tech-suv-electrique-chinois-ou-compacte-electrique-francaise',
     title: 'Omoda E5 vs Renault Mégane E-Tech : SUV électrique chinois ou compacte électrique française, lequel choisir en 2026 ?',
     excerpt:
