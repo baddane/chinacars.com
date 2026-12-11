@@ -19,6 +19,61 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'dacia-ou-leapmotor-spring-t03-duster-b10-quelle-marque-choisir',
+    title: 'Dacia ou Leapmotor : Spring contre T03, Duster contre B10, quelle marque choisir ?',
+    excerpt:
+      "Dacia et Leapmotor se disputent l'automobiliste qui veut payer le juste prix. Dacia garde l'avantage du thermique et de l'hybride bon marché, du grand coffre et de la revente. Leapmotor, distribué par Stellantis, répond par une gamme 100 % électrique (ou presque) mieux équipée et plus autonome, avec 4 ans de garantie contre 3. Modèle par modèle, voici laquelle choisir.",
+    image: '/cars/dacia-spring.jpg',
+    category: 'Guide',
+    categorySlug: 'guide',
+    publishedAt: '2026-12-11T09:00:00+02:00',
+    readingTime: 7,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux marques « malines », deux philosophies</h2>
+<p>Dacia et Leapmotor visent le même acheteur : celui qui refuse de payer une voiture neuve au prix fort. Mais elles n'y vont pas par le même chemin. Dacia, filiale du groupe Renault, vend surtout de l'essence, du GPL et de l'hybride, avec une seule électrique, la Spring. Leapmotor, constructeur chinois dont Stellantis est actionnaire et distributeur en Europe, ne vend que de l'électrique et de l'hybride rechargeable, de la citadine T03 au grand SUV C10. Ce guide compare les deux marques segment par segment, à partir des fiches techniques et des tarifs publics relevés en décembre 2026 sur les sites des constructeurs ; aucun essai n'est revendiqué ici. Les modèles Dacia sont détaillés dans <a href="/comparateur">notre comparateur</a>.</p>
+
+<h2>Deux gammes, deux énergies</h2>
+<ul>
+  <li><strong>Dacia</strong> : de 12 500 € (Sandero) à 27 000 € (Bigster Hybrid). Citadines Sandero, berline Logan, familiale 7 places Jogger, SUV Duster et Bigster, citadine électrique Spring.</li>
+  <li><strong>Leapmotor</strong> : d'environ 17 900 € (T03, prime CEE de 370 € déduite) à environ 40 000 € (C10). Citadine T03, petit SUV B03X (23 900 €), compacte B05 (26 400 €), SUV familial B10 en électrique ou en hybride rechargeable (à partir de 30 400 €), grand SUV C10.</li>
+</ul>
+<p>Le partage est net : sous 17 000 €, seule Dacia propose du neuf, mais en thermique. Dès que l'on veut rouler en électrique, Leapmotor aligne cinq modèles quand Dacia n'en a qu'un. Les deux marques ne se croisent vraiment que sur deux terrains : la petite électrique urbaine et le SUV familial autour de 25 000 à 30 000 €.</p>
+
+<h2>Garantie et réseau : léger avantage Leapmotor</h2>
+<p>Leapmotor garantit ses voitures 4 ans et leur batterie 8 ans / 160 000 km. Dacia s'en tient à 3 ans de garantie contractuelle (extensions payantes), la batterie de la Spring étant couverte 8 ans. L'écart est réel mais bien plus faible qu'avec BYD (6 ans) ou MG (7 ans), voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>. Côté entretien, les deux marques s'appuient sur de grands réseaux européens : celui de Renault pour Dacia, celui de Stellantis (Peugeot, Citroën, Opel, Fiat) pour Leapmotor, qui lève l'essentiel de la crainte habituelle sur le SAV d'une marque chinoise (voir <a href="/actualites/leapmotor-alliance-stellantis-sav-europe">notre analyse de l'alliance Leapmotor-Stellantis</a> et <a href="/actualites/entretien-voiture-chinoise-france-reseaux-sav">notre dossier sur l'entretien</a>).</p>
+
+<h2>Citadines électriques : Spring contre T03</h2>
+<p>C'est le duel le plus direct. La Dacia Spring (19 000 € dans notre comparateur) et la Leapmotor T03 (environ 17 900 € prime CEE déduite) sont toutes deux fabriquées en Chine et visent l'électrique le moins cher du marché. La T03 coûte un peu moins cher, embarque une batterie plus grosse (37,3 kWh contre 26,8) et annonce 275 km d'autonomie WLTP contre 225 km pour la Spring, soit 50 km de mieux. Elle recharge aussi plus vite en courant continu (10 à 80 % en 42 minutes selon Leapmotor). La Spring garde l'avantage du coffre (308 litres contre 240, pour des longueurs quasi identiques : 3,70 m contre 3,62 m) et d'un réseau Dacia très dense. Notez enfin la sécurité : la Spring n'obtient qu'une étoile à l'Euro NCAP. Pour un usage strictement urbain avec un petit budget, la T03 en donne un peu plus ; la Spring rassure ceux qui veulent un réseau de proximité. Notre comparatif détaillé : <a href="/actualites/leapmotor-t03-vs-dacia-spring-electrique-15000">Leapmotor T03 vs Dacia Spring</a>. Pour d'autres rivales chinoises de la Spring, voir les duels <a href="/comparateur/byd-seagull-vs-dacia-spring">BYD Dolphin Surf vs Spring</a> et <a href="/comparateur/mg-zs-ev-vs-dacia-spring">MG ZS EV vs Spring</a>.</p>
+
+<h2>SUV familiaux : Duster contre B10</h2>
+<p>Ici, les deux marques ne vendent pas la même chose. Le Dacia Duster démarre à 20 000 € en essence (140 ch, 472 litres de coffre, 4,34 m). Le Leapmotor B10 est un SUV électrique de 4,52 m et 218 ch, affiché à partir de 31 400 € au catalogue, ramené à environ 26 250 € avec la prime CEE « coup de pouce » de 3 650 € que Leapmotor met en avant fin 2026. Il annonce jusqu'à 434 km d'autonomie WLTP selon la batterie et offre un coffre de 430 litres, un peu moins que le Duster.</p>
+<p>À l'usage, le calcul penche vers l'électrique pour qui recharge à domicile : notre comparateur donne 8,0 €/100 km pour le Duster essence, contre environ 3,3 €/100 km pour un SUV électrique de cette taille, soit plus de 700 € d'écart par an sur 15 000 km. Sur 5 ans, l'économie d'énergie (environ 3 500 €) compense une bonne partie de l'écart de prix, aide déduite. Le B10 est aussi bien mieux doté en technologie et en aides à la conduite. Le Duster reste en revanche le choix logique pour qui ne peut pas recharger chez soi, roule souvent sur chemins (version 4x4) ou veut le prix d'achat le plus bas. Pour qui hésite entre hybride rechargeable et thermique, Leapmotor propose aussi un B10 e-Hybrid à partir de 30 400 €.</p>
+<p>Le Duster affronte d'autres SUV chinois dans nos duels <a href="/comparateur/byd-atto-3-vs-dacia-duster">BYD Atto 3 vs Duster</a>, <a href="/comparateur/omoda-5-shs-h-vs-dacia-duster">Omoda 5 SHS-H vs Duster</a> et notre nouveau duel <a href="/comparateur/byd-atto-2-vs-dacia-duster">BYD Atto 2 DM-i vs Dacia Duster</a>, un SUV hybride rechargeable chinois face au SUV thermique roumain.</p>
+
+<h2>Grands SUV : Bigster contre C10</h2>
+<p>Le Bigster (24 000 € en essence, 27 000 € en hybride) et le C10 (environ 40 000 € en électrique) ne jouent pas dans la même catégorie de prix. Le Bigster offre un coffre gigantesque de 667 litres pour 4,57 m ; le C10, plus long (4,73 m), annonce 500 litres, jusqu'à 510 km d'autonomie WLTP et une recharge de 10 à 80 % en 29 minutes. Pour une famille au budget limité, le Bigster est imbattable ; le C10 s'adresse à ceux qui veulent un grand SUV électrique très équipé à prix contenu face aux SUV électriques européens. Le Bigster face à un autre SUV chinois : <a href="/comparateur/jaecoo-7-vs-dacia-bigster">Jaecoo 7 vs Bigster</a>.</p>
+
+<h2>Ce que Leapmotor n'a pas (et inversement)</h2>
+<ul>
+  <li><strong>Chez Dacia seulement</strong> : des voitures neuves sous 17 000 € (Sandero, Logan), une familiale 7 places à petit prix (Jogger, dès 18 000 €), des motorisations GPL et hybrides simples qui ne demandent aucune borne.</li>
+  <li><strong>Chez Leapmotor seulement</strong> : une compacte électrique (B05), un petit SUV électrique (B03X), un SUV électrique familial et un grand SUV électrique ou à prolongateur d'autonomie (C10).</li>
+</ul>
+
+<h2>Aides, revente et production</h2>
+<p>Pour les aides à l'achat d'une électrique, l'origine de fabrication compte : Leapmotor met en avant une prime CEE « coup de pouce » de 3 650 € sur le B10 produit en Europe, contre 370 € sur ses modèles importés de Chine comme la T03. Renseignez-vous sur l'éligibilité exacte de chaque modèle avant de signer (voir <a href="/actualites/bonus-ecologique-2026-voitures-chinoises-eligibles">notre point sur les aides 2026</a>). Côté revente, Dacia bénéficie d'une cote d'occasion solide et d'une demande constante ; Leapmotor, arrivé en France en 2024 et encore discret (environ 0,2 % du marché en 2025), n'a pas encore d'historique de décote fiable (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>Dacia</strong> : pour les petits budgets, ceux qui ne peuvent pas recharger à domicile, les familles nombreuses (Jogger 7 places, Bigster et son coffre de 667 litres), et ceux qui veulent une revente facile.</li>
+  <li><strong>Leapmotor</strong> : pour ceux qui passent à l'électrique et rechargent chez eux, veulent plus d'autonomie, de technologie et un an de garantie supplémentaire, et apprécient d'être suivis par le réseau Stellantis.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p><strong>Dacia</strong> l'emporte sur le prix d'entrée, le choix de motorisations thermiques et hybrides, l'espace à bord et la valeur de revente. <strong>Leapmotor</strong> l'emporte sur l'électrique : gamme plus large, plus d'autonomie, recharge plus rapide, équipement plus riche et garantie plus longue. Entre les deux petites électriques, la T03 en offre un peu plus que la Spring pour un prix voisin ; entre les SUV, le choix dépend avant tout de votre possibilité de recharger à domicile. Pour vérifier un modèle précis, partez de <a href="/comparateur">notre comparateur</a>, par exemple avec le duel <a href="/comparateur/byd-atto-2-vs-dacia-duster">BYD Atto 2 vs Dacia Duster</a>.</p>
+`,
+  },
+  {
     slug: 'dacia-ou-mg-quelle-marque-choisir-2026',
     title: 'Dacia ou MG : quelle marque choisir en 2026 ? Prix, garantie et gamme comparés',
     excerpt:
