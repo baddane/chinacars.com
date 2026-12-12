@@ -26,7 +26,7 @@ en suivant les règles anti-doublon ci-dessous.
 - [x] BYD Atto 3 Evo vs Peugeot e-2008 : lequel choisir ? (requête « byd atto 3 vs peugeot e-2008 », pos. 15) — ignoré : la paire a déjà un duel et un article (règle anti-doublon)
 - [x] Dacia ou MG : quelle marque choisir en 2026 ? (« dacia vs mg », 155 impressions, pos. 46) — article marque contre marque, pas un duel de modèles
 - [x] Dacia ou Leapmotor : Spring contre T03, Duster contre B10 (« dacia vs leapmotor », 155 impressions)
-- [ ] BYD ou Zeekr : quelle marque électrique chinoise choisir ? (« zeekr vs byd », 38 impressions)
+- [x] BYD ou Zeekr : quelle marque électrique chinoise choisir ? (« zeekr vs byd », 38 impressions)
 - [ ] BYD ou XPeng : les deux approches de l'électrique chinois (« xpeng vs byd »)
 - [ ] BYD ou Xiaomi : qui fait la meilleure berline électrique ? (« xiaomi vs byd »)
 - [ ] SUV chinois 7 places : Tang, Tiggo 8 Pro, MG S9, comparatif 2026 (« byd 7 places », « chery tiggo 8 7 places »)

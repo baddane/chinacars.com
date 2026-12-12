@@ -19,6 +19,61 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'byd-ou-zeekr-quelle-marque-electrique-chinoise-choisir',
+    title: 'BYD ou Zeekr : quelle marque électrique chinoise choisir en 2026 ?',
+    excerpt:
+      "BYD vend de tout, de la Dolphin Surf à 20 000 € au Tang 7 places, en électrique comme en hybride rechargeable, avec près d'une centaine de points de vente en France. Zeekr, la marque premium de Geely arrivée en avril 2026, ne vend que de l'électrique haut de gamme, de 37 990 à 59 990 €, avec une recharge 800 V bien plus rapide. Prix, gamme, recharge, garantie et réseau : voici laquelle choisir.",
+    image: '/cars/zeekr-x.jpg',
+    category: 'Guide',
+    categorySlug: 'guide',
+    publishedAt: '2026-12-12T09:00:00+02:00',
+    readingTime: 7,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Le géant généraliste contre le spécialiste premium</h2>
+<p>BYD et Zeekr sont les deux noms qui reviennent le plus souvent quand on cherche une voiture électrique chinoise « sérieuse ». Elles ne jouent pourtant pas le même rôle. BYD, premier vendeur mondial de voitures électrifiées, fabrique tout lui-même, y compris ses batteries Blade, et couvre presque tous les segments, de la citadine au grand SUV 7 places. Zeekr est la marque haut de gamme du groupe Geely (propriétaire de Volvo, Polestar et Lotus) : peu de modèles, tous électriques, tous positionnés face au premium allemand. Ce guide compare les deux marques à partir des fiches techniques et des tarifs publics relevés en décembre 2026 sur les sites des constructeurs ; aucun essai n'est revendiqué ici.</p>
+
+<h2>Deux gammes qui se chevauchent peu</h2>
+<ul>
+  <li><strong>BYD</strong> : de 19 990 € (Dolphin Surf Active, 4 places) à 72 000 € (Tang). En électrique : Dolphin Surf, Dolphin (34 990 €), Atto 2 (35 990 €), Atto 3 Evo (38 990 €), Seal U (42 890 €), Sealion 7 (46 990 €), Seal (47 990 €) et Tang. En hybride rechargeable « DM-i » : Dolphin G, Atto 2, Sealion 5, Seal 6 (berline et break) et Seal U, de 23 990 à 39 500 €.</li>
+  <li><strong>Zeekr</strong> : de 37 990 € à 59 990 € pour quatre modèles 100 % électriques, le SUV compact X, le break 7GT (45 990 €), le SUV familial 7X (52 990 €) et le shooting brake 001 (59 990 €). Un grand SUV hybride rechargeable, le 9X, est annoncé à 119 500 € avec des livraisons prévues début 2027.</li>
+</ul>
+<p>Sous 37 990 €, la question ne se pose donc pas : seul BYD propose une voiture neuve, et c'est aussi la seule des deux marques à vendre de l'hybride rechargeable aujourd'hui. Les deux gammes ne se croisent vraiment qu'entre 38 000 et 60 000 €, là où BYD place ses modèles les plus chers et Zeekr ses modèles d'entrée.</p>
+
+<h2>Prix réels : BYD casse les prix, Zeekr mise sur la location</h2>
+<p>Les tarifs catalogue ne disent pas tout. Fin 2026, BYD applique des remises sur toute sa gamme : 4 500 € sur le Sealion 7 (42 125 € au lieu de 46 990 €), 6 600 € sur la Seal (41 025 €), 8 000 € sur la Dolphin, jusqu'à 13 400 € sur le Tang. Zeekr affiche moins de remises au comptant et met surtout en avant la location longue durée (à partir de 596 €/mois pour le X Long Range et de 760 €/mois pour le 7X Long Range en décembre 2026). À prestations voisines, une BYD revient donc nettement moins cher à l'achat. Notez qu'aucun de ces modèles, tous produits en Chine, ne bénéficie des primes renforcées réservées aux électriques fabriquées en Europe (voir <a href="/actualites/bonus-ecologique-2026-voitures-chinoises-eligibles">notre point sur les aides 2026</a>).</p>
+
+<h2>Recharge et performances : l'avantage technique de Zeekr</h2>
+<p>C'est le vrai point fort de Zeekr. Les 7GT et 7X reposent sur une architecture 800 V et annoncent une recharge de 10 à 80 % en 13 minutes environ sur borne adaptée ; même le petit Zeekr X passe de 10 à 80 % en une vingtaine de minutes. Chez BYD, les meilleurs temps sont ceux du Sealion 7 Excellence (24 minutes, 230 kW) et de l'Atto 3 Evo (25 minutes), les autres modèles demandant de 30 à 45 minutes. Zeekr domine aussi en puissance : 428 ch et 3,8 s de 0 à 100 km/h pour le X Privilege, jusqu'à 646 ch pour les 7GT et 7X. Sur longue distance, l'écart se ressent surtout aux arrêts de recharge (voir <a href="/actualites/charge-800v-zeekr-xpeng-humilient-constructeurs-historiques">notre dossier sur la charge 800 V</a>). En autonomie pure, les deux marques sont proches : jusqu'à 570 km WLTP pour la BYD Seal, jusqu'à 615 km pour le Zeekr 7X et 620 km pour le 001.</p>
+
+<h2>Garantie : avantage Zeekr, sous condition</h2>
+<p>BYD garantit ses voitures 6 ans et leur batterie Blade (chimie LFP, réputée très durable) 8 ans ou 250 000 km. Zeekr annonce une garantie « jusqu'à 10 ans ou 200 000 km », mais à une condition : faire réaliser l'entretien recommandé dans son réseau agréé. La batterie haute tension est couverte 8 ans. Sur le papier, Zeekr va plus loin ; dans les faits, cette extension vous lie au réseau de la marque, encore très jeune. Le détail de chaque constructeur est dans <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>.</p>
+
+<h2>Réseau et SAV : avantage net à BYD</h2>
+<p>C'est le point qui fait souvent pencher la balance. BYD compte près d'une centaine de points de vente en France fin 2026, répartis dans la plupart des grandes villes. Zeekr, lancé commercialement le 2 avril 2026 (premières livraisons en mai), annonçait 15 concessions ouvertes en septembre et vise une quarantaine fin 2026, puis 70 points de vente en 2027. Pour l'instant, la présence se concentre en Île-de-France, en région lyonnaise et en Provence. Les pièces partent d'un entrepôt européen situé aux Pays-Bas. Avant de commander une Zeekr, vérifiez qu'un atelier agréé se trouve à une distance raisonnable de chez vous, d'autant que la garantie longue en dépend (voir <a href="/actualites/entretien-voiture-chinoise-france-reseaux-sav">notre dossier sur l'entretien</a> et <a href="/actualites/zeekr-france-prix-modeles-reseau-2026">notre guide Zeekr en France</a>).</p>
+
+<h2>Les duels modèle par modèle</h2>
+<ul>
+  <li><strong>SUV compacts : Zeekr X contre BYD Atto 3 Evo.</strong> Le X (37 990 €, 4,43 m) est plus puissant, plus rapide et mieux fini ; l'Atto 3 Evo (38 990 € au catalogue, environ 35 125 € remisé) offre un coffre plus grand (440 litres contre 362) et une meilleure autonomie. Notre comparatif : <a href="/actualites/zeekr-x-vs-byd-atto-3-evo-suv-compact-premium-ou-suv-electrique-polyvalent">Zeekr X vs BYD Atto 3 Evo</a>.</li>
+  <li><strong>SUV familiaux : Zeekr 7X contre BYD Sealion 7.</strong> Le 7X (52 990 €, 4,79 m, 539 litres) vise plus haut que le Sealion 7 (46 990 €, 4,83 m, 500 litres), avec une recharge plus rapide et plus d'autonomie dans ses versions Long Range ; le Sealion 7 coûte plus de 10 000 € de moins une fois remisé.</li>
+  <li><strong>Berlines et breaks : Zeekr 7GT et 001 contre BYD Seal.</strong> La Seal (47 990 €) affronte frontalement le 7GT (45 990 €) : à prix voisin, le break Zeekr offre l'architecture 800 V et un format plus pratique. Le 001, plus cher, se mesure plutôt au Tang ou aux berlines allemandes : voir les duels <a href="/comparateur/byd-seal-vs-zeekr-001">BYD Seal vs Zeekr 001</a> et <a href="/comparateur/byd-tang-vs-zeekr-001">BYD Tang vs Zeekr 001</a>.</li>
+</ul>
+<p>Nouveau dans notre comparateur : le duel <a href="/comparateur/zeekr-x-vs-byd-sealion-7">Zeekr X vs BYD Sealion 7</a>, pour ceux qui hésitent, à budget voisin, entre un SUV compact très puissant et un SUV coupé plus grand et plus logeable.</p>
+
+<h2>Revente : deux inconnues, à des degrés différents</h2>
+<p>BYD est présent en France depuis 2023 et commence à avoir une cote d'occasion, fragilisée par ses propres remises sur le neuf : chaque baisse de prix tire la valeur des occasions vers le bas. Zeekr n'a quasiment aucun historique en France ; une voiture premium d'une marque peu connue peut se déprécier vite. Dans les deux cas, la location longue durée limite le risque (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+  <li><strong>BYD</strong> : pour un budget de moins de 40 000 €, pour ceux qui veulent un hybride rechargeable, une 7 places électrique (Tang) ou un SAV proche de chez eux, et pour qui profite des fortes remises de fin d'année.</li>
+  <li><strong>Zeekr</strong> : pour les gros rouleurs qui veulent des recharges courtes sur autoroute, les amateurs de performances et de finition premium, et ceux qui comparent avec une Audi, une BMW ou une Tesla plutôt qu'avec une généraliste.</li>
+</ul>
+
+<h2>Verdict</h2>
+<p><strong>BYD</strong> l'emporte sur l'étendue de la gamme, le prix réel après remises, l'hybride rechargeable et la densité du réseau. <strong>Zeekr</strong> l'emporte sur la technologie de recharge, les performances, la finition et la durée maximale de garantie, à condition de rester fidèle à son réseau. Pour la majorité des acheteurs, BYD reste le choix le plus simple et le plus économique ; pour ceux qui roulent beaucoup et visent le premium, Zeekr offre plus pour le même prix que les marques allemandes, si un atelier est accessible près de chez eux. Pour comparer deux modèles précis, partez de <a href="/comparateur">notre comparateur</a>, par exemple avec le duel <a href="/comparateur/zeekr-x-vs-byd-sealion-7">Zeekr X vs BYD Sealion 7</a>.</p>
+`,
+  },
+  {
     slug: 'dacia-ou-leapmotor-spring-t03-duster-b10-quelle-marque-choisir',
     title: 'Dacia ou Leapmotor : Spring contre T03, Duster contre B10, quelle marque choisir ?',
     excerpt:
