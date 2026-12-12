@@ -3,7 +3,8 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import Breadcrumb from '@/src/components/layout/Breadcrumb';
 import JsonLd from '@/src/components/seo/JsonLd';
-import { articles, formatArticleDate, getRelatedArticles, type ArticleSeed } from '@/src/data/articles';
+import { articles, formatArticleDate, type ArticleSeed } from '@/src/data/articles';
+import { isRetired, MERGED_ARTICLES, relatedPublished, rewriteMergedLinks } from '@/src/lib/editorial';
 import RelatedArticles from '@/src/components/articles/RelatedArticles';
 import { newsArticleSchema, breadcrumbSchema } from '@/src/lib/seo/schemas';
 import { truncateDescription } from '@/src/lib/seo/metadata';
@@ -22,7 +23,8 @@ function findArticle(slug: string): ArticleSeed | undefined {
 }
 
 export function generateStaticParams() {
-  return articles.map((article) => ({ slug: article.slug }));
+  // Les articles fusionnés dans un duel redirigent en 301 (next.config.mjs).
+  return articles.filter((a) => !MERGED_ARTICLES.has(a.slug)).map((article) => ({ slug: article.slug }));
 }
 
 export function generateMetadata({ params }: PageProps): Metadata {
@@ -33,6 +35,8 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: articleSeoTitle(article.title),
     description: truncateDescription(article.excerpt),
     alternates: { canonical },
+    // Article mince retiré de l'index (cf. src/lib/editorial.ts), toujours accessible.
+    robots: isRetired(article) ? { index: false, follow: true } : undefined,
     openGraph: {
       type: 'article',
       title: article.title,
@@ -55,7 +59,7 @@ export default function ArticlePage({ params }: PageProps) {
   const article = findArticle(params.slug);
   if (!article) notFound();
   const imageSrc = resolveArticleImage(article.image, article.slug, article.categorySlug);
-  const relatedArticles = getRelatedArticles(article);
+  const relatedArticles = relatedPublished(article);
   const duel = duelForArticle(article.slug, VALID_DUELS);
 
   return (
@@ -133,7 +137,7 @@ export default function ArticlePage({ params }: PageProps) {
         {article.body ? (
           <div
             className="prose prose-gray mt-12 max-w-none prose-headings:text-gray-900 prose-a:text-red-600 prose-strong:text-gray-900"
-            dangerouslySetInnerHTML={{ __html: article.body }}
+            dangerouslySetInnerHTML={{ __html: rewriteMergedLinks(article.body) }}
           />
         ) : (
           <div className="mt-12 rounded-2xl border border-gray-200 bg-gray-50 p-8 text-center">

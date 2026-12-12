@@ -4,7 +4,7 @@
  * — surtout pas le corps des articles — pour ne pas alourdir le bundle client.
  */
 
-import { articles } from '@/src/data/articles';
+import { publishedArticles as articles } from '@/src/lib/editorial';
 import { BRANDS } from '@/src/lib/constants';
 import { carLabel } from '@/src/data/cars';
 import { VALID_DUELS } from '@/src/data/duels';

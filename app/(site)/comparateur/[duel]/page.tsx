@@ -4,7 +4,8 @@ import Link from 'next/link';
 import Breadcrumb from '@/src/components/layout/Breadcrumb';
 import JsonLd from '@/src/components/seo/JsonLd';
 import { breadcrumbSchema, faqSchema } from '@/src/lib/seo/schemas';
-import { duelTitle, duelDescription, duelFaq, articleForPair } from '@/src/lib/duelSeo';
+import { duelTitle, duelDescription, duelFaq } from '@/src/lib/duelSeo';
+import { isDuelIndexable, mergedArticleForDuel, relatedDuels, rewriteMergedLinks } from '@/src/lib/editorial';
 import StaticComparison from '@/src/components/compare/StaticComparison';
 import { carLabel } from '@/src/data/cars';
 import { getDuel, VALID_DUELS } from '@/src/data/duels';
@@ -29,6 +30,8 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title,
     description,
     alternates: { canonical },
+    // Duel sans analyse rédigée et que Google ne montre pas : hors index (cf. src/lib/editorial.ts).
+    robots: isDuelIndexable(duel) ? undefined : { index: false, follow: true },
     openGraph: { type: 'website', title, description, url: canonical },
   };
 }
@@ -39,8 +42,8 @@ export default function DuelPage({ params }: PageProps) {
   const { a, b } = duel;
 
   const faq = duelFaq(a, b);
-  const article = articleForPair(a.slug, b.slug);
-  const others = VALID_DUELS.filter((d) => d.slug !== duel.slug).slice(0, 6);
+  const article = mergedArticleForDuel(duel.slug);
+  const others = relatedDuels(duel);
 
   return (
     <div className="bg-white pt-32 pb-24">
@@ -70,23 +73,33 @@ export default function DuelPage({ params }: PageProps) {
           {carLabel(a)} <span className="text-gray-400">vs</span> {carLabel(b)}
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-600">
-          Lequel choisir entre la {carLabel(a)} et la {carLabel(b)} ? On les départage
-          sur le prix, l'autonomie, les performances, la sécurité et le coût d'usage —
-          avec un verdict clair et le comparatif technique complet.
+          {article ? (
+            article.excerpt
+          ) : (
+            <>
+              Lequel choisir entre la {carLabel(a)} et la {carLabel(b)} ? Le tableau ci-dessous
+              les départage sur le prix, l'autonomie, les performances, la sécurité et le coût
+              d'usage, à partir des fiches constructeurs (voir{' '}
+              <Link href="/methode" className="text-red-600 hover:underline">notre méthode</Link>).
+            </>
+          )}
         </p>
-
-        {article && (
-          <p className="mt-6 max-w-2xl rounded-xl border border-red-100 bg-red-50 px-4 py-3 text-base text-gray-700">
-            Notre analyse détaillée, avec le contexte et les points de vigilance :{' '}
-            <Link href={`/actualites/${article.slug}`} className="font-semibold text-red-600 hover:underline">
-              lire l'article {carLabel(a)} vs {carLabel(b)}
-            </Link>
-          </p>
-        )}
 
         <div className="mt-14">
           <StaticComparison a={a} b={b} />
         </div>
+
+        {article?.body && (
+          <section className="mt-16 border-t border-gray-200 pt-10">
+            <h2 className="text-2xl font-bold text-gray-900">
+              Notre analyse : {carLabel(a)} ou {carLabel(b)} ?
+            </h2>
+            <div
+              className="prose prose-gray mt-6 max-w-none prose-headings:text-gray-900 prose-a:text-red-600 prose-strong:text-gray-900"
+              dangerouslySetInnerHTML={{ __html: rewriteMergedLinks(article.body) }}
+            />
+          </section>
+        )}
 
         <section className="mt-16 border-t border-gray-200 pt-10">
           <h2 className="text-xl font-bold text-gray-900">Questions fréquentes</h2>

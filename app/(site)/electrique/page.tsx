@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import CategoryArticlesPage from '@/src/components/layout/CategoryArticlesPage';
-import { articles } from '@/src/data/articles';
+import { publishedArticles as articles } from '@/src/lib/editorial';
 
 export const metadata: Metadata = {
   title: 'Voitures électriques chinoises',

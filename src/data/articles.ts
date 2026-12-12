@@ -19,6 +19,107 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'hyundai-tucson-vs-jaecoo-7-hybride-ou-hybride-rechargeable',
+    title: 'Hyundai Tucson Hybride vs Jaecoo 7 : hybride classique ou hybride rechargeable chinois, lequel choisir en 2026 ?',
+    excerpt:
+      "Notre score les sépare d'un seul point (62 contre 61 sur 100). Le Jaecoo 7 coûte 3 000 € de moins, garantit 7 ans et dépense moins en énergie si on le recharge ; le Tucson Hybride offre 120 litres de coffre en plus et n'a besoin d'aucune prise. Tout dépend de votre accès à la recharge.",
+    image: '/cars/jaecoo-7.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-12T20:00:00+01:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux SUV familiaux de même taille, deux façons d'économiser le carburant</h2>
+<p>C'est la comparaison la plus recherchée du site, et on comprend pourquoi : le Hyundai Tucson Hybride et le Jaecoo 7 mesurent quasiment la même longueur (4,51 m contre 4,50 m), visent la même famille et se tiennent à 3 000 € l'un de l'autre. Mais ils ne reposent pas sur la même technique. Le Tucson est un hybride « classique » : une petite batterie de 1,5 kWh, rechargée en roulant, qui aide le moteur essence sans jamais se brancher. Le Jaecoo 7, du groupe Chery, est un hybride rechargeable : sa batterie de 18,3 kWh se recharge sur une prise ou une borne, et permet de rouler en électrique sur les trajets courts.</p>
+<p>Cette différence décide de presque tout le reste. Notre comparateur les sépare d'un seul point (62 sur 100 pour le Jaecoo 7, 61 pour le Tucson) : autrement dit, aucun des deux n'écrase l'autre, et le bon choix dépend de votre usage bien plus que d'un classement.</p>
+
+<h2>Prix et garantie : avantage Jaecoo 7</h2>
+<p>Le Jaecoo 7 démarre à 35 000 € dans notre comparateur, contre 38 000 € pour le Tucson Hybride, soit environ 8 % de moins. Il ajoute une garantie constructeur de 7 ans, contre 5 ans chez Hyundai (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Ces deux années de plus comptent pour qui garde sa voiture longtemps, d'autant que la marque Jaecoo est récente en Europe et que sa valeur de revente reste à établir (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+<p>En face, Hyundai dispose d'un réseau ancien et dense, et le Tucson a une cote d'occasion connue. Ce n'est pas une donnée chiffrée de notre comparateur, mais c'est un point à peser au moment de revendre.</p>
+
+<h2>Coût d'usage : tout dépend de la recharge</h2>
+<p>Notre comparateur estime le coût en énergie à 5,5 €/100 km pour le Jaecoo 7 et 6,9 €/100 km pour le Tucson Hybride. Sur 15 000 km par an, cela fait environ 825 € contre 1 035 €, soit 210 € d'économie par an pour le Jaecoo ; à 30 000 km par an, l'écart monte à 420 €.</p>
+<p>Attention cependant : ce chiffre repose sur la consommation homologuée, qui suppose qu'on recharge régulièrement la batterie. Un hybride rechargeable qu'on ne branche jamais roule surtout avec son moteur essence, en transportant une batterie plus lourde : l'avantage disparaît. Si vous n'avez ni prise à domicile ni borne au travail, le calcul se rapproche de l'égalité, et la simplicité du Tucson reprend l'avantage.</p>
+
+<h2>Autonomie et longs trajets</h2>
+<p>Sur autoroute, les deux se conduisent comme des voitures à essence : on refait le plein en quelques minutes. Le Jaecoo 7 annonce 1 200 km d'autonomie totale (essence plus batterie) contre 1 000 km pour le Tucson. Le Jaecoo accepte aussi la recharge rapide en courant continu jusqu'à 40 kW, rare sur un hybride rechargeable, utile pour récupérer de l'autonomie électrique pendant une pause.</p>
+<p>Notre comparateur donne pourtant l'avantage au Tucson sur le critère « longs trajets ». C'est une question de méthode : un hybride classique se « recharge » entièrement au plein d'essence, ce que notre score compte comme la recharge la plus rapide possible (voir <a href="/methode">notre méthode</a>). En pratique, sur un grand départ en vacances, les deux font jeu égal.</p>
+
+<h2>Performances</h2>
+<ul>
+  <li><strong>Hyundai Tucson Hybride</strong> : 215 ch, 0 à 100 km/h en 8,0 s.</li>
+  <li><strong>Jaecoo 7</strong> : 204 ch, 0 à 100 km/h en 8,5 s.</li>
+</ul>
+<p>Le Tucson a 11 ch de plus et gagne une demi-seconde sur le 0 à 100 km/h. Pour un SUV familial, cet écart ne change rien au quotidien : les deux s'insèrent sans peine sur une voie rapide et doublent sereinement.</p>
+
+<h2>Espace et coffre : avantage Tucson</h2>
+<p>C'est le point fort du Hyundai : 620 litres de coffre contre 500 litres pour le Jaecoo 7, soit 120 litres de plus à longueur égale. La batterie plus volumineuse du Jaecoo explique en partie l'écart. Pour une famille qui part avec poussette, valises et sacs de sport, ces 120 litres sont la différence la plus concrète entre les deux voitures. Les deux comptent 5 places ; aucun n'existe en 7 places dans notre comparateur.</p>
+
+<h2>Sécurité et technologie : égalité</h2>
+<p>Les deux obtiennent 5 étoiles Euro NCAP (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité des voitures chinoises</a>) et la même note de 7/10 en technologie dans notre comparateur. Le Jaecoo mise sur une présentation très numérique et une dotation complète dès l'entrée de gamme ; le Tucson sur une interface éprouvée. Avant d'acheter, l'essai en concession reste le meilleur juge de l'ergonomie.</p>
+
+<h2>Lequel choisir ?</h2>
+<ul>
+  <li><strong>Choisissez le Jaecoo 7</strong> si vous pouvez recharger chez vous ou au travail, si vos trajets quotidiens sont courts, et si le prix d'achat et la garantie de 7 ans comptent le plus.</li>
+  <li><strong>Choisissez le Hyundai Tucson Hybride</strong> si vous n'avez pas de recharge, si vous roulez beaucoup sur autoroute, si le coffre est prioritaire, ou si vous tenez à une marque installée de longue date.</li>
+</ul>
+<p>Vous hésitez avec d'autres modèles ? Comparez aussi le Jaecoo 7 au <a href="/comparateur/jaecoo-7-vs-vw-tiguan">Volkswagen Tiguan</a>, au <a href="/comparateur/jaecoo-7-vs-toyota-rav4">Toyota RAV4</a> et au <a href="/comparateur/jaecoo-7-vs-dacia-bigster">Dacia Bigster</a>, ou le Tucson au <a href="/comparateur/byd-seal-u-vs-hyundai-tucson">BYD Seal U</a>.</p>
+<p><em>Chiffres : fiches constructeurs et prix publics de départ, hors remises et aides ; à vérifier auprès d'un distributeur avant tout achat.</em></p>
+`,
+  },
+  {
+    slug: 'byd-seal-u-vs-hyundai-tucson-electrique-ou-hybride',
+    title: 'BYD Seal U vs Hyundai Tucson Hybride : SUV électrique chinois ou SUV hybride coréen, lequel choisir en 2026 ?',
+    excerpt:
+      "Le BYD Seal U coûte 5 600 € de plus mais divise par deux le coût de l'énergie (3,5 contre 6,9 €/100 km). Le Tucson Hybride répond par 1 000 km d'autonomie sans borne et 195 litres de coffre en plus. Le bon choix dépend du kilométrage annuel et de la recharge à domicile.",
+    image: '/cars/byd-seal-u.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-12T20:00:00+01:00',
+    readingTime: 6,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Électrique contre hybride : le vrai choix de 2026 pour un SUV familial</h2>
+<p>Le BYD Seal U et le Hyundai Tucson Hybride répondent au même besoin, un SUV familial de cinq places, mais avec deux énergies différentes. Le Seal U est 100 % électrique (batterie de 87 kWh, 218 ch). Le Tucson est un hybride non rechargeable (215 ch) qui roule à l'essence en récupérant l'énergie au freinage. Notre comparateur donne l'avantage au Tucson (61 sur 100 contre 57), mais ce score global cache un écart très net sur un critère : le coût d'usage, où le BYD domine.</p>
+
+<h2>Prix d'achat : 5 600 € d'écart</h2>
+<p>Le Tucson Hybride démarre à 38 000 € dans notre comparateur, le Seal U à 43 600 €, soit environ 15 % de plus pour le BYD. Le BYD offre en contrepartie une garantie de 6 ans contre 5 ans chez Hyundai (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Les prix indiqués s'entendent hors remises et hors aides publiques, qui peuvent réduire l'écart pour une voiture électrique selon le pays et l'année : vérifiez votre éligibilité au moment de l'achat.</p>
+
+<h2>Coût d'usage : le Seal U rembourse-t-il son surcoût ?</h2>
+<p>C'est le cœur du match. Notre comparateur estime le coût en énergie à 3,5 €/100 km pour le Seal U contre 6,9 €/100 km pour le Tucson, presque deux fois moins. Concrètement :</p>
+<ul>
+  <li>à <strong>15 000 km par an</strong> : environ 525 € contre 1 035 €, soit 510 € d'économie annuelle. Il faut une dizaine d'années pour compenser les 5 600 € d'écart à l'achat, sur l'énergie seule ;</li>
+  <li>à <strong>30 000 km par an</strong> : environ 1 050 € contre 2 070 €, soit 1 020 € d'économie annuelle. Le surcoût est compensé en cinq à six ans.</li>
+</ul>
+<p>Ces estimations supposent une recharge surtout à domicile, au tarif résidentiel. Recharger souvent sur des bornes rapides payantes coûte nettement plus cher et réduit l'avantage du BYD (voir <a href="/methode">notre méthode de calcul</a>). Elles n'incluent ni l'entretien, ni l'assurance, ni la décote.</p>
+
+<h2>Autonomie et voyages : avantage Tucson</h2>
+<p>Le Tucson Hybride annonce 1 000 km entre deux pleins, le Seal U 500 km d'autonomie homologuée. Pour un trajet de vacances de 800 km, le Hyundai s'arrête une fois pour un plein de quelques minutes ; le BYD s'arrête deux fois à une borne rapide. Il accepte jusqu'à 140 kW en recharge rapide, ce qui permet des pauses de l'ordre d'une demi-heure, mais il faut une borne compatible sur le trajet. En hiver et à vitesse d'autoroute, l'autonomie réelle d'une électrique baisse sensiblement par rapport au chiffre homologué.</p>
+
+<h2>Performances</h2>
+<ul>
+  <li><strong>BYD Seal U</strong> : 218 ch, 0 à 100 km/h en 8,9 s.</li>
+  <li><strong>Hyundai Tucson Hybride</strong> : 215 ch, 0 à 100 km/h en 8,0 s.</li>
+</ul>
+<p>À puissance quasi identique, le Tucson est plus rapide de 0,9 s sur le 0 à 100 km/h. Le Seal U, plus lourd à cause de sa grosse batterie, compense par le silence et la souplesse propres à l'électrique, appréciables en ville et dans les embouteillages.</p>
+
+<h2>Espace : plus long chez BYD, plus de coffre chez Hyundai</h2>
+<p>Le Seal U mesure 4 785 mm, 275 mm de plus que le Tucson (4 510 mm), ce qui profite à l'espace aux jambes à l'arrière. Le coffre, lui, penche nettement pour le Hyundai : 620 litres contre 425 litres pour le BYD, soit 195 litres de plus. Pour une famille, c'est un écart considérable : celui d'une grosse valise et de plusieurs sacs. Le gabarit plus court du Tucson le rend aussi plus facile à garer en ville.</p>
+
+<h2>Sécurité et technologie : égalité</h2>
+<p>Les deux obtiennent 5 étoiles Euro NCAP (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité</a>) et la même note de 7/10 en technologie dans notre comparateur.</p>
+
+<h2>Lequel choisir ?</h2>
+<ul>
+  <li><strong>Choisissez le BYD Seal U</strong> si vous pouvez recharger à domicile, si vous roulez beaucoup (25 000 km par an et plus) mais surtout autour de chez vous, et si l'espace aux places arrière compte plus que le coffre.</li>
+  <li><strong>Choisissez le Hyundai Tucson Hybride</strong> si vous n'avez pas de recharge à domicile, partez souvent loin, avez besoin d'un grand coffre ou voulez limiter le prix d'achat.</li>
+</ul>
+<p>Pour aller plus loin, comparez le Seal U au <a href="/comparateur/byd-seal-u-vs-toyota-rav4">Toyota RAV4 Hybride</a> et au <a href="/comparateur/byd-seal-u-vs-vw-tiguan">Volkswagen Tiguan</a>, ou le Tucson au <a href="/comparateur/hyundai-tucson-vs-jaecoo-7">Jaecoo 7</a>.</p>
+<p><em>Chiffres : fiches constructeurs et prix publics de départ, hors remises et aides ; à vérifier auprès d'un distributeur avant tout achat.</em></p>
+`,
+  },
+  {
     slug: 'byd-ou-zeekr-quelle-marque-electrique-chinoise-choisir',
     title: 'BYD ou Zeekr : quelle marque électrique chinoise choisir en 2026 ?',
     excerpt:
@@ -5231,7 +5332,7 @@ export const articles: ArticleSeed[] = [
       'MG renoue avec son passé sportif en lançant un cabriolet 100 % électrique aux performances décoiffantes.',
     image: '/cars/mg-zs-ev.jpg',
     category: 'Sportive',
-    categorySlug: 'essai',
+    categorySlug: 'guide',
     publishedAt: '2024-04-10T09:00:00+01:00',
     readingTime: 5,
     body: `
@@ -5296,8 +5397,8 @@ export const articles: ArticleSeed[] = [
     excerpt:
       'Confort, technologie et espace : le nouveau fleuron de Chery arrive avec des arguments solides.',
     image: '/cars/chery-tiggo-8-pro.jpg',
-    category: 'Essai',
-    categorySlug: 'essai',
+    category: 'Guide',
+    categorySlug: 'guide',
     publishedAt: '2024-04-05T09:00:00+01:00',
     readingTime: 7,
     body: `
@@ -8739,8 +8840,8 @@ export const articles: ArticleSeed[] = [
     excerpt:
       "Après 3 mois de vie quotidienne avec le BYD Atto 3, on vous livre les 5 petits détails qui font la vraie différence — en bien et en moins bien.",
     image: '/cars/byd-atto-3.jpg',
-    category: 'Essai',
-    categorySlug: 'essai',
+    category: 'Guide',
+    categorySlug: 'guide',
     publishedAt: '2024-08-19T09:00:00+02:00',
     readingTime: 8,
     author: 'Rédaction Véhicules Chinois',
@@ -8776,8 +8877,8 @@ export const articles: ArticleSeed[] = [
     excerpt:
       "Par -10 °C, l'autonomie d'une électrique peut chuter de 40 %. On a testé la SU7 de Xiaomi en hiver pour mesurer la perte réelle et évaluer le chauffage.",
     image: '/cars/zeekr-001.jpg',
-    category: 'Essai',
-    categorySlug: 'essai',
+    category: 'Guide',
+    categorySlug: 'guide',
     publishedAt: '2024-08-12T09:00:00+02:00',
     readingTime: 8,
     author: 'Rédaction Véhicules Chinois',
