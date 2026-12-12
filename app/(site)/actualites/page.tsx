@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Breadcrumb from '@/src/components/layout/Breadcrumb';
 import ArticleCard from '@/src/components/articles/ArticleCard';
 import Pagination from '@/src/components/ui/Pagination';
-import { articles } from '@/src/data/articles';
+import { publishedArticles as articles } from '@/src/lib/editorial';
 
 const PAGE_SIZE = 9;
 

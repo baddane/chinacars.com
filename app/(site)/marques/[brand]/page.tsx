@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react';
 import Breadcrumb from '@/src/components/layout/Breadcrumb';
 import { BRANDS } from '@/src/lib/constants';
 import { BRAND_DETAILS } from '@/src/data/brands';
-import { articles } from '@/src/data/articles';
+import { publishedArticles as articles } from '@/src/lib/editorial';
 
 interface PageProps {
   params: { brand: string };

@@ -36,7 +36,6 @@ export const BRANDS = [
 
 export const CATEGORIES = [
   { name: 'Nouveauté', slug: 'nouveaute' },
-  { name: 'Essai', slug: 'essai' },
   { name: 'Comparatif', slug: 'comparatif' },
   { name: 'Guide', slug: 'guide' },
   { name: 'Technologie', slug: 'technologie' },

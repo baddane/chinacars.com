@@ -12,6 +12,7 @@
 import { carLabel, POWERTRAIN_LABELS, type Car } from '@/src/data/cars';
 import { articles, type ArticleSeed } from '@/src/data/articles';
 import { compareCars, computeRanges } from '@/src/lib/compare';
+import { articleSlugForPair } from '@/src/lib/pairMatch.mjs';
 
 const YEAR = 2026;
 
@@ -99,30 +100,12 @@ export function duelFaq(a: Car, b: Car): DuelFaq[] {
 
 /* ---------- Rapprochement duel <-> article ---------- */
 
-const ALIASES: Record<string, string[]> = {
-  vw: ['volkswagen'],
-  'mg3-hybrid': ['mg3'],
-  'byd-seagull': ['byd-dolphin-surf', 'byd-seagull'],
-};
-
-function variants(carSlug: string): string[] {
-  const out = new Set<string>([carSlug]);
-  for (const [k, vals] of Object.entries(ALIASES)) {
-    if (carSlug === k) vals.forEach((v) => out.add(v));
-    if (carSlug.startsWith(`${k}-`)) vals.forEach((v) => out.add(carSlug.replace(k, v)));
-  }
-  return [...out];
-}
+const ARTICLE_SLUGS = articles.map((a) => a.slug);
 
 /** Article éditorial « X vs Y » qui traite la même paire que le duel, s'il existe. */
 export function articleForPair(aSlug: string, bSlug: string): ArticleSeed | undefined {
-  const prefixes: string[] = [];
-  for (const x of variants(aSlug)) for (const y of variants(bSlug)) {
-    prefixes.push(`${x}-vs-${y}`, `${y}-vs-${x}`);
-  }
-  return articles.find((art) =>
-    prefixes.some((p) => art.slug === p || art.slug.startsWith(`${p}-`)),
-  );
+  const slug = articleSlugForPair(aSlug, bSlug, ARTICLE_SLUGS);
+  return slug ? articles.find((a) => a.slug === slug) : undefined;
 }
 
 /**

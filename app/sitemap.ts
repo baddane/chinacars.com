@@ -1,7 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { SITE, BRANDS } from '@/src/lib/constants';
-import { articles } from '@/src/data/articles';
-import { VALID_DUELS } from '@/src/data/duels';
+import { publishedArticles, indexableDuels } from '@/src/lib/editorial';
 
 const staticRoutes: Array<{
   path: string;
@@ -42,14 +41,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const articleEntries: MetadataRoute.Sitemap = articles.map((article) => ({
+  const articleEntries: MetadataRoute.Sitemap = publishedArticles.map((article) => ({
     url: `${base}/actualites/${article.slug}`,
     lastModified: new Date(article.publishedAt),
     changeFrequency: 'monthly',
     priority: 0.6,
   }));
 
-  const duelEntries: MetadataRoute.Sitemap = VALID_DUELS.map((duel) => ({
+  const duelEntries: MetadataRoute.Sitemap = indexableDuels.map((duel) => ({
     url: `${base}/comparateur/${duel.slug}`,
     lastModified: now,
     changeFrequency: 'monthly',
