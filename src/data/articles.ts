@@ -19,6 +19,69 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'jaecoo-7-vs-toyota-rav4-hybride-rechargeable-ou-hybride',
+    title: 'Jaecoo 7 vs Toyota RAV4 Hybride : hybride rechargeable chinois ou hybride japonais, lequel choisir en 2026 ?',
+    excerpt:
+      "Le Jaecoo 7 coûte 7 000 € de moins que le RAV4 Hybride (35 000 contre 42 000 €), garantit 7 ans au lieu de 5 et dépense moins en énergie s'il est rechargé (5,5 contre 6,8 €/100 km). Le Toyota répond par 80 litres de coffre en plus, une demi-seconde de mieux sur le 0 à 100 km/h et aucune contrainte de prise. Notre score : 62 contre 60.",
+    image: '/cars/jaecoo-7.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-21T12:00:00+01:00',
+    readingTime: 7,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Le nouveau venu chinois face à la référence de l'hybride</h2>
+<p>Le Toyota RAV4 Hybride est l'un des SUV familiaux les plus vendus au monde, et Toyota est la marque qui a popularisé l'hybride il y a plus de vingt-cinq ans. Le Jaecoo 7, lancé en Europe par le groupe chinois Chery, l'attaque avec une autre technique : l'hybride rechargeable. Les deux mesurent à peu près la même taille (4,50 m pour le Jaecoo, 4,60 m pour le Toyota), comptent cinq places et visent la même famille. Mais l'un se branche, l'autre jamais.</p>
+<p>Concrètement, le RAV4 Hybride embarque une petite batterie de 1,6 kWh, rechargée uniquement en roulant (au freinage et par le moteur essence). Elle aide le moteur à consommer moins, surtout en ville, sans rien demander au conducteur. Le Jaecoo 7 embarque une batterie de 18,3 kWh, plus de dix fois plus grosse, qu'on recharge sur une prise domestique, une wallbox ou une borne. Batterie pleine, il effectue les trajets courts en mode électrique ; batterie vide, il fonctionne comme un hybride classique.</p>
+<p>Notre comparateur place le Jaecoo 7 devant, de deux points seulement (62 sur 100 contre 60). Un écart aussi faible signifie qu'aucun des deux n'est objectivement meilleur : c'est votre usage, et surtout votre accès à la recharge, qui doit trancher. Cette analyse s'appuie uniquement sur les fiches techniques et prix publics de notre comparateur ; nous n'avons pas essayé ces voitures.</p>
+
+<h2>Prix d'achat : 7 000 € d'écart en faveur du Jaecoo</h2>
+<p>C'est l'argument le plus fort du Jaecoo 7 : 35 000 € de prix de départ dans notre comparateur, contre 42 000 € pour le RAV4 Hybride. L'écart atteint 7 000 €, soit 17 % du prix du Toyota. Pour cette somme, on peut payer plusieurs années d'assurance et d'entretien, ou équiper son domicile d'une borne de recharge.</p>
+<p>Le Jaecoo ajoute une garantie constructeur de 7 ans, contre 5 ans dans notre fiche Toyota (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>). Précision importante : Toyota propose en France un programme qui prolonge la garantie à chaque entretien réalisé dans son réseau ; ses conditions exactes sont à vérifier sur le site officiel de Toyota France. Si vous comptez entretenir votre voiture en concession, l'avantage du Jaecoo sur ce point se réduit.</p>
+<p>Reste la revente. Le RAV4 a une cote d'occasion établie depuis des années et une réputation de fiabilité solide. Jaecoo est une marque récente en Europe, et la valeur de revente de ses modèles dans quatre ou cinq ans reste une inconnue (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>). Une partie des 7 000 € économisés à l'achat pourrait être reperdue à la revente : personne ne peut aujourd'hui dire combien.</p>
+
+<h2>Coût d'usage : un avantage réel, à une condition</h2>
+<p>Notre comparateur estime le coût en énergie à 5,5 €/100 km pour le Jaecoo 7 et 6,8 €/100 km pour le RAV4 Hybride. Voici ce que cela donne sur un an :</p>
+<ul>
+  <li>à <strong>15 000 km par an</strong> : environ 825 € pour le Jaecoo contre 1 020 € pour le RAV4, soit 195 € d'économie annuelle ;</li>
+  <li>à <strong>30 000 km par an</strong> : environ 1 650 € contre 2 040 €, soit 390 € d'économie annuelle.</li>
+</ul>
+<p>Ajouté à l'écart de prix d'achat, le calcul sur cinq ans paraît sans appel : à 15 000 km par an, le Jaecoo coûte environ 7 975 € de moins (7 000 € à l'achat plus 975 € d'énergie), et environ 8 950 € de moins à 30 000 km par an. Ces montants n'incluent ni l'assurance, ni l'entretien, ni la décote, ni d'éventuelles remises, qui sont fréquentes sur les deux modèles.</p>
+<p>Mais ce chiffre de 5,5 €/100 km suppose que la batterie soit rechargée régulièrement, comme le prévoit l'homologation des hybrides rechargeables. C'est la grande limite des chiffres officiels : un hybride rechargeable que l'on ne branche jamais roule presque toujours sur son moteur essence, en transportant une batterie lourde. Sa consommation peut alors dépasser celle d'un bon hybride classique comme le RAV4, qui, lui, est conçu pour fonctionner sans prise. Autrement dit :</p>
+<ul>
+  <li>avec une prise à domicile ou au travail et des trajets quotidiens courts, le Jaecoo 7 tient sa promesse et creuse l'écart ;</li>
+  <li>sans possibilité de recharge, l'avantage en énergie disparaît, et le RAV4 peut même devenir le plus économique à la pompe.</li>
+</ul>
+<p>Le kilométrage compte aussi. Un gros rouleur qui avale surtout de l'autoroute utilise peu la batterie du Jaecoo, vite vidée à vitesse élevée : les 390 € d'économie théorique à 30 000 km par an sont donc les plus difficiles à atteindre en pratique. C'est au contraire le conducteur urbain et périurbain, qui recharge chaque nuit, qui tire le meilleur parti d'un hybride rechargeable.</p>
+
+<h2>Autonomie et longs trajets</h2>
+<p>Pour partir en vacances, les deux se comportent comme des voitures à essence : le plein se fait en quelques minutes dans n'importe quelle station. Le Jaecoo 7 annonce 1 200 km d'autonomie totale (essence plus batterie) contre 1 050 km pour le RAV4 Hybride. Le Jaecoo accepte en outre la recharge rapide en courant continu jusqu'à 40 kW, une capacité rare sur un hybride rechargeable, qui permet de récupérer une partie de l'autonomie électrique pendant une pause.</p>
+<p>Notre comparateur donne pourtant l'avantage au RAV4 sur le critère « longs trajets ». C'est une question de méthode : un hybride classique se « recharge » entièrement au plein d'essence, ce que notre score compte comme la recharge la plus rapide possible (voir <a href="/methode">notre méthode</a>). Dans la réalité d'un grand départ, l'écart est faible.</p>
+
+<h2>Performances : léger avantage Toyota</h2>
+<ul>
+  <li><strong>Toyota RAV4 Hybride</strong> : 218 ch, 0 à 100 km/h en 8,1 s.</li>
+  <li><strong>Jaecoo 7</strong> : 204 ch, 0 à 100 km/h en 8,5 s.</li>
+</ul>
+<p>Le RAV4 dispose de 14 ch de plus et gagne 0,4 seconde sur le 0 à 100 km/h. Sur un SUV familial, la différence est imperceptible au quotidien : les deux s'insèrent sans difficulté sur voie rapide. En ville, le Jaecoo a l'avantage du silence quand il roule en électrique, batterie chargée.</p>
+
+<h2>Espace et coffre : avantage RAV4</h2>
+<p>Le RAV4 Hybride offre 580 litres de coffre contre 500 litres pour le Jaecoo 7, soit 80 litres de plus. Il est aussi 10 cm plus long (4 600 mm contre 4 500 mm). La grosse batterie de l'hybride rechargeable explique en partie le coffre plus petit du Jaecoo. Pour une famille de quatre qui part avec poussette et valises, ces 80 litres font une vraie différence ; pour un couple ou un usage surtout urbain, 500 litres suffisent largement. Aucun des deux n'existe en 7 places dans notre comparateur : si c'est un besoin, regardez plutôt le <a href="/comparateur/chery-tiggo-8-pro-vs-toyota-rav4">Chery Tiggo 8 Pro</a>.</p>
+
+<h2>Sécurité et technologie : égalité</h2>
+<p>Les deux obtiennent 5 étoiles Euro NCAP (voir <a href="/actualites/securite-voitures-chinoises-niveau-europeen-2026">notre point sur la sécurité des voitures chinoises</a>) et la même note de 7/10 en technologie dans notre comparateur. Le Jaecoo mise sur une présentation très numérique et une dotation complète dès l'entrée de gamme ; le Toyota sur une interface plus classique. Les goûts en matière d'écrans et de commandes tactiles varient beaucoup : un essai en concession reste indispensable avant de signer.</p>
+
+<h2>Lequel choisir ?</h2>
+<ul>
+  <li><strong>Choisissez le Jaecoo 7</strong> si vous pouvez recharger chez vous ou au travail, si vos trajets quotidiens sont courts, et si le prix d'achat et la garantie de 7 ans pèsent le plus dans votre décision. C'est l'option la moins chère, à l'achat comme à l'usage, à condition de brancher la voiture.</li>
+  <li><strong>Choisissez le Toyota RAV4 Hybride</strong> si vous n'avez aucune solution de recharge, si vous roulez beaucoup sur autoroute, si le coffre est prioritaire, ou si vous privilégiez une marque à la fiabilité éprouvée et à la revente prévisible.</li>
+</ul>
+<p>Une remarque enfin : les chiffres ci-dessus concernent le RAV4 Hybride non rechargeable. Toyota vend aussi une version hybride rechargeable du RAV4, plus chère, qui n'est pas retenue dans notre comparateur ; c'est elle qu'il faudrait comparer au Jaecoo 7 si vous tenez à rouler en électrique avec un Toyota.</p>
+<p>Vous hésitez avec d'autres modèles ? Comparez le Jaecoo 7 au <a href="/comparateur/hyundai-tucson-vs-jaecoo-7">Hyundai Tucson Hybride</a>, au <a href="/comparateur/jaecoo-7-vs-vw-tiguan">Volkswagen Tiguan</a> ou au <a href="/comparateur/jaecoo-7-vs-dacia-bigster">Dacia Bigster</a>, ou le RAV4 au <a href="/comparateur/byd-seal-u-vs-toyota-rav4">BYD Seal U</a> et au <a href="/comparateur/mg-hs-hybrid-vs-toyota-rav4">MG HS Hybrid+</a>.</p>
+<p><em>Chiffres : fiches constructeurs et prix publics de départ, hors remises et aides ; à vérifier auprès d'un distributeur avant tout achat.</em></p>
+`,
+  },
+  {
     slug: 'hyundai-tucson-vs-jaecoo-7-hybride-ou-hybride-rechargeable',
     title: 'Hyundai Tucson Hybride vs Jaecoo 7 : hybride classique ou hybride rechargeable chinois, lequel choisir en 2026 ?',
     excerpt:
