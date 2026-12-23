@@ -19,6 +19,82 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'mg3-hybrid-vs-toyota-yaris-puissance-ou-sobriete',
+    title: 'MG3 Hybrid+ vs Toyota Yaris Hybride : puissance chinoise ou sobriété japonaise, laquelle choisir en 2026 ?',
+    excerpt:
+      "Un seul point sépare les deux citadines dans notre comparateur : 62 pour la Yaris Hybride, 61 pour la MG3 Hybrid+. La MG3 offre 79 ch de plus et 7 ans de garantie d'office ; la Yaris dépense 1,30 € de moins aux 100 km et mesure 17 cm de moins. L'écart de prix, lui, dépend beaucoup des remises du moment.",
+    image: '/cars/mg3-hybrid.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-23T12:00:00+01:00',
+    readingTime: 7,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux hybrides sans prise, deux priorités opposées</h2>
+<p>La MG3 Hybrid+ et la Toyota Yaris Hybride répondent à la même demande : une citadine à boîte automatique, sobre en ville, qui ne se branche jamais. Toutes deux récupèrent de l'énergie au freinage dans une petite batterie (1,8 kWh pour la MG, 0,8 kWh pour la Toyota) et font le plein dans n'importe quelle station.</p>
+<p>La ressemblance s'arrête là. MG a misé sur la puissance, avec 195 ch. Toyota a misé sur la sobriété et la compacité, avec 116 ch et moins de 4 mètres de long. Notre comparateur donne 62 points sur 100 à la Yaris et 61 à la MG3 : c'est un match nul de fait. Cette analyse s'appuie sur les fiches de notre comparateur et sur les sites officiels de MG, de Toyota et d'Euro NCAP, consultés le 23 décembre 2026. Nous n'avons pas essayé ces voitures.</p>
+
+<h2>Prix : un écart de 3 500 € qui peut fondre à 860 €</h2>
+<p>Notre tableau retient des prix indicatifs de 18 500 € pour la MG3 et de 22 000 € pour la Yaris, soit 3 500 € d'avance pour la MG. Mais les tarifs bougent vite. Au 23 décembre, <a href="https://www.mgmotor.fr/model/mg3-hybrid" target="_blank" rel="noopener">MG France</a> affiche la MG3 Hybrid+ à partir de 19 990 €, et <a href="https://www.toyota.fr/vehicules-neufs/yaris" target="_blank" rel="noopener">Toyota France</a> annonce la Yaris à un prix remisé à partir de 20 850 €. L'écart tombe alors à 860 €.</p>
+<p>Attention à la condition : Toyota met en avant une prime allant jusqu'à 4 000 €, réservée aux particuliers qui font reprendre un véhicule, pour une commande passée entre le 1<sup>er</sup> décembre 2026 et le 3 janvier 2027. Sans voiture à faire reprendre, demandez le prix qui vous est réellement applicable avant de comparer. Comparez aussi à équipement égal, car ces montants concernent les finitions d'entrée de gamme.</p>
+
+<h2>Coût d'usage : la Yaris gagne, mais lentement</h2>
+<p>Notre comparateur estime le carburant à 7,5 €/100 km pour la MG3 et à 6,2 €/100 km pour la Yaris, soit 1,30 € d'écart :</p>
+<ul>
+  <li>à <strong>15 000 km par an</strong> : environ 1 125 € pour la MG3 contre 930 € pour la Yaris, soit 195 € d'économie annuelle ;</li>
+  <li>à <strong>30 000 km par an</strong> : environ 2 250 € contre 1 860 €, soit 390 € d'économie annuelle.</li>
+</ul>
+<p>À partir de quel kilométrage la Yaris rembourse-t-elle son surcoût ? Tout dépend du prix obtenu :</p>
+<ul>
+  <li>avec <strong>3 500 € d'écart</strong> à l'achat, il faut environ 269 000 km, soit près de 18 ans à 15 000 km par an. Pour la plupart des acheteurs, la MG3 reste donc la moins chère ;</li>
+  <li>avec <strong>860 € d'écart</strong>, environ 66 000 km suffisent, soit un peu plus de quatre ans à 15 000 km par an, ou un peu plus de deux ans à 30 000 km par an.</li>
+</ul>
+<p>Autrement dit, la négociation compte ici davantage que la consommation. Ces calculs ne tiennent compte ni de l'assurance, ni de l'entretien, ni de la revente (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Consommation : regardez la version exacte</h2>
+<p>MG annonce 4,4 l/100 km en cycle mixte WLTP. Toyota annonce de 3,8 à 4,2 l/100 km pour la Yaris 116 ch selon la finition, et de 4,2 à 4,4 l/100 km pour la version 130 ch. L'avantage de la Toyota va donc de 0,6 litre à presque rien, selon la voiture commandée. Choisir une Yaris 130 ch bien équipée, c'est renoncer à une bonne partie de ce qui la distingue de la MG3 à la pompe.</p>
+<p>Le cycle WLTP est mesuré en laboratoire, avec une part d'allures urbaines favorable aux hybrides. À 130 km/h stabilisés, les occasions de récupérer de l'énergie au freinage sont rares et la consommation réelle dépasse généralement le chiffre officiel, sur les deux voitures. Si vous roulez surtout sur autoroute, ne bâtissez pas votre budget sur ces valeurs.</p>
+
+<h2>Performances : la MG3 sans discussion</h2>
+<ul>
+  <li><strong>MG3 Hybrid+</strong> : 195 ch, 0 à 100 km/h en 8,0 s.</li>
+  <li><strong>Toyota Yaris Hybride 116</strong> : 116 ch, 0 à 100 km/h en 9,7 s selon Toyota.</li>
+</ul>
+<p>Notre tableau indique 9,2 s pour la Yaris : d'après Toyota, ce temps correspond à la version 130 ch. L'avance de la MG3 est donc de 1,7 seconde sur la 116 ch et de 1,2 seconde sur la 130 ch. En ville, cela ne change rien. Sur une insertion courte ou un dépassement avec quatre personnes à bord, les 79 ch supplémentaires se justifient davantage.</p>
+
+<h2>Ville et coffre : 17 cm de différence, 7 litres d'écart</h2>
+<p>La Yaris mesure 3,94 m, la MG3 4,11 m. Ces 17 cm sont l'avantage le plus concret de la Toyota si vous vous garez chaque jour dans la rue. On pourrait croire que la MG se rattrape sur le coffre : ce n'est pas le cas. Elle offre 293 litres contre 286, soit 7 litres de plus, une différence invisible à l'usage. Aucune des deux n'est une bonne voiture à bagages pour une famille. Si le coffre compte, la <a href="/comparateur/mg3-hybrid-vs-renault-clio-e-tech">Renault Clio E-Tech</a> monte à 391 litres dans notre comparateur.</p>
+
+<h2>Sécurité : l'avantage de la Yaris n'est plus d'actualité</h2>
+<p>Notre tableau attribue 5 étoiles Euro NCAP à la Yaris et 4 à la MG3. Or la Yaris a été réévaluée en décembre 2025, selon un protocole plus récent, et n'a obtenu que <strong>4 étoiles</strong>. La MG3 avait reçu la même note en septembre 2025. Le détail des deux tests, comparables puisque réalisés la même année :</p>
+<ul>
+  <li><strong>Protection des adultes</strong> : 74 % pour la MG3, 72 % pour la Yaris ;</li>
+  <li><strong>Protection des enfants</strong> : 73 % contre 84 % ;</li>
+  <li><strong>Piétons et cyclistes</strong> : 81 % contre 83 % ;</li>
+  <li><strong>Aides à la conduite</strong> : 69 % contre 72 %.</li>
+</ul>
+<p>Une réserve sérieuse concerne la MG3. Lors du choc frontal, le mécanisme de réglage du siège conducteur a cédé, une défaillance qu'<a href="https://www.euroncap.com/en/press-media/press-releases/mg-3-receives-four-stars-but-suffers-rare-and-serious-seat-failure-in-euro-ncap-crash-test" target="_blank" rel="noopener">Euro NCAP</a> dit n'avoir jamais vue auparavant et que son barème ne permettait pas de sanctionner. L'organisme indique que MG a depuis pris des mesures pour corriger le problème. Pour une MG3 d'occasion ou de stock, demandez au vendeur si elle est concernée et si la correction a été faite. À étoiles égales, la Yaris garde donc l'avantage pour transporter des enfants.</p>
+<p>Si l'on remplace 5 étoiles par 4 dans notre calcul, la Yaris passe de 62 à 60 points et la MG3, avec 61, repasse devant. Un classement aussi fragile ne doit pas décider à votre place.</p>
+
+<h2>Garantie : 7 ans d'office ou 10 ans sous condition</h2>
+<p>MG couvre la MG3 pendant 7 ans ou 150 000 km. Chez Toyota, le fonctionnement est différent de ce que résume notre tableau (5 ans) : la voiture neuve est garantie 3 ans ou 100 000 km, puis chaque entretien effectué dans le réseau ouvre un an de garantie <a href="https://www.toyota.fr/votre-toyota/entretien/garantie-et-assistance/toyota-relax" target="_blank" rel="noopener">Toyota Relax</a>, jusqu'aux 10 ans ou 185 000 km du véhicule.</p>
+<ul>
+  <li><strong>À 15 000 km par an</strong>, la MG3 est couverte 7 ans. La Yaris peut l'être 10 ans, si vous restez fidèle au réseau Toyota.</li>
+  <li><strong>À 30 000 km par an</strong>, le plafond kilométrique arrive avant : au bout de 5 ans pour la MG3, d'un peu plus de 6 ans pour la Yaris.</li>
+</ul>
+<p>La MG est plus simple, la Toyota va plus loin (voir <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>).</p>
+
+<h2>Laquelle choisir selon votre profil ?</h2>
+<ul>
+  <li><strong>Choisissez la MG3 Hybrid+</strong> si vous n'avez pas de véhicule à faire reprendre, si vous roulez moins de 15 000 km par an, ou si vous empruntez souvent la voie rapide et voulez de la réserve de puissance.</li>
+  <li><strong>Choisissez la Yaris Hybride 116 ch</strong> si vous circulez et stationnez surtout en ville, si vous roulez beaucoup, si vous transportez des enfants, ou si vous comptez garder la voiture dix ans en l'entretenant chez Toyota.</li>
+</ul>
+<p>Notre comparateur va dans le même sens : la Yaris l'emporte nettement pour le profil « gros rouleur » (77 contre 68) et « citadin écolo » (73 contre 66), la MG3 pour le « passionné » (56 contre 54). Le détail du calcul figure dans <a href="/methode">notre méthode</a>.</p>
+<p>Avant de signer, demandez un devis ferme pour les deux, à équipement comparable : c'est lui qui dira si l'écart est de 3 500 € ou de 860 €. Pour élargir la recherche, comparez la MG3 à la <a href="/comparateur/dacia-sandero-vs-mg3-hybrid">Dacia Sandero</a>, à la <a href="/comparateur/mg3-hybrid-vs-peugeot-208">Peugeot 208</a> ou à l'électrique <a href="/comparateur/byd-seagull-vs-mg3-hybrid">BYD Dolphin Surf</a>, et la Yaris à la <a href="/comparateur/renault-clio-e-tech-vs-toyota-yaris">Renault Clio E-Tech</a>.</p>
+<p><em>Chiffres : fiches de notre comparateur, sites officiels MG Motor France, Toyota France et Euro NCAP, consultés le 23 décembre 2026. Prix et offres susceptibles d'évoluer ; à vérifier auprès d'un distributeur avant tout achat.</em></p>
+`,
+  },
+  {
     slug: 'jaecoo-7-vs-toyota-rav4-hybride-rechargeable-ou-hybride',
     title: 'Jaecoo 7 vs Toyota RAV4 Hybride : hybride rechargeable chinois ou hybride japonais, lequel choisir en 2026 ?',
     excerpt:
