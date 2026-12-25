@@ -42,7 +42,7 @@ une fois étoffé, il revient automatiquement.
 - [x] Analyse du duel `byd-seal-u-vs-hyundai-tucson` (212 impressions en 3 mois) — fait le 12/12
 - [x] Analyse du duel `jaecoo-7-vs-toyota-rav4` (171 impressions en 3 mois) — fait le 21/12
 - [x] Analyse du duel `mg3-hybrid-vs-toyota-yaris` (170 impressions en 3 mois) — fait le 23/12
-- [ ] Analyse du duel `mg-zs-hybrid-vs-toyota-yaris-cross` (162 impressions en 3 mois)
+- [x] Analyse du duel `mg-zs-hybrid-vs-toyota-yaris-cross` (162 impressions en 3 mois) — fait le 25/12
 - [ ] Analyse du duel `jaecoo-7-vs-vw-tiguan` (160 impressions en 3 mois)
 - [ ] Analyse du duel `jaecoo-7-vs-dacia-bigster` (139 impressions en 3 mois)
 - [ ] Analyse du duel `byd-atto-3-vs-renault-megane-e-tech` (137 impressions en 3 mois)

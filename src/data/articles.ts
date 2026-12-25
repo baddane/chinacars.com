@@ -19,6 +19,83 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'mg-zs-hybrid-vs-toyota-yaris-cross-espace-ou-sobriete',
+    title: 'MG ZS Hybrid+ vs Toyota Yaris Cross : espace et puissance ou sobriété, lequel choisir en 2026 ?',
+    excerpt:
+      "Égalité parfaite dans notre comparateur : 61 points sur 100 chacun. Le MG ZS Hybrid+ offre 46 litres de coffre en plus, 65 ch de mieux et 7 ans de garantie ; le Toyota Yaris Cross dépense 1,70 € de moins aux 100 km et mesure 14 cm de moins. Le prix ne les départage presque plus : environ 1 000 € d'écart fin décembre, prime de reprise Toyota comprise.",
+    image: '/cars/mg-zs-hybrid.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-25T12:00:00+01:00',
+    readingTime: 7,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Même recette hybride, deux gabarits</h2>
+<p>Le MG ZS Hybrid+ et le Toyota Yaris Cross sont deux SUV urbains hybrides qui ne se branchent jamais. Leur petite batterie (1,8 kWh pour le MG, 0,8 kWh pour le Toyota) se recharge en roulant et au freinage. Tous deux ont cinq places et une transmission automatique.</p>
+<p>La différence tient au format. Le Yaris Cross mesure 4,18 m et cherche d'abord à consommer peu. Le ZS mesure 4,32 m, transporte davantage et accélère plus fort. Notre comparateur leur donne exactement la même note, 61 sur 100 : le choix dépend donc entièrement de votre usage. Cette analyse s'appuie sur nos fiches et sur les sites officiels de MG, de Toyota et d'Euro NCAP, consultés le 25 décembre 2026. Nous n'avons pas essayé ces voitures.</p>
+
+<h2>Prix : 2 000 € d'écart sur le papier, 1 010 € en ce moment</h2>
+<p>Notre tableau retient des prix indicatifs de 24 000 € pour le ZS et de 26 000 € pour le Yaris Cross. Au 25 décembre, <a href="https://www.mgmotor.fr/model/zs-hybrid" target="_blank" rel="noopener">MG France</a> affiche le ZS Hybrid+ à partir de 23 990 €, et <a href="https://www.toyota.fr/vehicules-neufs/yaris-cross" target="_blank" rel="noopener">Toyota France</a> annonce le Yaris Cross à un prix remisé à partir de 25 000 €. L'écart se réduit à 1 010 €.</p>
+<p>Ces deux montants ne sont pas de même nature : celui de Toyota est un prix remisé, dont la note renvoie à une prime de reprise allant jusqu'à 4 500 € : 3 000 € pour la reprise d'un véhicule, plus 1 500 € s'il a plus de 8 ans. Elle est réservée aux particuliers, pour une commande passée entre le 1<sup>er</sup> décembre 2026 et le 3 janvier 2027. Si vous n'avez pas de voiture à céder, l'écart réel avec le MG risque donc d'être bien plus grand : demandez le prix sans reprise.</p>
+
+<h2>Coût d'usage : au bout de combien de kilomètres le Toyota est-il rentable ?</h2>
+<p>Notre comparateur estime le carburant à 8,0 €/100 km pour le ZS et à 6,3 €/100 km pour le Yaris Cross, soit 1,70 € d'écart :</p>
+<ul>
+  <li>à <strong>15 000 km par an</strong> : 1 200 € pour le MG contre 945 € pour le Toyota, soit 255 € d'économie annuelle ;</li>
+  <li>à <strong>30 000 km par an</strong> : 2 400 € contre 1 890 €, soit 510 € d'économie annuelle.</li>
+</ul>
+<p>Le Yaris Cross rembourse alors son surcoût d'achat :</p>
+<ul>
+  <li>avec <strong>2 000 € d'écart</strong>, après environ 118 000 km, soit près de huit ans à 15 000 km par an, ou quatre ans à 30 000 km ;</li>
+  <li>avec <strong>1 010 € d'écart</strong>, après environ 59 000 km, soit quatre ans à 15 000 km par an, ou deux ans à 30 000 km.</li>
+</ul>
+<p>Ce calcul est plutôt favorable au Toyota. Les consommations mixtes WLTP annoncées par les marques sont de 5,1 l/100 km pour le ZS et de 4,4 l/100 km pour le Yaris Cross 116 ch, soit 0,7 litre d'écart. En supposant un litre d'essence à 1,70 €, l'économie n'est plus que de 1,19 € aux 100 km, environ 180 € par an à 15 000 km. Il faut alors quelque 85 000 km pour effacer 1 010 €, et 168 000 km pour effacer 2 000 €. Pour un petit rouleur, la consommation ne justifie donc pas à elle seule de payer plus cher. L'assurance, l'entretien et la revente ne sont pas inclus (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Yaris Cross 116 ou 130 ch : vérifiez la version du devis</h2>
+<p>Le Yaris Cross existe en deux puissances, et l'appellation commerciale ne suffit pas à les distinguer :</p>
+<ul>
+  <li><strong>Hybride 116</strong> : traction uniquement, 4,4 l/100 km, 0 à 100 km/h en 11,2 s ;</li>
+  <li><strong>Hybride 130</strong> : traction ou quatre roues motrices, de 4,4 à 5,1 l/100 km, 0 à 100 km/h en 10,7 à 11,3 s selon la version.</li>
+</ul>
+<p>Deux conséquences. D'abord, notre tableau décrit la version 130 ch : le modèle d'entrée de gamme, lui, peut n'en avoir que 116. Ensuite, dans sa version la plus gourmande, le Yaris Cross rejoint le ZS à 5,1 l/100 km et perd son principal argument. Il garde en revanche une possibilité que la fiche du MG ne mentionne pas : les quatre roues motrices, utiles si vous habitez en montagne.</p>
+<p>Enfin, les valeurs WLTP viennent d'un cycle de laboratoire. À vitesse stabilisée sur autoroute, un hybride récupère peu d'énergie au freinage et consomme généralement plus que le chiffre officiel. C'est vrai pour les deux.</p>
+
+<h2>Performances : un écart plus grand que dans notre tableau</h2>
+<p>MG annonce 197 ch (195 dans notre fiche) et 8,7 s de 0 à 100 km/h. Notre tableau crédite le Yaris Cross de 9,7 s, mais Toyota France indique aujourd'hui 10,7 s au mieux. L'avance du ZS est donc d'au moins 2 secondes, et de 2,5 secondes face à la version 116 ch. En ville, peu importe. Sur une voie d'insertion courte ou pour dépasser, voiture chargée, la différence se remarque.</p>
+
+<h2>Coffre et stationnement : 46 litres contre 14 centimètres</h2>
+<p>Le ZS offre 443 litres de coffre contre 397 pour le Yaris Cross, soit 46 litres de plus, à peu près le volume d'une valise cabine. Banquette rabattue, MG annonce 1 457 litres. Le Toyota répond par une banquette fractionnée en trois parties (40/20/40), pratique pour glisser un objet long entre deux passagers.</p>
+<p>En ville, le Toyota gagne 14 cm en longueur. Cela compte si vous vous garez dans la rue tous les jours, beaucoup moins si vous avez un garage. Mesurez votre place avant de décider. Si le coffre est votre priorité, le <a href="/comparateur/mg-zs-hybrid-vs-dacia-duster">Dacia Duster</a> monte à 472 litres dans notre comparateur.</p>
+
+<h2>Sécurité : 4 étoiles partout, et non 5</h2>
+<p>Notre tableau affiche 5 étoiles Euro NCAP pour les deux. Les résultats les plus récents sont moins flatteurs : <strong>4 étoiles</strong> pour le <a href="https://www.euroncap.com/assessments/mg/zs+hybrid/1062/" target="_blank" rel="noopener">MG ZS Hybrid</a> (décembre 2024) et 4 étoiles pour le <a href="https://www.euroncap.com/assessments/toyota/yaris+cross/1164/" target="_blank" rel="noopener">Toyota Yaris Cross</a> (novembre 2025), qui en avait obtenu 5 en 2021. Le détail :</p>
+<ul>
+  <li><strong>Protection des adultes</strong> : 75 % pour le ZS, 79 % pour le Yaris Cross ;</li>
+  <li><strong>Protection des enfants</strong> : 82 % contre 85 % ;</li>
+  <li><strong>Piétons et cyclistes</strong> : 73 % contre 83 % ;</li>
+  <li><strong>Aides à la conduite</strong> : 76 % chacun.</li>
+</ul>
+<p>Le Toyota fait donc un peu mieux, surtout envers les piétons et les cyclistes. Aucun n'est irréprochable. Euro NCAP juge mauvaise la protection du ZS contre le choc entre occupants lors d'un impact latéral, et relève sur le Yaris Cross une protection faible du thorax du conducteur en choc frontal. Les essais ayant un an d'écart, ne surinterprétez pas une différence de quelques points. En remplaçant 5 étoiles par 4 pour les deux, notre score reste à égalité, 59 partout.</p>
+
+<h2>Garantie : simple chez MG, plus longue chez Toyota sous condition</h2>
+<p>MG garantit le ZS Hybrid+ 7 ans, dans la limite de 150 000 km, avec un calendrier d'entretien à respecter (voir la <a href="https://cdn.mgmotor.eu/files/1-Politique-Garantie-MG-Motor-FR-Juin-2025_2025-10-17-063839_wtrz.pdf" target="_blank" rel="noopener">politique de garantie de MG</a>). Chez Toyota, la garantie de base est de 3 ans ou 100 000 km, portée à 5 ans ou 100 000 km pour les composants hybrides. Nos « 5 ans » résument donc mal la réalité. Ensuite, chaque entretien dans le réseau peut ouvrir une année de garantie <a href="https://www.toyota.fr/votre-toyota/entretien/garantie-et-assistance/toyota-relax" target="_blank" rel="noopener">Toyota Relax</a>, jusqu'aux 10 ans ou 185 000 km du véhicule.</p>
+<ul>
+  <li><strong>À 15 000 km par an</strong>, vous êtes couvert 7 ans avec le MG, et jusqu'à 10 ans avec le Toyota si vous l'entretenez dans le réseau.</li>
+  <li><strong>À 30 000 km par an</strong>, le kilométrage limite la durée à 5 ans pour le MG et à un peu plus de 6 ans pour le Toyota.</li>
+</ul>
+<p>Pour comparer avec les autres marques, consultez <a href="/actualites/garantie-7-ans-10-ans-constructeurs-chinois-comparatif">notre comparatif des garanties</a>.</p>
+
+<h2>Lequel choisir selon votre profil ?</h2>
+<ul>
+  <li><strong>Choisissez le MG ZS Hybrid+</strong> si vous avez des enfants et des bagages, si vous roulez moins de 15 000 km par an, si vous n'avez pas de voiture à faire reprendre, ou si vous prenez souvent la voie rapide.</li>
+  <li><strong>Choisissez le Toyota Yaris Cross</strong> si vous stationnez surtout en ville, si vous roulez beaucoup, si vous avez besoin de quatre roues motrices, ou si vous comptez garder la voiture dix ans en l'entretenant chez Toyota.</li>
+</ul>
+<p>Les profils de notre comparateur confirment ce partage : le ZS l'emporte pour le « parent de famille » (78 contre 69), le Yaris Cross pour le « citadin écolo » (65 contre 55) et le « gros rouleur » (76 contre 71). Le calcul est expliqué dans <a href="/methode">notre méthode</a>.</p>
+<p>Avant de signer, demandez deux devis fermes, à équipement comparable, avec la puissance exacte du Toyota écrite noir sur blanc. Pour élargir la recherche, comparez le ZS à l'<a href="/comparateur/mg-zs-hybrid-vs-omoda-5-shs-h">Omoda 5 SHS-H</a> ou au <a href="/comparateur/mg-zs-hybrid-vs-renault-captur">Renault Captur</a>, et le Yaris Cross au <a href="/comparateur/dacia-duster-vs-toyota-yaris-cross">Dacia Duster</a> ou au <a href="/comparateur/byd-atto-2-vs-toyota-yaris-cross">BYD Atto 2</a>.</p>
+<p><em>Chiffres : fiches de notre comparateur, sites officiels MG Motor France, Toyota France et Euro NCAP, consultés le 25 décembre 2026. Prix et offres susceptibles d'évoluer ; à vérifier auprès d'un distributeur avant tout achat.</em></p>
+`,
+  },
+  {
     slug: 'mg3-hybrid-vs-toyota-yaris-puissance-ou-sobriete',
     title: 'MG3 Hybrid+ vs Toyota Yaris Hybride : puissance chinoise ou sobriété japonaise, laquelle choisir en 2026 ?',
     excerpt:
