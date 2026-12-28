@@ -19,6 +19,105 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'jaecoo-7-vs-vw-tiguan-hybride-rechargeable-ou-essence',
+    title: 'Jaecoo 7 vs Volkswagen Tiguan : hybride rechargeable chinois ou essence allemand, lequel choisir en 2026 ?',
+    excerpt:
+      "Le Jaecoo 7 devance le Tiguan de 7 points dans notre comparateur (62 contre 55 sur 100) : 5 000 € de moins, 7 ans de garantie au lieu de 2 et 2,30 € d'énergie économisés aux 100 km si on le recharge. Le Volkswagen garde un atout de taille pour les familles : 652 litres de coffre contre 500.",
+    image: '/cars/jaecoo-7.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-28T12:00:00+01:00',
+    readingTime: 7,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Même longueur, mais pas la même voiture</h2>
+<p>Le Jaecoo 7 mesure 4,50 m, le Volkswagen Tiguan 4,54 m. Tous deux ont cinq places et visent les familles. La ressemblance s'arrête là : notre comparateur oppose un hybride rechargeable de 18,3 kWh, qui peut faire les trajets quotidiens à l'électricité, à un Tiguan essence à micro-hybridation, qui ne roule pas en tout électrique et ne se branche pas.</p>
+<p>Le Jaecoo 7 l'emporte par 62 points sur 100 contre 55. Mais les deux gammes comptent plusieurs moteurs, et le résultat change selon les versions que l'on compare. Cette analyse s'appuie sur nos fiches, sur les sites et tarifs officiels de Jaecoo et de Volkswagen France, et sur Euro NCAP, consultés le 28 décembre 2026. Nous n'avons pas essayé ces voitures.</p>
+
+<h2>Prix : quelles versions comparer ?</h2>
+<p>Notre tableau retient des prix indicatifs de 35 000 € et 40 000 €. Voici les tarifs catalogue affichés fin décembre par <a href="https://omoda-jaecoo.fr/jaecoo/jaecoo-7" target="_blank" rel="noopener">Jaecoo France</a> et dans le <a href="https://www.volkswagen.fr/idhub/content/dam/onehub_pkw/importers/fr/pdf/tarifs/tiguan_3.pdf" target="_blank" rel="noopener">tarif officiel du Tiguan</a> :</p>
+<ul>
+  <li><strong>Jaecoo 7 SHS-H</strong>, hybride sans prise, 224 ch : à partir de 30 990 € ;</li>
+  <li><strong>Jaecoo 7 SHS-P</strong>, hybride rechargeable, celui de notre duel : à partir de 35 990 € ;</li>
+  <li><strong>Tiguan 1.5 eTSI 131 ch</strong>, essence : à partir de 41 300 € ;</li>
+  <li><strong>Tiguan 1.5 eTSI 160 ch</strong>, essence : à partir de 52 100 €, car il est réservé aux finitions hautes ;</li>
+  <li><strong>Tiguan eHybrid 204 ch</strong>, hybride rechargeable : à partir de 55 900 €.</li>
+</ul>
+<p>Face au Tiguan le moins cher, le Jaecoo rechargeable coûte donc 5 310 € de moins. À technique égale, rechargeable contre rechargeable, l'écart grimpe à 19 910 €. Volkswagen le réduit en décembre : une <a href="https://www.volkswagen.fr/app/offres" target="_blank" rel="noopener">offre réservée aux particuliers</a> affiche le Tiguan VW Edition eHybrid à partir de 50 100 €, pour une commande passée jusqu'au 31 décembre 2026. Il reste 14 110 € d'écart.</p>
+<p>Ajoutez les taxes à l'immatriculation. Le tarif Volkswagen indique un malus de 1 276 € pour le Tiguan 131 ch, et de 1 770 € au titre du poids pour l'eHybrid 204 ch. Le prix du Jaecoo s'entend lui aussi hors malus éventuel : faites-en inscrire le montant sur le devis. Ces barèmes sont ceux de 2026 et peuvent changer pour une voiture immatriculée en 2027.</p>
+
+<h2>Attention à la puissance : nos fiches ont vieilli</h2>
+<p>Notre tableau crédite le Tiguan de 150 ch et d'un 0 à 100 km/h en 9,3 s. Le tarif actuel ne propose plus ce moteur essence : l'entrée de gamme fait 131 ch et met <strong>10,2 s</strong>, la version 160 ch met 9,1 s.</p>
+<p>Pour le Jaecoo 7, nos 204 ch correspondent au seul moteur électrique. La marque annonce 279 ch au total, avec le même 0 à 100 km/h en <strong>8,5 s</strong>. Entre les deux modèles les plus proches en prix, l'écart réel est donc de 1,7 seconde, et non de 0,8. C'est sensible pour s'insérer sur une voie rapide avec la voiture chargée.</p>
+
+<h2>Coût d'usage : la prise décide de tout</h2>
+<p>Notre comparateur estime l'énergie à 5,5 €/100 km pour le Jaecoo 7 et à 7,8 €/100 km pour le Tiguan :</p>
+<ul>
+  <li>à <strong>15 000 km par an</strong> : 825 € contre 1 170 €, soit 345 € d'économie annuelle ;</li>
+  <li>à <strong>30 000 km par an</strong> : 1 650 € contre 2 340 €, soit 690 € d'économie annuelle.</li>
+</ul>
+<p>Ces moyennes cachent l'essentiel. Refaisons le calcul avec les données des constructeurs, en supposant l'essence à 1,70 € le litre et l'électricité à domicile à 0,20 € le kWh :</p>
+<ul>
+  <li><strong>Jaecoo 7 en électrique</strong> : 18,6 kWh pour 90 km annoncés, soit environ 4,10 € aux 100 km, hors pertes de recharge ;</li>
+  <li><strong>Jaecoo 7, batterie déchargée</strong> : 6 l/100 km, soit 10,20 € ;</li>
+  <li><strong>Tiguan 131 ch</strong> : 5,8 à 5,9 l/100 km, soit environ 10 €.</li>
+</ul>
+<p>Autrement dit, sans recharge, le Jaecoo 7 rechargeable coûte autant en carburant que le Tiguan. Tout le gain vient des kilomètres faits à l'électricité :</p>
+<div class="overflow-x-auto">
+<table>
+  <thead><tr><th>Part des trajets en électrique</th><th>Écart annuel à 15 000 km</th><th>Écart annuel à 30 000 km</th></tr></thead>
+  <tbody>
+    <tr><td>70 %</td><td>environ 610 € économisés</td><td>environ 1 220 € économisés</td></tr>
+    <tr><td>50 %</td><td>environ 430 € économisés</td><td>environ 855 € économisés</td></tr>
+    <tr><td>0 %</td><td>environ 30 € de plus</td><td>environ 60 € de plus</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Un conducteur qui fait 40 km par jour et recharge chaque nuit peut viser le haut du tableau. À 30 000 km par an, faits surtout sur autoroute, 70 % d'électrique est très difficile à atteindre : il faudrait recharger presque tous les 90 km. Sur une borne rapide publique, où le kWh coûte bien plus cher qu'à la maison, l'économie fond aussi.</p>
+
+<h2>Pourquoi ne pas se fier aux 1,9 l/100 km affichés</h2>
+<p>Jaecoo France annonce 1,9 l/100 km en cycle mixte WLTP sur la page du modèle, mais 2,4 l/100 km dans son <a href="https://omoda-jaecoo.fr/blogs/presse/jaecoo-7-hybride-rechargeable-shs-p" target="_blank" rel="noopener">communiqué de février 2026</a>. Aucun des deux chiffres ne prédit votre budget : l'homologation des hybrides rechargeables suppose une part importante de trajets batterie chargée. Retenez plutôt les deux valeurs utiles, 90 km d'autonomie électrique et 6 l/100 km ensuite. En hiver ou à 130 km/h, comptez moins de kilomètres électriques. Le Tiguan consommera lui aussi davantage que son chiffre officiel sur autoroute.</p>
+
+<h2>Pas de prise ? Regardez l'autre Jaecoo 7</h2>
+<p>Si vous ne pouvez pas recharger, le vrai rival du Tiguan essence est le Jaecoo 7 SHS-H. Il coûte 10 310 € de moins que le Tiguan 131 ch, annonce 5,5 l/100 km et passe de 0 à 100 km/h en 8,3 s. Payer 5 000 € de plus pour la version rechargeable n'a pas de sens si le câble reste dans le coffre.</p>
+
+<h2>Coffre : le meilleur argument du Tiguan</h2>
+<p>Le Volkswagen offre <strong>652 litres</strong> contre <strong>500 litres</strong> au Jaecoo, soit 152 litres de plus, pour seulement 4 cm de longueur supplémentaire. Banquette rabattue, l'écart se creuse : 1 650 litres contre 1 265 selon le communiqué de Jaecoo. Avec une poussette, un chien ou du matériel de sport, c'est la différence que vous remarquerez chaque semaine.</p>
+<p>Cet avantage ne vaut que pour les versions non rechargeables. Le Tiguan eHybrid tombe à 490 litres, 10 de moins que le Jaecoo, à cause de sa batterie. Il se rattrape sur l'autonomie électrique : 115 à 122 km annoncés contre 90.</p>
+
+<h2>Longs trajets : match presque nul</h2>
+<p>Les deux font le plein en quelques minutes. Avec un réservoir de 55 litres et 5,9 l/100 km, le Tiguan 131 ch parcourt en théorie environ 930 km. Le Jaecoo dispose de 60 litres et annonce jusqu'à 1 200 km, batterie comprise ; sur la base de 6 l/100 km, comptez plutôt 1 000 km sur l'essence, plus les kilomètres électriques. Notre comparateur favorise le Tiguan sur ce critère parce qu'il considère le plein d'essence comme la recharge la plus rapide (voir <a href="/methode">notre méthode</a>). En pratique, le Jaecoo ne vous oblige jamais à vous arrêter à une borne.</p>
+
+<h2>Sécurité : 5 étoiles chacun</h2>
+<p>Euro NCAP a donné 5 étoiles au <a href="https://www.euroncap.com/en/results/vw/tiguan/51445" target="_blank" rel="noopener">Tiguan en mai 2024</a> et au <a href="https://www.euroncap.com/en/results/jaecoo/7%2Bphev/54532" target="_blank" rel="noopener">Jaecoo 7 rechargeable en avril 2025</a> :</p>
+<ul>
+  <li><strong>Protection des adultes</strong> : 83 % pour le Tiguan, 81 % pour le Jaecoo ;</li>
+  <li><strong>Protection des enfants</strong> : 88 % contre 80 % ;</li>
+  <li><strong>Piétons et cyclistes</strong> : 84 % contre 80 % ;</li>
+  <li><strong>Aides à la conduite</strong> : 78 % contre 80 %.</li>
+</ul>
+<p>Le Tiguan prend un léger avantage, surtout pour les enfants. Le résultat du Jaecoo concerne la version rechargeable à deux roues motrices, celle de ce duel.</p>
+
+<h2>Garantie : 7 ans contre 2, mais lisez le kilométrage</h2>
+<p>Jaecoo couvre la voiture 7 ans ou 150 000 km, et les composants électriques 8 ans ou 160 000 km. Volkswagen s'en tient à 2 ans, sans limite de kilométrage, avec une extension payante. Pour atteindre 5 ans, le tarif prévoit 1 380 € dans la limite de 100 000 km, ou 2 110 € jusqu'à 150 000 km.</p>
+<ul>
+  <li><strong>À 15 000 km par an</strong>, le Jaecoo reste couvert 7 ans. Le Tiguan l'est 5 ans si vous ajoutez 1 380 €.</li>
+  <li><strong>À 30 000 km par an</strong>, la garantie Jaecoo s'arrête au bout de 5 ans, à 150 000 km. Le Tiguan fait jeu égal pour 2 110 €.</li>
+</ul>
+<p>En face, Volkswagen a pour lui un réseau ancien et une cote d'occasion connue. Jaecoo revendique 120 concessions en France et vise 200 points de vente et de service d'ici 2027 : vérifiez la distance de la plus proche. La valeur de revente de la marque reste une inconnue (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Lequel choisir selon votre profil ?</h2>
+<ul>
+  <li><strong>Choisissez le Jaecoo 7 rechargeable</strong> si vous avez une prise chez vous ou au travail, si vos trajets quotidiens font moins de 90 km et si vous gardez vos voitures longtemps.</li>
+  <li><strong>Choisissez le Jaecoo 7 hybride simple</strong> si vous n'avez pas de prise et que le prix passe avant le coffre.</li>
+  <li><strong>Choisissez le Tiguan essence</strong> si vous remplissez vraiment 650 litres de coffre, si vous n'avez pas de prise ou si un réseau établi vous rassure. Acceptez alors les 131 ch, ou un budget de plus de 52 000 €.</li>
+  <li><strong>Le Tiguan eHybrid</strong> se défend si 90 km d'autonomie électrique ne vous suffisent pas. Il faut payer au moins 14 000 € de plus, même remisé.</li>
+</ul>
+<p>Pour élargir la recherche, comparez le Jaecoo 7 au <a href="/comparateur/jaecoo-7-vs-peugeot-3008">Peugeot 3008</a>, au <a href="/comparateur/jaecoo-7-vs-toyota-rav4">Toyota RAV4</a> ou au <a href="/comparateur/jaecoo-7-vs-dacia-bigster">Dacia Bigster</a>, et le Tiguan au <a href="/comparateur/mg-hs-hybrid-vs-vw-tiguan">MG HS Hybrid+</a> ou au <a href="/comparateur/byd-seal-u-vs-vw-tiguan">BYD Seal U</a>.</p>
+<p><em>Chiffres : fiches de notre comparateur, sites et tarifs officiels Omoda &amp; Jaecoo France et Volkswagen France, Euro NCAP, consultés le 28 décembre 2026. Prix de l'énergie : hypothèses de calcul. Tarifs et offres susceptibles d'évoluer ; à vérifier auprès d'un distributeur avant tout achat.</em></p>
+`,
+  },
+  {
     slug: 'mg-zs-hybrid-vs-toyota-yaris-cross-espace-ou-sobriete',
     title: 'MG ZS Hybrid+ vs Toyota Yaris Cross : espace et puissance ou sobriété, lequel choisir en 2026 ?',
     excerpt:
