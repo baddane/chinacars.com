@@ -19,6 +19,118 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'jaecoo-7-vs-dacia-bigster-hybride-rechargeable-ou-gpl',
+    title: 'Jaecoo 7 vs Dacia Bigster : hybride rechargeable ou GPL, lequel choisir en 2026 ?',
+    excerpt:
+      "Le Jaecoo 7 gagne aux points (62 contre 54 sur 100) grâce à sa sécurité, à sa garantie de 7 ans et à son coût d'énergie. Mais le Dacia Bigster coûte 11 000 € de moins et offre un plus grand coffre. Roulant au GPL, il réduit tellement l'écart de carburant que le surcoût du Jaecoo rechargeable ne se rembourse presque jamais.",
+    image: '/cars/jaecoo-7.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2026-12-30T12:00:00+01:00',
+    readingTime: 7,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Deux façons opposées de dépenser moins</h2>
+<p>Le Jaecoo 7 mesure 4,50 m, le Dacia Bigster 4,57 m, et tous deux ont cinq places. Le premier mise sur une batterie de 18,3 kWh à recharger pour consommer moins. Le second mise sur un prix d'achat bas. La question est donc simple : les économies d'énergie du Jaecoo remboursent-elles son surcoût ?</p>
+<p>Cette analyse s'appuie sur nos fiches, sur les sites officiels de Jaecoo et de Dacia en France, sur Euro NCAP et sur les barèmes publics, consultés le 30 décembre 2026. Nous n'avons pas essayé ces voitures.</p>
+
+<h2>Prix : 11 000 € d'écart, mais le Bigster a changé de moteur</h2>
+<p>Notre tableau retient des prix indicatifs de 35 000 € et 24 000 €. Voici les tarifs de décembre affichés par <a href="https://omoda-jaecoo.fr/jaecoo/jaecoo-7" target="_blank" rel="noopener">Jaecoo France</a> et dans le <a href="https://www.dacia.fr/gamme-electrique-et-hybride/bigster-suv/configurateur.html" target="_blank" rel="noopener">configurateur Dacia</a> :</p>
+<ul>
+  <li><strong>Bigster mild hybrid-G 140</strong>, essence et GPL, boîte manuelle : à partir de 24 990 € ;</li>
+  <li><strong>Bigster hybrid 155</strong>, hybride sans prise, boîte automatique : à partir de 29 990 € ;</li>
+  <li><strong>Bigster 150 4x4</strong>, essence et GPL, boîte automatique : à partir de 31 200 € ;</li>
+  <li><strong>Jaecoo 7 SHS-H</strong>, hybride sans prise, 224 ch : à partir de 30 990 € ;</li>
+  <li><strong>Jaecoo 7 SHS-P</strong>, hybride rechargeable, celui de notre duel : à partir de 35 990 €.</li>
+</ul>
+<p>Notre fiche du Bigster décrit la version 140 ch à essence seule. Le configurateur ne la propose plus : l'entrée de gamme garde les 140 ch, mais roule aussi au GPL. C'est elle que nous comparons ici. Elle a une boîte manuelle, alors que tous les Jaecoo 7 sont automatiques. Si vous ne voulez pas de pédale d'embrayage, le premier prix chez Dacia passe à 29 990 €, et l'écart avec le Jaecoo rechargeable tombe à 6 000 €.</p>
+
+<h2>Coût d'usage : le GPL change le résultat</h2>
+<p>Notre comparateur estime l'énergie à 5,5 €/100 km pour le Jaecoo 7 et à 7,8 €/100 km pour le Bigster à essence. L'économie serait de 345 € par an à 15 000 km et de 690 € à 30 000 km. Ces moyennes ne tiennent compte ni du GPL, ni de votre rythme de recharge.</p>
+<p>Refaisons le calcul avec les consommations des constructeurs. Pour les carburants, nous prenons les moyennes nationales de mai à octobre 2026 <a href="https://www.dacia.fr/offres-professionnels/bigster.html" target="_blank" rel="noopener">reprises par Dacia</a> des relevés du ministère : 2,03 € le litre de SP95-E10 et 1,03 € le litre de GPL. Pour l'électricité à domicile, nous supposons 0,20 € le kWh.</p>
+<ul>
+  <li><strong>Jaecoo 7 en électrique</strong> : 18,6 kWh pour 90 km annoncés, soit environ 4,10 € aux 100 km, hors pertes de recharge ;</li>
+  <li><strong>Jaecoo 7, batterie déchargée</strong> : 6 l/100 km, soit environ 12,20 € ;</li>
+  <li><strong>Bigster au GPL</strong> : 7 l/100 km, soit environ 7,20 € ;</li>
+  <li><strong>Bigster GPL roulant à l'essence</strong> : 5,7 l/100 km, soit environ 11,60 € ;</li>
+  <li><strong>Bigster hybrid 155</strong> : 4,6 l/100 km, soit environ 9,30 €.</li>
+</ul>
+<div class="overflow-x-auto">
+<table>
+  <thead><tr><th>Voiture et usage</th><th>Énergie à 15 000 km par an</th><th>Énergie à 30 000 km par an</th></tr></thead>
+  <tbody>
+    <tr><td>Jaecoo 7, 70 % en électrique</td><td>environ 980 €</td><td>environ 1 960 €</td></tr>
+    <tr><td>Bigster, 100 % au GPL</td><td>environ 1 080 €</td><td>environ 2 160 €</td></tr>
+    <tr><td>Jaecoo 7, 50 % en électrique</td><td>environ 1 220 €</td><td>environ 2 450 €</td></tr>
+    <tr><td>Bigster hybrid 155</td><td>environ 1 400 €</td><td>environ 2 800 €</td></tr>
+    <tr><td>Jaecoo 7, jamais rechargé</td><td>environ 1 830 €</td><td>environ 3 650 €</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Pour coûter moins cher en énergie qu'un Bigster au GPL, le Jaecoo doit faire environ <strong>62 % de ses kilomètres à l'électricité</strong>. Face au Bigster hybride, 35 % suffisent.</p>
+
+<h2>Le surcoût du Jaecoo se rembourse-t-il ?</h2>
+<p>Face au Bigster GPL, non. À 70 % d'électrique, vous économisez environ 100 € par an à 15 000 km, pour 11 000 € de plus à l'achat. Même en roulant uniquement à l'électricité, il faudrait environ 24 ans à ce rythme. À 30 000 km par an, il en faudrait 12, et rouler autant sans jamais brûler d'essence est peu réaliste avec 90 km d'autonomie électrique.</p>
+<p>Face au Bigster hybrid 155, le calcul est plus serré. À 70 % d'électrique, l'économie atteint environ 420 € par an à 15 000 km et 840 € à 30 000 km. Les 6 000 € d'écart se remboursent alors en 14 ans ou en 7 ans. Le Jaecoo 7 se choisit donc pour ce qu'il offre en plus, pas pour faire des économies.</p>
+<p>Le calcul du GPL a aussi ses limites. Il suppose une station qui en vend sur votre route, et la voiture consomme un peu d'essence, notamment au démarrage. Ajoutez que les chiffres WLTP sont optimistes à 130 km/h pour les deux modèles, et que le froid réduit l'autonomie électrique du Jaecoo.</p>
+
+<h2>Malus : attention à une immatriculation en 2027</h2>
+<p>Une voiture commandée maintenant sera sans doute immatriculée en 2027, avec un <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044603155" target="_blank" rel="noopener">barème CO₂ durci</a> qui commence à 103 g/km :</p>
+<ul>
+  <li><strong>Jaecoo 7 rechargeable</strong>, 49 g/km : aucun malus CO₂ ;</li>
+  <li><strong>Bigster hybrid 155</strong>, 104 à 106 g/km : 75 à 125 € ;</li>
+  <li><strong>Jaecoo 7 SHS-H</strong>, 125 g/km : 983 €, contre 540 € en 2026 ;</li>
+  <li><strong>Bigster GPL</strong> : Dacia publie deux valeurs, 114 g/km au GPL et 130 g/km à l'essence. Le barème donne 280 € pour la première et 1 504 € pour la seconde. Faites écrire sur le devis celle qui sera retenue.</li>
+</ul>
+<p>Une taxe sur le poids peut s'ajouter selon le modèle. Demandez un prix toutes taxes comprises, carte grise incluse, avant de comparer.</p>
+
+<h2>Sécurité : 5 étoiles contre 3, et non 4</h2>
+<p>C'est l'argument le plus solide du Jaecoo. Notre tableau crédite le Bigster de 4 étoiles, mais Euro NCAP lui en a donné <strong>3</strong> en <a href="https://www.euroncap.com/en/results/dacia/bigster/54881" target="_blank" rel="noopener">mai 2025</a>. Le <a href="https://www.euroncap.com/en/results/jaecoo/7%2Bphev/54532" target="_blank" rel="noopener">Jaecoo 7 rechargeable</a> en a obtenu 5 en avril 2025. Avec la bonne note, notre score passerait de 62-54 à 62-52.</p>
+<ul>
+  <li><strong>Protection des adultes</strong> : 81 % pour le Jaecoo, 69 % pour le Dacia ;</li>
+  <li><strong>Protection des enfants</strong> : 80 % contre 85 % ;</li>
+  <li><strong>Piétons et cyclistes</strong> : 80 % contre 60 % ;</li>
+  <li><strong>Aides à la conduite</strong> : 80 % contre 57 %.</li>
+</ul>
+<p>Pour le Bigster, l'organisme juge faible la protection du thorax du conducteur en choc frontal décalé. Il note aussi l'absence de dispositif contre le choc entre les têtes des occupants avant en cas d'impact latéral. En revanche, l'habitacle est resté stable et les enfants sont mieux protégés que dans le Jaecoo.</p>
+<p>Le Jaecoo n'est pas sans reproche : un airbag rideau s'est mal déployé pendant l'essai, à cause d'une attache mal posée en usine. Sa note ne porte que sur la version rechargeable, pas sur le SHS-H.</p>
+
+<h2>Coffre : le Bigster devant, avec moins d'avance que prévu</h2>
+<p>Notre tableau indique 667 litres pour le Bigster et 500 pour le Jaecoo 7. Les 667 litres correspondent à l'ancienne version à essence seule. Les <a href="https://www.dacia.fr/gamme-electrique-et-hybride/bigster-suv/dimensions.html" target="_blank" rel="noopener">volumes officiels</a>, mesurés selon la norme VDA, dépendent du moteur :</p>
+<ul>
+  <li><strong>mild hybrid-G 140</strong> : 609 litres ;</li>
+  <li><strong>hybrid 155</strong> : 546 litres ;</li>
+  <li><strong>150 4x4</strong> : 444 litres, soit moins que le Jaecoo.</li>
+</ul>
+<p>Banquette rabattue, le Bigster GPL creuse nettement l'écart : 1 877 litres contre 1 276 pour le Jaecoo 7. Pour un vélo, un meuble ou un départ en vacances à cinq, c'est lui qu'il faut choisir.</p>
+
+<h2>Performances et longs trajets</h2>
+<p>Jaecoo annonce 279 ch au total pour son hybride rechargeable ; les 204 ch de notre tableau sont ceux du seul moteur électrique. Il passe de 0 à 100 km/h en 8,5 s. Dacia annonce 10 s pour le Bigster GPL et 9,7 s pour l'hybride. L'écart compte surtout pour doubler ou s'insérer avec la voiture chargée.</p>
+<p>Sur autoroute, aucun des deux n'impose d'arrêt à une borne. Dacia annonce plus de 1 490 km avec les deux réservoirs du Bigster GPL, Jaecoo jusqu'à 1 200 km. Un gros rouleur qui recharge rarement paiera moins cher ses kilomètres avec le Dacia.</p>
+
+<h2>Garantie : 7 ans d'office ou 7 ans sous conditions</h2>
+<p>Jaecoo couvre la voiture 7 ans ou 150 000 km, et la partie électrique 8 ans ou 160 000 km. Dacia s'arrête à 3 ans ou 100 000 km. Son programme <a href="https://www.dacia.fr/entretien/dacia-zen.html" target="_blank" rel="noopener">Dacia Zen</a> ajoute ensuite un an ou 30 000 km après chaque révision éligible dans le réseau, jusqu'à 7 ans ou 150 000 km. Il est réservé aux particuliers, et la voiture doit avoir moins de 120 000 km le jour de la révision.</p>
+<ul>
+  <li><strong>À 15 000 km par an</strong>, les deux peuvent être couverts 7 ans, à condition de faire les révisions chez Dacia pour le Bigster.</li>
+  <li><strong>À 30 000 km par an</strong>, la garantie Jaecoo s'arrête au bout de 5 ans. Chez Dacia, il faut faire la révision avant 120 000 km pour prolonger la couverture.</li>
+</ul>
+<p>Dacia Zen ne couvre pas tout : le multimédia, par exemple, en est exclu. À l'inverse, Dacia dispose d'un réseau bien plus ancien. Pour Jaecoo, vérifiez la distance du garage le plus proche et gardez en tête que la revente reste une inconnue (voir <a href="/actualites/decote-voitures-chinoises-risque-mg-byd-2026">notre analyse de la décote</a>).</p>
+
+<h2>Le duel le plus serré : hybride contre hybride</h2>
+<p>Sans prise chez vous, comparez plutôt le Jaecoo 7 SHS-H au Bigster hybrid 155. Au catalogue, il n'y a que <strong>1 000 € d'écart</strong>, environ 1 900 € avec le malus CO₂ de 2027. Le Jaecoo apporte 224 ch contre 155 et 7 ans de garantie. Le Dacia consomme 4,6 l/100 km contre 5,5, soit environ 275 € d'économie par an à 15 000 km et 550 € à 30 000 km.</p>
+
+<h2>Lequel choisir selon votre profil ?</h2>
+<ul>
+  <li><strong>Choisissez le Bigster GPL</strong> si le budget passe en premier, si une station GPL se trouve sur vos trajets et si la boîte manuelle ne vous gêne pas.</li>
+  <li><strong>Choisissez le Bigster hybrid 155</strong> si vous voulez une boîte automatique et une consommation basse sans rien brancher.</li>
+  <li><strong>Choisissez le Jaecoo 7 rechargeable</strong> si vous rechargez chez vous, si vous roulez surtout à l'électricité et si la note de sécurité, la puissance et la garantie valent pour vous 6 000 à 11 000 €.</li>
+  <li><strong>Choisissez le Jaecoo 7 SHS-H</strong> si vous n'avez pas de prise et préférez la puissance à la sobriété.</li>
+</ul>
+<p>Pour élargir la recherche, comparez le Jaecoo 7 au <a href="/comparateur/jaecoo-7-vs-vw-tiguan">Volkswagen Tiguan</a> ou au <a href="/comparateur/jaecoo-7-vs-toyota-rav4">Toyota RAV4</a>, et le Bigster au <a href="/comparateur/mg-hs-vs-dacia-bigster">MG HS</a> ou, en hybride, au <a href="/comparateur/dacia-bigster-hybrid-vs-mg-hs-hybrid">MG HS Hybrid+</a>.</p>
+<p><em>Chiffres : fiches de notre comparateur, sites officiels Omoda &amp; Jaecoo France et Dacia France, Euro NCAP, Légifrance, consultés le 30 décembre 2026. Prix de l'énergie : hypothèses de calcul, différentes de celles de nos analyses précédentes, qui retenaient l'essence à 1,70 € le litre. Tarifs susceptibles d'évoluer ; à vérifier auprès d'un distributeur avant tout achat.</em></p>
+`,
+  },
+  {
     slug: 'jaecoo-7-vs-vw-tiguan-hybride-rechargeable-ou-essence',
     title: 'Jaecoo 7 vs Volkswagen Tiguan : hybride rechargeable chinois ou essence allemand, lequel choisir en 2026 ?',
     excerpt:
