@@ -4,10 +4,9 @@
  * — surtout pas le corps des articles — pour ne pas alourdir le bundle client.
  */
 
-import { publishedArticles as articles } from '@/src/lib/editorial';
+import { publishedArticles as articles, indexableDuels } from '@/src/lib/editorial';
 import { BRANDS } from '@/src/lib/constants';
 import { carLabel } from '@/src/data/cars';
-import { VALID_DUELS } from '@/src/data/duels';
 import { normalize, type SearchItem } from '@/src/lib/searchTypes';
 
 export type { SearchItem, SearchType } from '@/src/lib/searchTypes';
@@ -29,7 +28,7 @@ export function buildSearchIndex(): SearchItem[] {
     keywords: normalize(`${b.name} ${b.slug} marque constructeur`),
   }));
 
-  const duelItems: SearchItem[] = VALID_DUELS.map((d) => {
+  const duelItems: SearchItem[] = indexableDuels.map((d) => {
     const title = `${carLabel(d.a)} vs ${carLabel(d.b)}`;
     return {
       type: 'Comparaison',

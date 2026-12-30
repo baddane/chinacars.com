@@ -5,7 +5,7 @@ import { breadcrumbSchema } from '@/src/lib/seo/schemas';
 import Link from 'next/link';
 import Comparateur from '@/src/components/compare/Comparateur';
 import { carLabel } from '@/src/data/cars';
-import { VALID_DUELS } from '@/src/data/duels';
+import { indexableDuels } from '@/src/lib/editorial';
 
 export const metadata: Metadata = {
   title: 'Comparateur intelligent de voitures chinoises',
@@ -74,7 +74,7 @@ export default function ComparateurPage() {
             Des duels prêts à consulter, avec verdict et comparatif technique détaillé.
           </p>
           <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
-            {VALID_DUELS.map((d) => (
+            {indexableDuels.map((d) => (
               <li key={d.slug}>
                 <Link
                   href={`/comparateur/${d.slug}`}
