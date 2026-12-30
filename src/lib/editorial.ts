@@ -86,10 +86,37 @@ export const indexableDuels: DuelCars[] = VALID_DUELS.filter(isDuelIndexable);
  * pour pointer directement sur le duel (évite une redirection par clic).
  */
 export function rewriteMergedLinks(html: string): string {
-  return html.replace(/href="\/actualites\/([a-z0-9-]+)"/g, (m, slug: string) => {
-    const duel = MERGED_ARTICLES.get(slug);
-    return duel ? `href="/comparateur/${duel}"` : m;
-  });
+  return unlinkHiddenPages(
+    html.replace(/href="\/actualites\/([a-z0-9-]+)"/g, (m, slug: string) => {
+      const duel = MERGED_ARTICLES.get(slug);
+      return duel ? `href="/comparateur/${duel}"` : m;
+    }),
+  );
+}
+
+/**
+ * Pages hors index (articles retirés, duels sans analyse) : jamais liées
+ * depuis une page publiée.
+ *
+ * Constat du 30/12/2026, second refus AdSense : le noindex ne cache rien à
+ * l'examinateur, qui navigue de lien en lien. 80 pages minces restaient liées
+ * depuis les pages publiées — l'article « garantie 7 ans » depuis 99 duels,
+ * « sécurité » depuis 94. Le lien est retiré, son texte conservé ; la page
+ * reste accessible par son URL (aucun 404 dans la Search Console).
+ */
+const RETIRED_ARTICLE_SLUGS = new Set(articles.filter(isRetired).map((a) => a.slug));
+const HIDDEN_DUEL_SLUGS = new Set(VALID_DUELS.filter((d) => !isDuelIndexable(d)).map((d) => d.slug));
+
+export function isHiddenPath(path: string): boolean {
+  const m = /^\/(actualites|comparateur)\/([a-z0-9-]+)\/?$/.exec(path);
+  if (!m) return false;
+  return m[1] === 'actualites' ? RETIRED_ARTICLE_SLUGS.has(m[2]) : HIDDEN_DUEL_SLUGS.has(m[2]);
+}
+
+function unlinkHiddenPages(html: string): string {
+  return html.replace(/<a\b[^>]*\bhref="([^"#?]+)[^"]*"[^>]*>([\s\S]*?)<\/a>/g, (m, href: string, text: string) =>
+    isHiddenPath(href) ? text : m,
+  );
 }
 
 const BRAND_TOKENS = (slug: string) => slug.split('-').slice(0, 2);
