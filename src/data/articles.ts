@@ -19,6 +19,107 @@ export interface ArticleSeed {
 
 export const articles: ArticleSeed[] = [
   {
+    slug: 'byd-atto-3-vs-renault-megane-e-tech-suv-ou-compacte-electrique',
+    title: 'BYD Atto 3 vs Renault Mégane E-Tech : SUV ou compacte électrique, que choisir en 2027 ?',
+    excerpt:
+      "Sur nos fiches, le BYD Atto 3 devance la Renault Mégane E-Tech d'un seul point (59 contre 58 sur 100), grâce à sa garantie de 6 ans. Mais les deux voitures ont été remplacées en 2026 : l'Atto 3 Evo (510 km, 490 litres de coffre) affronte désormais une Mégane de 67 kWh (500 km). Neuve, la Renault coûte 1 090 € de moins au catalogue, et environ 5 550 € de moins une fois les primes déduites, hors remise BYD.",
+    image: '/cars/byd-atto-3.jpg',
+    category: 'Comparatif',
+    categorySlug: 'comparatif',
+    publishedAt: '2027-01-01T12:00:00+01:00',
+    readingTime: 7,
+    author: 'Rédaction Véhicules Chinois',
+    body: `
+<h2>Attention : les deux voitures du tableau ont changé</h2>
+<p>Notre tableau compare l'Atto 3 de 204 ch et la Mégane E-Tech de 60 kWh. Ce sont les versions que vous trouverez en occasion ou en fin de stock. En neuf, chacune a eu une remplaçante en 2026 :</p>
+<ul>
+  <li><strong>BYD Atto 3</strong> : <a href="http://www.largus.fr/fiche-technique/Byd/Atto+3/I/2026/SUV+5+Portes/204ch+-+60,5+kWh+Comfort-2706397.html" target="_blank" rel="noopener">L'Argus</a> date la fin de sa commercialisation au 10 février 2026, jour où BYD a présenté l'<a href="https://www.byd.com/fr/news-list/nouveau-byd-atto-3-evo" target="_blank" rel="noopener">Atto 3 Evo</a> ;</li>
+  <li><strong>Renault Mégane E-Tech</strong> : la version restylée reçoit une <a href="https://media.renault.com/tarifs-france-nouvelle-renault-megane-e-tech-electric?lang=fra" target="_blank" rel="noopener">batterie LFP de 67 kWh</a>, avec des tarifs annoncés en juillet 2026.</li>
+</ul>
+<p>Nous traitons donc les deux cas, l'occasion et le neuf. Cette analyse repose sur nos fiches et sur des sources publiques consultées le 1er janvier 2027. Nous n'avons pas essayé ces voitures.</p>
+
+<h2>Ancien et nouveau modèle : les chiffres côte à côte</h2>
+<div class="overflow-x-auto">
+<table>
+  <thead><tr><th>Critère</th><th>Atto 3</th><th>Atto 3 Evo Design</th><th>Mégane 60 kWh</th><th>Mégane 67 kWh</th></tr></thead>
+  <tbody>
+    <tr><td>Puissance</td><td>204 ch</td><td>313 ch</td><td>220 ch</td><td>220 ch</td></tr>
+    <tr><td>0 à 100 km/h</td><td>7,3 s</td><td>5,5 s</td><td>7,4 s</td><td>7,6 s</td></tr>
+    <tr><td>Autonomie WLTP</td><td>420 km</td><td>510 km</td><td>470 km</td><td>500 km</td></tr>
+    <tr><td>Recharge rapide maximale</td><td>88 kW</td><td>220 kW</td><td>130 kW</td><td>165 kW</td></tr>
+    <tr><td>Coffre</td><td>440 l</td><td>490 l + 101 l à l'avant</td><td>440 l</td><td>440 l</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Le rapport de force s'inverse d'une génération à l'autre. En ancien modèle, la Mégane va 50 km plus loin et recharge plus vite. En neuf, l'Atto 3 Evo reprend une légère avance sur l'autonomie et une nette avance sur la puissance.</p>
+
+<h2>Prix du neuf : la prime fait la différence</h2>
+<p>Au catalogue, l'écart est mince : 38 990 € pour l'Atto 3 Evo Design, 37 900 € pour la <a href="https://www.largus.fr/actualite-automobile/essai-renault-megane-e-tech-restylee-2027-une-nouvelle-batterie-qui-change-tout-40020959.html" target="_blank" rel="noopener">Mégane Techno</a>, soit 1 090 €. Il se creuse avec les aides affichées par les marques :</p>
+<ul>
+  <li><strong>Mégane Techno</strong> : <a href="https://www.renault.fr/vehicules-electriques/nouvelle-megane/configurateur.html" target="_blank" rel="noopener">33 070 €</a>, prime Coup de Pouce de 4 830 € déduite. Renault évoque jusqu'à 8 240 € pour un ménage en situation de précarité, soit un prix de 29 260 € ;</li>
+  <li><strong>Atto 3 Evo Design</strong> : BYD ne déduit qu'une prime de 365 €, ce qui donne 38 625 €. En décembre, une <a href="https://www.byd.com/fr/offres-du-moment/atto-3-evo" target="_blank" rel="noopener">remise de 3 500 €</a> ramenait le prix à 35 125 €, pour les commandes passées jusqu'au 31 décembre.</li>
+</ul>
+<p>La Renault coûte donc environ 2 050 € de moins si BYD reconduit sa remise, et environ 5 550 € de moins dans le cas contraire. La Mégane profite d'un supplément de prime parce que sa batterie est produite en Europe. Ces montants ont été relevés fin 2026 et peuvent changer en 2027 : faites inscrire la prime sur le devis avant de signer.</p>
+
+<h2>Coût d'usage : l'écart est négligeable</h2>
+<p>Notre comparateur donne 3,4 €/100 km à l'Atto 3 et 3,6 € à la Mégane. Cela représente 30 € par an à 15 000 km et 60 € à 30 000 km, en faveur du BYD. Avec les consommations officielles, ce petit avantage disparaît : 16 kWh/100 km pour l'Atto 3, 16,4 pour l'Evo et 15,7 pour la Mégane de 67 kWh.</p>
+<p>Nous prenons 0,20 € le kWh à domicile, proche du <a href="https://selectra.info/energie/electricite/prix/heures-creuses" target="_blank" rel="noopener">tarif réglementé</a>, et 0,55 € sur borne rapide, une hypothèse qui varie beaucoup selon le réseau et l'abonnement.</p>
+<div class="overflow-x-auto">
+<table>
+  <thead><tr><th>Usage</th><th>Atto 3</th><th>Atto 3 Evo</th><th>Mégane 67 kWh</th></tr></thead>
+  <tbody>
+    <tr><td>15 000 km, tout à domicile</td><td>480 €</td><td>492 €</td><td>471 €</td></tr>
+    <tr><td>30 000 km, tout à domicile</td><td>960 €</td><td>984 €</td><td>942 €</td></tr>
+    <tr><td>15 000 km, moitié sur borne rapide</td><td>900 €</td><td>923 €</td><td>883 €</td></tr>
+    <tr><td>30 000 km, moitié sur borne rapide</td><td>1 800 €</td><td>1 845 €</td><td>1 766 €</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Entre les deux voitures neuves, la différence ne dépasse pas 80 € par an. Le lieu de recharge pèse bien plus : à 30 000 km, faire la moitié de ses pleins sur borne rapide ajoute plus de 800 €. Une prise chez vous compte donc davantage que le choix du modèle.</p>
+
+<h2>Longs trajets : là où l'ancien Atto 3 est dépassé</h2>
+<p>La puissance maximale ne dit pas tout, le temps d'arrêt est plus parlant. Voici les durées annoncées de 10 à 80 % et l'autonomie WLTP récupérée :</p>
+<ul>
+  <li><strong>Atto 3</strong> : <a href="https://www.byd.com/content/dam/byd-site/fr/product/atto3/BYD%20ATTO%203.pdf" target="_blank" rel="noopener">44 minutes</a> pour environ 294 km ;</li>
+  <li><strong>Atto 3 Evo</strong> : 25 minutes pour environ 357 km ;</li>
+  <li><strong>Mégane 67 kWh</strong> : <a href="https://media.renault.com/nouvelle-renault-megane-e-tech-electric-plus-dautonomie-plus-de-technologie-et-toujours-le-meme-plaisir-de-conduite?lang=fra" target="_blank" rel="noopener">26 minutes</a> pour environ 350 km.</li>
+</ul>
+<p>L'Evo et la Mégane font presque jeu égal, tandis que l'ancien Atto 3 reste près de 20 minutes de plus à la borne. Gardez aussi en tête que l'autonomie WLTP ne se retrouve pas sur autoroute. L'Argus a relevé 24,2 kWh/100 km à 130 km/h avec la Mégane restylée en jantes de 20 pouces, soit environ 277 km avec une charge complète. Entre 80 et 10 %, cela laisse un peu plus de 190 km entre deux arrêts. Nous n'avons pas de mesure équivalente pour l'Evo : ne considérez pas ses 510 km comme une promesse sur autoroute.</p>
+
+<h2>Espace : 25 centimètres d'écart, même coffre</h2>
+<p>L'Atto 3 mesure 4,46 m et la Mégane 4,20 m. Pourtant, nos fiches leur donnent le même coffre de 440 litres. La Renault est donc plus facile à garer sans rien céder en volume de chargement, banquette en place. Banquette rabattue, les constructeurs annoncent 1 338 litres pour l'Atto 3 et 1 332 pour la Mégane : là encore, égalité.</p>
+<p>Il faut passer à l'Evo pour que le gabarit du BYD se traduise en volume : 490 litres, plus 101 litres sous le capot avant, pratiques pour les câbles. Ce modèle peut aussi tracter une remorque freinée de 1 500 kg, d'après <a href="https://www.largus.fr/actualite-automobile/byd-atto-3-evo-2026-prix-et-equipements-du-suv-compact-electrique-restyle-30045603.html" target="_blank" rel="noopener">L'Argus</a>.</p>
+
+<h2>Sécurité : 5 étoiles chacune, avec une réserve</h2>
+<p>Les deux modèles d'origine ont obtenu 5 étoiles Euro NCAP en 2022. Le détail les départage peu :</p>
+<ul>
+  <li><strong>Protection des adultes</strong> : <a href="https://www.euroncap.com/assessments/byd/atto+3/0992/" target="_blank" rel="noopener">91 % pour l'Atto 3</a>, <a href="https://www.euroncap.com/assessments/renault/megane-e-tech/0921/" target="_blank" rel="noopener">85 % pour la Mégane</a> ;</li>
+  <li><strong>Protection des enfants</strong> : 89 % contre 88 % ;</li>
+  <li><strong>Piétons et cyclistes</strong> : 69 % contre 65 % ;</li>
+  <li><strong>Aides à la conduite</strong> : 74 % contre 79 %.</li>
+</ul>
+<p>La réserve concerne la conduite assistée de l'Atto 3, évaluée à part. Euro NCAP l'avait classée « non recommandée » en 2024. Une <a href="https://www.euroncap.com/press-media/byd-improves-assisted-driving-system-in-response-to-euro-ncap-s-atto-3-grading/" target="_blank" rel="noopener">mise à jour à distance</a> permet, selon l'organisme, d'atteindre le niveau « modéré ». Sur une occasion, demandez la preuve qu'elle a été installée. Par ailleurs, nous n'avons pas trouvé de note propre à l'Atto 3 Evo.</p>
+
+<h2>Garantie : l'avantage le plus net du BYD</h2>
+<p>Notre tableau indique 3 ans pour la Mégane. Le <a href="https://www.renault.fr/faq-vehicules/megane-e-tech-electrique/garantie-batterie.html" target="_blank" rel="noopener">site de Renault</a> annonce en réalité <strong>2 ans</strong> de garantie constructeur, les 3 ans concernant la peinture. Avec cette valeur, notre score passerait de 59-58 à 59-57.</p>
+<ul>
+  <li><strong>Voiture</strong> : 6 ans ou 150 000 km chez BYD, 2 ans chez Renault. À 15 000 km par an, le BYD est couvert quatre ans de plus. À 30 000 km, sa garantie s'arrête au bout de 5 ans.</li>
+  <li><strong>Batterie</strong> : 8 ans dans les deux cas, avec 70 % de capacité garantie, mais jusqu'à 250 000 km chez BYD contre 160 000 km chez Renault. À 30 000 km par an, la couverture de la Renault prend fin après un peu plus de 5 ans, celle du BYD tient les 8 ans.</li>
+</ul>
+<p>Lisez tout de même le <a href="https://www.byd.com/material/byd-site/fr/pdfs/garantie/Manuel_de_garantie_limite%CC%81e_BYD-FR_2026.pdf" target="_blank" rel="noopener">manuel de garantie BYD</a> : certaines pièces n'y sont couvertes que 4 ans ou 120 000 km. Chez Renault, chiffrez une extension de garantie avant de comparer les prix, car elle peut réduire l'écart à l'achat.</p>
+
+<h2>Lequel choisir selon votre profil ?</h2>
+<ul>
+  <li><strong>Choisissez la Mégane 67 kWh neuve</strong> si vous avez droit à la prime, si vous roulez souvent en ville ou si vous cherchez le prix le plus bas avec 500 km d'autonomie.</li>
+  <li><strong>Choisissez l'Atto 3 Evo</strong> si vous gardez vos voitures longtemps, roulez beaucoup ou partez chargé : coffre, puissance et garantie justifient alors le surcoût, surtout avec une remise.</li>
+  <li><strong>Choisissez un ancien Atto 3 d'occasion</strong> pour des trajets quotidiens avec recharge à domicile, en profitant du reste de la garantie de 6 ans. Évitez-le si vous faites souvent de l'autoroute.</li>
+  <li><strong>Choisissez une Mégane 60 kWh d'occasion</strong> si vous voyagez davantage, mais comptez sur la seule garantie de la batterie passé deux ans.</li>
+</ul>
+<p>Pour aller plus loin, comparez la Mégane à l'<a href="/comparateur/omoda-e5-vs-renault-megane-e-tech">Omoda E5</a>, ou l'Atto 3 au <a href="/comparateur/byd-atto-3-vs-xpeng-g6">XPeng G6</a> et au <a href="/comparateur/byd-atto-3-vs-byd-seal-u">BYD Seal U</a>.</p>
+<p><em>Chiffres : fiches de notre comparateur, BYD France, Renault France, Euro NCAP, L'Argus et Selectra, consultés le 1er janvier 2027. Prix, primes et tarifs de l'énergie susceptibles d'évoluer ; à vérifier auprès d'un distributeur avant tout achat.</em></p>
+`,
+  },
+  {
     slug: 'jaecoo-7-vs-dacia-bigster-hybride-rechargeable-ou-gpl',
     title: 'Jaecoo 7 vs Dacia Bigster : hybride rechargeable ou GPL, lequel choisir en 2026 ?',
     excerpt:
